@@ -1,0 +1,41 @@
+{
+  "revision": "ffb4160ef55448c632c70791477558067934a876",
+  "habitat": {
+    "version": 1,
+    "width_mm": 16,
+    "depth_mm": 12,
+    "spawn": [
+      0,
+      0
+    ],
+    "food": [
+      3,
+      0
+    ],
+    "odor_strength": 1,
+    "block": null,
+    "lamp": [
+      3,
+      0
+    ]
+  },
+  "seed": 0,
+  "duration_ms": 5000,
+  "warning": "mjWARN_BADQACC",
+  "warning_time_s": 4.0525,
+  "dof": 15,
+  "saved_ticks": 40000,
+  "checkpoint_sha256": "3581af24e645fa7f7d8531c6f2200cc4a36eabb5224f7eef03ec9f56992061ab",
+  "warning_log_sha256": "ab90c336637561e0cd3954ca49f46a2298ed92743eb8bc702d660515696212db",
+  "dataset_sha256": {
+    "2023_03_23_completeness_630_final.csv": "e6b71e17671a9bdb05f55e4bc6774640a1418cb7a05125e0fc994ad40f9bfdfb",
+    "2023_03_23_connectivity_630_final.parquet": "94db8c650533bc36ffa3223f2e62325d5648b8d6bd31c3a4e1c804628c7557b3"
+  },
+  "versions": {
+    "flygym": "1.2.1",
+    "mujoco": "3.2.7",
+    "numpy": "2.0.2",
+    "pyarrow": "26.0.1",
+    "scipy": "1.17.1"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "edition": 1,
+  "seed": [0, 17],
+  "screen_ms": 500,
+  "long_ms": 10000,
+  "primary_long_cases": ["original", "open"],
+  "criteria": "Every physics step finishes with finite state and advancing clocks, no warnings or resets. A contact case must also register the intended contact. Runtime and sampled maxima describe only the evaluated trajectory.",
+  "profiles": {
+    "original": "16 by 12 mm, central spawn, 5 seconds reproduces the dev.3 positive failure control; 10 seconds tests the correction",
+    "open": "256 by 256 mm, central spawn, original 10 second comparison",
+    "front": "near positive X wall with nominal heading",
+    "oblique": "near positive X wall with heading offset 0.4 rad",
+    "corner": "near positive X and Y walls with heading offset 0.65 rad",
+    "obstacle": "stationary physical block near central spawn",
+    "multi": "multiple independent obstacles are outside the version 1 habitat schema; validate rejection",
+    "passage": "6 mm depth, central spawn and a physical block",
+    "repeat": "remove the physical block after 100 ms, restore after 200 ms",
+    "controller": "near-wall controller-only trial",
+    "coupled": "use front case with ordinary neural feedback",
+    "deprived": "near-wall trial with external olfactory input disabled"
+  }
+}

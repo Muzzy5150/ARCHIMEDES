@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "start_jd_tdb": 2461375.5,
+  "end_jd_tdb": 2461406.5,
+  "step_seconds": 3600,
+  "samples": 745,
+  "bodies": [
+    {
+      "id": 10,
+      "name": "Sun",
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%2710%27&CENTER=%27500%400%27&START_TIME=%272026-12-01%27&STOP_TIME=%272027-01-01%27&STEP_SIZE=%271+h%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&OUT_UNITS=%27KM-S%27&EPHEM_TYPE=%27VECTORS%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&OBJ_DATA=%27NO%27&TIME_TYPE=%27TDB%27",
+      "solution": "Target body name: Sun (10)                        {source: DE441}"
+    },
+    {
+      "id": 199,
+      "name": "Mercury",
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27199%27&CENTER=%27500%400%27&START_TIME=%272026-12-01%27&STOP_TIME=%272027-01-01%27&STEP_SIZE=%271+h%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&OUT_UNITS=%27KM-S%27&EPHEM_TYPE=%27VECTORS%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&OBJ_DATA=%27NO%27&TIME_TYPE=%27TDB%27",
+      "solution": "Target body name: Mercury (199)                   {source: DE441}"
+    },
+    {
+      "id": 299,
+      "name": "Venus",
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27299%27&CENTER=%27500%400%27&START_TIME=%272026-12-01%27&STOP_TIME=%272027-01-01%27&STEP_SIZE=%271+h%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&OUT_UNITS=%27KM-S%27&EPHEM_TYPE=%27VECTORS%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&OBJ_DATA=%27NO%27&TIME_TYPE=%27TDB%27",
+      "solution": "Target body name: Venus (299)                     {source: DE441}"
+    },
+    {
+      "id": 399,
+      "name": "Earth",
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27399%27&CENTER=%27500%400%27&START_TIME=%272026-12-01%27&STOP_TIME=%272027-01-01%27&STEP_SIZE=%271+h%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&OUT_UNITS=%27KM-S%27&EPHEM_TYPE=%27VECTORS%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&OBJ_DATA=%27NO%27&TIME_TYPE=%27TDB%27",
+      "solution": "Target body name: Earth (399)                     {source: DE441}"
+    },
+    {
+      "id": 301,
+      "name": "Moon",
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27301%27&CENTER=%27500%400%27&START_TIME=%272026-12-01%27&STOP_TIME=%272027-01-01%27&STEP_SIZE=%271+h%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&OUT_UNITS=%27KM-S%27&EPHEM_TYPE=%27VECTORS%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&OBJ_DATA=%27NO%27&TIME_TYPE=%27TDB%27",
+      "solution": "Target body name: Moon (301)                      {source: DE441}"
+    },
+    {
+      "id": 499,
+      "name": "Mars",
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27499%27&CENTER=%27500%400%27&START_TIME=%272026-12-01%27&STOP_TIME=%272027-01-01%27&STEP_SIZE=%271+h%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&OUT_UNITS=%27KM-S%27&EPHEM_TYPE=%27VECTORS%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&OBJ_DATA=%27NO%27&TIME_TYPE=%27TDB%27",
+      "solution": "Target body name: Mars (499)                      {source: mar099}"
+    },
+    {
+      "id": 599,
+      "name": "Jupiter",
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27599%27&CENTER=%27500%400%27&START_TIME=%272026-12-01%27&STOP_TIME=%272027-01-01%27&STEP_SIZE=%271+h%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&OUT_UNITS=%27KM-S%27&EPHEM_TYPE=%27VECTORS%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&OBJ_DATA=%27NO%27&TIME_TYPE=%27TDB%27",
+      "solution": "Target body name: Jupiter (599)                   {source: jup365_merged}"
+    },
+    {
+      "id": 699,
+      "name": "Saturn",
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27699%27&CENTER=%27500%400%27&START_TIME=%272026-12-01%27&STOP_TIME=%272027-01-01%27&STEP_SIZE=%271+h%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&OUT_UNITS=%27KM-S%27&EPHEM_TYPE=%27VECTORS%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&OBJ_DATA=%27NO%27&TIME_TYPE=%27TDB%27",
+      "solution": "Target body name: Saturn (699)                    {source: sat441l}"
+    },
+    {
+      "id": 799,
+      "name": "Uranus",
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27799%27&CENTER=%27500%400%27&START_TIME=%272026-12-01%27&STOP_TIME=%272027-01-01%27&STEP_SIZE=%271+h%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&OUT_UNITS=%27KM-S%27&EPHEM_TYPE=%27VECTORS%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&OBJ_DATA=%27NO%27&TIME_TYPE=%27TDB%27",
+      "solution": "Target body name: Uranus (799)                    {source: ura184_merged}"
+    },
+    {
+      "id": 899,
+      "name": "Neptune",
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27899%27&CENTER=%27500%400%27&START_TIME=%272026-12-01%27&STOP_TIME=%272027-01-01%27&STEP_SIZE=%271+h%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&OUT_UNITS=%27KM-S%27&EPHEM_TYPE=%27VECTORS%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&OBJ_DATA=%27NO%27&TIME_TYPE=%27TDB%27",
+      "solution": "Target body name: Neptune (899)                   {source: nep098_merged}"
+    },
+    {
+      "id": 999,
+      "name": "Pluto",
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27999%27&CENTER=%27500%400%27&START_TIME=%272026-12-01%27&STOP_TIME=%272027-01-01%27&STEP_SIZE=%271+h%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&OUT_UNITS=%27KM-S%27&EPHEM_TYPE=%27VECTORS%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&OBJ_DATA=%27NO%27&TIME_TYPE=%27TDB%27",
+      "solution": "Target body name: Pluto (999)                     {source: plu060_merged}"
+    },
+    {
+      "id": 501,
+      "name": "Io",
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27501%27&CENTER=%27500%400%27&START_TIME=%272026-12-01%27&STOP_TIME=%272027-01-01%27&STEP_SIZE=%271+h%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&OUT_UNITS=%27KM-S%27&EPHEM_TYPE=%27VECTORS%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&OBJ_DATA=%27NO%27&TIME_TYPE=%27TDB%27",
+      "solution": "Target body name: Io (501)                        {source: jup365_merged}"
+    },
+    {
+      "id": 502,
+      "name": "Europa",
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27502%27&CENTER=%27500%400%27&START_TIME=%272026-12-01%27&STOP_TIME=%272027-01-01%27&STEP_SIZE=%271+h%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&OUT_UNITS=%27KM-S%27&EPHEM_TYPE=%27VECTORS%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&OBJ_DATA=%27NO%27&TIME_TYPE=%27TDB%27",
+      "solution": "Target body name: Europa (502)                    {source: jup365_merged}"
+    },
+    {
+      "id": 503,
+      "name": "Ganymede",
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27503%27&CENTER=%27500%400%27&START_TIME=%272026-12-01%27&STOP_TIME=%272027-01-01%27&STEP_SIZE=%271+h%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&OUT_UNITS=%27KM-S%27&EPHEM_TYPE=%27VECTORS%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&OBJ_DATA=%27NO%27&TIME_TYPE=%27TDB%27",
+      "solution": "Target body name: Ganymede (503)                  {source: jup365_merged}"
+    },
+    {
+      "id": 504,
+      "name": "Callisto",
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27504%27&CENTER=%27500%400%27&START_TIME=%272026-12-01%27&STOP_TIME=%272027-01-01%27&STEP_SIZE=%271+h%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&OUT_UNITS=%27KM-S%27&EPHEM_TYPE=%27VECTORS%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&OBJ_DATA=%27NO%27&TIME_TYPE=%27TDB%27",
+      "solution": "Target body name: Callisto (504)                  {source: jup365_merged}"
+    },
+    {
+      "id": 606,
+      "name": "Titan",
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27606%27&CENTER=%27500%400%27&START_TIME=%272026-12-01%27&STOP_TIME=%272027-01-01%27&STEP_SIZE=%271+h%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&OUT_UNITS=%27KM-S%27&EPHEM_TYPE=%27VECTORS%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&OBJ_DATA=%27NO%27&TIME_TYPE=%27TDB%27",
+      "solution": "Target body name: Titan (606)                     {source: sat441l}"
+    },
+    {
+      "id": 602,
+      "name": "Enceladus",
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27602%27&CENTER=%27500%400%27&START_TIME=%272026-12-01%27&STOP_TIME=%272027-01-01%27&STEP_SIZE=%271+h%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&OUT_UNITS=%27KM-S%27&EPHEM_TYPE=%27VECTORS%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&OBJ_DATA=%27NO%27&TIME_TYPE=%27TDB%27",
+      "solution": "Target body name: Enceladus (602)                 {source: sat441l}"
+    },
+    {
+      "id": 801,
+      "name": "Triton",
+      "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27801%27&CENTER=%27500%400%27&START_TIME=%272026-12-01%27&STOP_TIME=%272027-01-01%27&STEP_SIZE=%271+h%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&OUT_UNITS=%27KM-S%27&EPHEM_TYPE=%27VECTORS%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&OBJ_DATA=%27NO%27&TIME_TYPE=%27TDB%27",
+      "solution": "Target body name: Triton (801)                    {source: nep098_merged}"
+    }
+  ],
+  "sha256": "458b7ddcda9aee3b770795983f95b7ab74ef958da276be1793b6daab59c32791",
+  "retrieved_utc": "2026-12-05T22:29:57.463568+00:00",
+  "frame": "ICRF",
+  "origin": "Solar system barycenter (0)",
+  "units": "km and km/s",
+  "corrections": "geometric",
+  "interpolation": "cubic Hermite, derivative for velocity",
+  "source": "https://ssd.jpl.nasa.gov/api/horizons.api"
+}

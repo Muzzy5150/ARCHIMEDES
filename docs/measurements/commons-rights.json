@@ -1,0 +1,82 @@
+[
+  {
+    "id": "fetti",
+    "record": "https://commons.wikimedia.org/wiki/File:Domenico-Fetti_Archimedes_1620.jpg",
+    "license": "Public domain",
+    "url": null,
+    "attribution_required": "false",
+    "restrictions": ""
+  },
+  {
+    "id": "engraving",
+    "record": "https://commons.wikimedia.org/wiki/File:Archimedes_(Idealportrait).jpg",
+    "license": "Public domain",
+    "url": null,
+    "attribution_required": "false",
+    "restrictions": ""
+  },
+  {
+    "id": "einstein",
+    "record": "https://commons.wikimedia.org/wiki/File:Einstein_1921_by_F_Schmutzer_-_restoration.jpg",
+    "license": "Public domain",
+    "url": null,
+    "attribution_required": "false",
+    "restrictions": ""
+  },
+  {
+    "id": "manuscript",
+    "record": "https://commons.wikimedia.org/wiki/File:GeneralRelativityTheoryManuscript.jpg",
+    "license": "Public domain",
+    "url": null,
+    "attribution_required": "false",
+    "restrictions": ""
+  },
+  {
+    "id": "voyager",
+    "record": "https://commons.wikimedia.org/wiki/File:Voyager.jpg",
+    "license": "Public domain",
+    "url": null,
+    "attribution_required": "false",
+    "restrictions": ""
+  },
+  {
+    "id": "robot",
+    "record": "https://commons.wikimedia.org/wiki/File:ISS-66_The_International_Space_Station%27s_Canadarm2_robotic_arm.jpg",
+    "license": "Public domain",
+    "url": null,
+    "attribution_required": "false",
+    "restrictions": ""
+  },
+  {
+    "id": "eniac",
+    "record": "https://commons.wikimedia.org/wiki/File:Eniac.jpg",
+    "license": "Public domain",
+    "url": null,
+    "attribution_required": "false",
+    "restrictions": ""
+  },
+  {
+    "id": "trap",
+    "record": "https://commons.wikimedia.org/wiki/File:Quantum_Computing%3B_Ion_Trapping_%285941055642%29.jpg",
+    "license": "Public domain",
+    "url": null,
+    "attribution_required": "false",
+    "restrictions": ""
+  },
+  {
+    "id": "tokamak",
+    "record": "https://commons.wikimedia.org/wiki/File:U.S._Department_of_Energy_-_Science_-_114_036_002_%2814281232250%29.jpg",
+    "license": "Public domain",
+    "url": null,
+    "attribution_required": "false",
+    "restrictions": ""
+  },
+  {
+    "id": "mechanicks",
+    "record": "https://commons.wikimedia.org/wiki/File:Table_of_Mechanicks,_Cyclopaedia,_Volume_2.jpg",
+    "license": "Public domain",
+    "url": null,
+    "attribution_required": "false",
+    "restrictions": ""
+  }
+]

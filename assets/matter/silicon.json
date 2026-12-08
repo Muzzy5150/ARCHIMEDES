@@ -1,0 +1,12 @@
+{
+  "material": "Single-crystal silicon",
+  "temperature": "Nominal room temperature; exact sample temperature unavailable",
+  "grade": "Single crystal; dopant concentration unspecified",
+  "orientation": "[100]",
+  "young_GPa": 130,
+  "alternative_orientation_GPa": {
+    "[110]": 169,
+    "[111]": 188
+  },
+  "uncertainty": null
+}

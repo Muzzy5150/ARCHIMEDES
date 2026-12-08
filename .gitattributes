@@ -1,0 +1,3 @@
+# Scientific records have byte-level digests. PDB records also use fixed-width padding.
+assets/matter/** -text
+assets/matter/*.pdb whitespace=-trailing-space

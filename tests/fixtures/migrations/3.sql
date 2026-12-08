@@ -1,0 +1,2 @@
+-- Extracted from aa6573b src/storage.rs
+CREATE TABLE IF NOT EXISTS research(id INTEGER PRIMARY KEY,created TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,book TEXT,title TEXT,tags TEXT,markdown TEXT,origin TEXT,attachment TEXT,article INTEGER);CREATE VIRTUAL TABLE IF NOT EXISTS research_fts USING fts5(book,title,tags,markdown);CREATE TABLE IF NOT EXISTS hardware_job(job TEXT PRIMARY KEY,backend TEXT,circuit TEXT,result TEXT); PRAGMA user_version=3;

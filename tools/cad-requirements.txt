@@ -1,0 +1,2 @@
+ezdxf==1.4.5
+CairoSVG==2.9.1

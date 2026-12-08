@@ -1,0 +1,1086 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "application_version": "1.1.0",
+      "certified_source_commit": "20dfea45063292531faad1f0431ae04a9c77c1e6",
+      "executable_sha256": "76cc018402ec17428202234666b061b8948b3f6b84ab20b417a080e307ab72ef",
+      "capture_date": "2026-12-07",
+      "platform": "macOS ARM64, Ghostty; dedicated empty demonstration profile",
+      "dataset_requirements": "Core only",
+      "redistribution": "Cleared with the credits and applicable source terms in credits.md",
+      "path": "screenshots/portrait.png",
+      "bytes": 1437632,
+      "sha256": "7f3c161736a9a9535a81fab54f413c2765e99eb3da037b56371bbdc19baa702e",
+      "kind": "Native window screenshot",
+      "laboratories": [
+        "Frontispiece"
+      ],
+      "reproduce": [
+        "Open ARCHIMEDES with its intro enabled."
+      ],
+      "classification": [
+        "Historical portrait"
+      ],
+      "annotation": "",
+      "sources": [
+        {
+          "attribution": "ARCHIMEDES contributors",
+          "terms": "MIT",
+          "reference": "../../LICENSE"
+        },
+        {
+          "attribution": "Domenico Fetti, Portrait of a Scholar, c. 1620, Gemäldegalerie Alte Meister, Dresden. Identification of the sitter is uncertain.",
+          "terms": "Public-domain reproduction",
+          "reference": "https://commons.wikimedia.org/wiki/File:Domenico-Fetti_Archimedes_1620.jpg"
+        }
+      ]
+    },
+    {
+      "application_version": "1.1.0",
+      "certified_source_commit": "20dfea45063292531faad1f0431ae04a9c77c1e6",
+      "executable_sha256": "76cc018402ec17428202234666b061b8948b3f6b84ab20b417a080e307ab72ef",
+      "capture_date": "2026-12-07",
+      "platform": "macOS ARM64, Ghostty; dedicated empty demonstration profile",
+      "dataset_requirements": "Core only",
+      "redistribution": "Cleared with the credits and applicable source terms in credits.md",
+      "path": "screenshots/atlas.png",
+      "bytes": 276299,
+      "sha256": "c05c3eb691a54443751fb78166eaa35450ae39ba983e9434e2ddd995596a411d",
+      "kind": "Native window screenshot",
+      "laboratories": [
+        "Scientific Discovery Atlas"
+      ],
+      "reproduce": [
+        ":atlas"
+      ],
+      "classification": [
+        "Editorial knowledge graph"
+      ],
+      "annotation": "",
+      "sources": [
+        {
+          "attribution": "ARCHIMEDES contributors",
+          "terms": "MIT",
+          "reference": "../../LICENSE"
+        }
+      ]
+    },
+    {
+      "application_version": "1.1.0",
+      "certified_source_commit": "20dfea45063292531faad1f0431ae04a9c77c1e6",
+      "executable_sha256": "76cc018402ec17428202234666b061b8948b3f6b84ab20b417a080e307ab72ef",
+      "capture_date": "2026-12-07",
+      "platform": "macOS ARM64, Ghostty; dedicated empty demonstration profile",
+      "dataset_requirements": "Core only",
+      "redistribution": "Cleared with the credits and applicable source terms in credits.md",
+      "path": "screenshots/drafting.png",
+      "bytes": 307497,
+      "sha256": "a8f92ec328337e370d3a94b675046b1f80fcf95beff7b9dc2c1a6a0764b3eb3e",
+      "kind": "Native window screenshot",
+      "laboratories": [
+        "Precision drafting"
+      ],
+      "reproduce": [
+        ":cad → :example 03 → :circle 0,0 12"
+      ],
+      "classification": [
+        "Original engineering drawing"
+      ],
+      "annotation": "",
+      "sources": [
+        {
+          "attribution": "ARCHIMEDES contributors",
+          "terms": "MIT",
+          "reference": "../../LICENSE"
+        }
+      ]
+    },
+    {
+      "application_version": "1.1.0",
+      "certified_source_commit": "20dfea45063292531faad1f0431ae04a9c77c1e6",
+      "executable_sha256": "76cc018402ec17428202234666b061b8948b3f6b84ab20b417a080e307ab72ef",
+      "capture_date": "2026-12-07",
+      "platform": "macOS ARM64, Ghostty; dedicated empty demonstration profile",
+      "dataset_requirements": "Core only",
+      "redistribution": "Cleared with the credits and applicable source terms in credits.md",
+      "path": "screenshots/transmission.png",
+      "bytes": 543681,
+      "sha256": "342326133434a0c536562e22510c466af7248695377739a8ea605c4941c116c2",
+      "kind": "Native window screenshot",
+      "laboratories": [
+        "Compound gear train"
+      ],
+      "reproduce": [
+        ":visualize compound → Space"
+      ],
+      "classification": [
+        "Analytical model"
+      ],
+      "annotation": "",
+      "sources": [
+        {
+          "attribution": "ARCHIMEDES contributors",
+          "terms": "MIT",
+          "reference": "../../LICENSE"
+        }
+      ]
+    },
+    {
+      "application_version": "1.1.0",
+      "certified_source_commit": "20dfea45063292531faad1f0431ae04a9c77c1e6",
+      "executable_sha256": "76cc018402ec17428202234666b061b8948b3f6b84ab20b417a080e307ab72ef",
+      "capture_date": "2026-12-07",
+      "platform": "macOS ARM64, Ghostty; dedicated empty demonstration profile",
+      "dataset_requirements": "Core only",
+      "redistribution": "Cleared with the credits and applicable source terms in credits.md",
+      "path": "screenshots/screw.png",
+      "bytes": 636719,
+      "sha256": "1b74f151cbf7e67a339bf8eee5536fadb3a4b244a4062979c3f296ed1cab6b8d",
+      "kind": "Native window screenshot",
+      "laboratories": [
+        "Archimedean screw"
+      ],
+      "reproduce": [
+        ":visualize screw"
+      ],
+      "classification": [
+        "Educational reconstruction"
+      ],
+      "annotation": "",
+      "sources": [
+        {
+          "attribution": "ARCHIMEDES contributors",
+          "terms": "MIT",
+          "reference": "../../LICENSE"
+        }
+      ]
+    },
+    {
+      "application_version": "1.1.0",
+      "certified_source_commit": "20dfea45063292531faad1f0431ae04a9c77c1e6",
+      "executable_sha256": "76cc018402ec17428202234666b061b8948b3f6b84ab20b417a080e307ab72ef",
+      "capture_date": "2026-12-07",
+      "platform": "macOS ARM64, Ghostty; dedicated empty demonstration profile",
+      "dataset_requirements": "Core only",
+      "redistribution": "Cleared with the credits and applicable source terms in credits.md",
+      "path": "screenshots/saddle.png",
+      "bytes": 523536,
+      "sha256": "549225315d155c9853aa9b3dafbde40f9860c0c85d770c8c5272a3ae67849fb0",
+      "kind": "Native window screenshot",
+      "laboratories": [
+        "Mathematical surface"
+      ],
+      "reproduce": [
+        ":visualize saddle"
+      ],
+      "classification": [
+        "Analytical model"
+      ],
+      "annotation": "",
+      "sources": [
+        {
+          "attribution": "ARCHIMEDES contributors",
+          "terms": "MIT",
+          "reference": "../../LICENSE"
+        }
+      ]
+    },
+    {
+      "application_version": "1.1.0",
+      "certified_source_commit": "20dfea45063292531faad1f0431ae04a9c77c1e6",
+      "executable_sha256": "76cc018402ec17428202234666b061b8948b3f6b84ab20b417a080e307ab72ef",
+      "capture_date": "2026-12-07",
+      "platform": "macOS ARM64, Ghostty; dedicated empty demonstration profile",
+      "dataset_requirements": "Core only",
+      "redistribution": "Cleared with the credits and applicable source terms in credits.md",
+      "path": "screenshots/quantum-circuit.png",
+      "bytes": 302954,
+      "sha256": "44eb66f9a3005c6b37393e5478272693a98b4d8615441dc6ffdff278736622ca",
+      "kind": "Native window screenshot",
+      "laboratories": [
+        "Bell-state workbench"
+      ],
+      "reproduce": [
+        ":quantum bell → :run → :shots 1024"
+      ],
+      "classification": [
+        "State-vector simulation"
+      ],
+      "annotation": "",
+      "sources": [
+        {
+          "attribution": "ARCHIMEDES contributors",
+          "terms": "MIT",
+          "reference": "../../LICENSE"
+        }
+      ]
+    },
+    {
+      "application_version": "1.1.0",
+      "certified_source_commit": "20dfea45063292531faad1f0431ae04a9c77c1e6",
+      "executable_sha256": "76cc018402ec17428202234666b061b8948b3f6b84ab20b417a080e307ab72ef",
+      "capture_date": "2026-12-07",
+      "platform": "macOS ARM64, Ghostty; dedicated empty demonstration profile",
+      "dataset_requirements": "Core only",
+      "redistribution": "Cleared with the credits and applicable source terms in credits.md",
+      "path": "screenshots/bloch.png",
+      "bytes": 584726,
+      "sha256": "1cd0481652c3869774af02c396f34bf1cd9e16cd3d2af8e37084cbfb7322c81c",
+      "kind": "Native window screenshot",
+      "laboratories": [
+        "Bloch sphere"
+      ],
+      "reproduce": [
+        ":visualize bloch → drag to orbit"
+      ],
+      "classification": [
+        "Analytical single-qubit representation"
+      ],
+      "annotation": "",
+      "sources": [
+        {
+          "attribution": "ARCHIMEDES contributors",
+          "terms": "MIT",
+          "reference": "../../LICENSE"
+        }
+      ]
+    },
+    {
+      "application_version": "1.1.0",
+      "certified_source_commit": "20dfea45063292531faad1f0431ae04a9c77c1e6",
+      "executable_sha256": "76cc018402ec17428202234666b061b8948b3f6b84ab20b417a080e307ab72ef",
+      "capture_date": "2026-12-07",
+      "platform": "macOS ARM64, Ghostty; dedicated empty demonstration profile",
+      "dataset_requirements": "Core only",
+      "redistribution": "Cleared with the credits and applicable source terms in credits.md",
+      "path": "screenshots/solar.png",
+      "bytes": 363080,
+      "sha256": "6e842d6888a2420d8d98197e7b3d265596b96452da6923fec5a221dd603699f2",
+      "kind": "Native window screenshot",
+      "laboratories": [
+        "Solar system"
+      ],
+      "reproduce": [
+        ":astronomy solar"
+      ],
+      "classification": [
+        "Sourced ephemeris with orbital guides"
+      ],
+      "annotation": "",
+      "sources": [
+        {
+          "attribution": "ARCHIMEDES contributors",
+          "terms": "MIT",
+          "reference": "../../LICENSE"
+        },
+        {
+          "attribution": "NASA/JPL Solar System Dynamics, JPL Horizons and NAIF. Rendered geometric state and analytical geometry.",
+          "terms": "Retain source acknowledgment",
+          "reference": "../ASTRONOMY_DATA.md"
+        }
+      ]
+    },
+    {
+      "application_version": "1.1.0",
+      "certified_source_commit": "20dfea45063292531faad1f0431ae04a9c77c1e6",
+      "executable_sha256": "76cc018402ec17428202234666b061b8948b3f6b84ab20b417a080e307ab72ef",
+      "capture_date": "2026-12-07",
+      "platform": "macOS ARM64, Ghostty; dedicated empty demonstration profile",
+      "dataset_requirements": "Core only",
+      "redistribution": "Cleared with the credits and applicable source terms in credits.md",
+      "path": "screenshots/earth.png",
+      "bytes": 758204,
+      "sha256": "069b9bf33b14633cdceab60b3df667c1f940cc430153d406979bf5753565b8f0",
+      "kind": "Native window screenshot",
+      "laboratories": [
+        "Earth surface"
+      ],
+      "reproduce": [
+        ":astronomy surface body=Earth → drag to orbit"
+      ],
+      "classification": [
+        "Historical composite imagery and calculated illumination"
+      ],
+      "annotation": "",
+      "sources": [
+        {
+          "attribution": "ARCHIMEDES contributors",
+          "terms": "MIT",
+          "reference": "../../LICENSE"
+        },
+        {
+          "attribution": "Reto Stöckli, NASA Earth Observatory, Blue Marble Next Generation, July 2004. ARCHIMEDES reduced the map and rendered illumination.",
+          "terms": "NASA image use guidelines and credit",
+          "reference": "https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/"
+        }
+      ]
+    },
+    {
+      "application_version": "1.1.0",
+      "certified_source_commit": "20dfea45063292531faad1f0431ae04a9c77c1e6",
+      "executable_sha256": "76cc018402ec17428202234666b061b8948b3f6b84ab20b417a080e307ab72ef",
+      "capture_date": "2026-12-07",
+      "platform": "macOS ARM64, Ghostty; dedicated empty demonstration profile",
+      "dataset_requirements": "Core only",
+      "redistribution": "Cleared with the credits and applicable source terms in credits.md",
+      "path": "screenshots/saturn.png",
+      "bytes": 451283,
+      "sha256": "6392efd303f257a8725245b568078233ede9ae07d1f49e7def8bb35093e1cb8b",
+      "kind": "Native window screenshot",
+      "laboratories": [
+        "Saturn and its rings"
+      ],
+      "reproduce": [
+        ":astronomy surface body=Saturn → drag to orbit"
+      ],
+      "classification": [
+        "Idealized geometry and sourced planetary data"
+      ],
+      "annotation": "",
+      "sources": [
+        {
+          "attribution": "ARCHIMEDES contributors",
+          "terms": "MIT",
+          "reference": "../../LICENSE"
+        },
+        {
+          "attribution": "NASA/JPL Solar System Dynamics, JPL Horizons and NAIF. Rendered geometric state and analytical geometry.",
+          "terms": "Retain source acknowledgment",
+          "reference": "../ASTRONOMY_DATA.md"
+        }
+      ]
+    },
+    {
+      "application_version": "1.1.0",
+      "certified_source_commit": "20dfea45063292531faad1f0431ae04a9c77c1e6",
+      "executable_sha256": "76cc018402ec17428202234666b061b8948b3f6b84ab20b417a080e307ab72ef",
+      "capture_date": "2026-12-07",
+      "platform": "macOS ARM64, Ghostty; dedicated empty demonstration profile",
+      "dataset_requirements": "Core only",
+      "redistribution": "Cleared with the credits and applicable source terms in credits.md",
+      "path": "screenshots/schematic.png",
+      "bytes": 477606,
+      "sha256": "e5e95043a26b960ee1b177a616d6ef0f91d81d73012afe7dc71806a43641e8d5",
+      "kind": "Native window screenshot",
+      "laboratories": [
+        "Electrical circuit"
+      ],
+      "reproduce": [
+        ":electrical circuit lowpass"
+      ],
+      "classification": [
+        "Circuit simulation"
+      ],
+      "annotation": "",
+      "sources": [
+        {
+          "attribution": "ARCHIMEDES contributors",
+          "terms": "MIT",
+          "reference": "../../LICENSE"
+        }
+      ]
+    },
+    {
+      "application_version": "1.1.0",
+      "certified_source_commit": "20dfea45063292531faad1f0431ae04a9c77c1e6",
+      "executable_sha256": "76cc018402ec17428202234666b061b8948b3f6b84ab20b417a080e307ab72ef",
+      "capture_date": "2026-12-07",
+      "platform": "macOS ARM64, Ghostty; dedicated empty demonstration profile",
+      "dataset_requirements": "Core only",
+      "redistribution": "Cleared with the credits and applicable source terms in credits.md",
+      "path": "screenshots/scope.png",
+      "bytes": 578042,
+      "sha256": "5223e82bd1ed953598c28414ce3ab11ffc77715cd9c5d4d7b470dc247dac5688",
+      "kind": "Native window screenshot",
+      "laboratories": [
+        "Virtual oscilloscope"
+      ],
+      "reproduce": [
+        ":electrical instruments → :el cursor 40 → :el cursor-b 120"
+      ],
+      "classification": [
+        "Circuit simulation"
+      ],
+      "annotation": "",
+      "sources": [
+        {
+          "attribution": "ARCHIMEDES contributors",
+          "terms": "MIT",
+          "reference": "../../LICENSE"
+        }
+      ]
+    },
+    {
+      "application_version": "1.1.0",
+      "certified_source_commit": "20dfea45063292531faad1f0431ae04a9c77c1e6",
+      "executable_sha256": "76cc018402ec17428202234666b061b8948b3f6b84ab20b417a080e307ab72ef",
+      "capture_date": "2026-12-07",
+      "platform": "macOS ARM64, Ghostty; dedicated empty demonstration profile",
+      "dataset_requirements": "Core only",
+      "redistribution": "Cleared with the credits and applicable source terms in credits.md",
+      "path": "screenshots/arc16.png",
+      "bytes": 243258,
+      "sha256": "c651c9f654fcf05a5fc7de4cb3756bfc35aeffbcc1130c93d52aabf9d9310e89",
+      "kind": "Native window screenshot",
+      "laboratories": [
+        "ARC16 processor"
+      ],
+      "reproduce": [
+        ":electrical cpu sum → press . four times"
+      ],
+      "classification": [
+        "Virtual processor execution"
+      ],
+      "annotation": "",
+      "sources": [
+        {
+          "attribution": "ARCHIMEDES contributors",
+          "terms": "MIT",
+          "reference": "../../LICENSE"
+        }
+      ]
+    },
+    {
+      "application_version": "1.1.0",
+      "certified_source_commit": "20dfea45063292531faad1f0431ae04a9c77c1e6",
+      "executable_sha256": "76cc018402ec17428202234666b061b8948b3f6b84ab20b417a080e307ab72ef",
+      "capture_date": "2026-12-07",
+      "platform": "macOS ARM64, Ghostty; dedicated empty demonstration profile",
+      "dataset_requirements": "Core only",
+      "redistribution": "Cleared with the credits and applicable source terms in credits.md",
+      "path": "screenshots/caffeine.png",
+      "bytes": 318401,
+      "sha256": "88fb135598f52c7fc3621b54499d89ee033afc2165c80c66da04b9613fb53d9d",
+      "kind": "Native window screenshot",
+      "laboratories": [
+        "Molecular Studio"
+      ],
+      "reproduce": [
+        ":matter molecules CFF → :matter measure 1 2 → drag to orbit"
+      ],
+      "classification": [
+        "Computed ideal structure"
+      ],
+      "annotation": "",
+      "sources": [
+        {
+          "attribution": "wwPDB Chemical Component Dictionary, CFF ideal model. Coordinates and source connectivity rendered by ARCHIMEDES.",
+          "terms": "CC0 1.0",
+          "reference": "https://www.rcsb.org/pages/usage-policy"
+        },
+        {
+          "attribution": "ARCHIMEDES contributors",
+          "terms": "MIT",
+          "reference": "../../LICENSE"
+        }
+      ]
+    },
+    {
+      "application_version": "1.1.0",
+      "certified_source_commit": "20dfea45063292531faad1f0431ae04a9c77c1e6",
+      "executable_sha256": "76cc018402ec17428202234666b061b8948b3f6b84ab20b417a080e307ab72ef",
+      "capture_date": "2026-12-07",
+      "platform": "macOS ARM64, Ghostty; dedicated empty demonstration profile",
+      "dataset_requirements": "Core only",
+      "redistribution": "Cleared with the credits and applicable source terms in credits.md",
+      "path": "screenshots/orbital-3d.png",
+      "bytes": 464818,
+      "sha256": "b34a06dacee3c7a7264d7ca16993dc7539dbccddddd9fd6a3bc1e91bca88df95",
+      "kind": "Native window screenshot",
+      "laboratories": [
+        "Hydrogenic orbital"
+      ],
+      "reproduce": [
+        ":matter orbitals 3dxy → drag to orbit"
+      ],
+      "classification": [
+        "Analytical hydrogenic model"
+      ],
+      "annotation": "",
+      "sources": [
+        {
+          "attribution": "ARCHIMEDES contributors",
+          "terms": "MIT",
+          "reference": "../../LICENSE"
+        }
+      ]
+    },
+    {
+      "application_version": "1.1.0",
+      "certified_source_commit": "20dfea45063292531faad1f0431ae04a9c77c1e6",
+      "executable_sha256": "76cc018402ec17428202234666b061b8948b3f6b84ab20b417a080e307ab72ef",
+      "capture_date": "2026-12-07",
+      "platform": "macOS ARM64, Ghostty; dedicated empty demonstration profile",
+      "dataset_requirements": "Core only",
+      "redistribution": "Cleared with the credits and applicable source terms in credits.md",
+      "path": "screenshots/silicon.png",
+      "bytes": 275608,
+      "sha256": "eb700546765be99283dbb5b9dc8c00fae7ecc83667a354cc720620c1e84eeb94",
+      "kind": "Native window screenshot",
+      "laboratories": [
+        "Silicon crystal"
+      ],
+      "reproduce": [
+        ":matter crystals silicon"
+      ],
+      "classification": [
+        "Computed crystal structure"
+      ],
+      "annotation": "",
+      "sources": [
+        {
+          "attribution": "ARCHIMEDES contributors",
+          "terms": "MIT",
+          "reference": "../../LICENSE"
+        },
+        {
+          "attribution": "Materials Project mp-149. Jain et al., APL Materials 1, 011002 (2013). Primitive computed structure standardized and rendered as a conventional cell.",
+          "terms": "CC BY 4.0",
+          "reference": "https://materialsproject.org/materials/mp-149"
+        }
+      ]
+    },
+    {
+      "application_version": "1.1.0",
+      "certified_source_commit": "20dfea45063292531faad1f0431ae04a9c77c1e6",
+      "executable_sha256": "76cc018402ec17428202234666b061b8948b3f6b84ab20b417a080e307ab72ef",
+      "capture_date": "2026-12-07",
+      "platform": "macOS ARM64, Ghostty; dedicated empty demonstration profile",
+      "dataset_requirements": "Core only",
+      "redistribution": "Cleared with the credits and applicable source terms in credits.md",
+      "path": "screenshots/cms.png",
+      "bytes": 380960,
+      "sha256": "6d8b4788b778b0ef85dbd06bee4a76833fab581e63434b9692e29abb1c75c745",
+      "kind": "Native window screenshot",
+      "laboratories": [
+        "Collision Observatory"
+      ],
+      "reproduce": [
+        ":matter collisions candidate → drag to orbit"
+      ],
+      "classification": [
+        "Recorded event and reconstructed objects"
+      ],
+      "annotation": "",
+      "sources": [
+        {
+          "attribution": "Thomas McCauley (2014), Higgs candidate events for use in education and outreach, CMS, CERN Open Data Portal, DOI 10.7483/OPENDATA.CMS.N9MJ.QEEC. ARCHIMEDES renders a bounded selection.",
+          "terms": "CC0 1.0",
+          "reference": "https://opendata.cern.ch/record/300"
+        },
+        {
+          "attribution": "ARCHIMEDES contributors",
+          "terms": "MIT",
+          "reference": "../../LICENSE"
+        }
+      ]
+    },
+    {
+      "application_version": "1.1.0",
+      "certified_source_commit": "20dfea45063292531faad1f0431ae04a9c77c1e6",
+      "executable_sha256": "76cc018402ec17428202234666b061b8948b3f6b84ab20b417a080e307ab72ef",
+      "capture_date": "2026-12-07",
+      "platform": "macOS ARM64, Ghostty; dedicated empty demonstration profile",
+      "dataset_requirements": "Core only",
+      "redistribution": "Cleared with the credits and applicable source terms in credits.md",
+      "path": "screenshots/notebook.png",
+      "bytes": 256050,
+      "sha256": "7cb705cffa165bdef8e8e75b726e2e711f7ced9fb8c43f8d50b07fd8fd41394c",
+      "kind": "Native window screenshot",
+      "laboratories": [
+        "Personal research"
+      ],
+      "reproduce": [
+        ":capture Photon pair | CMS educational event → :matter molecules CFF → :capture Caffeine | Ideal CCD coordinates → :notebook"
+      ],
+      "classification": [
+        "New demonstration notebook with public data"
+      ],
+      "annotation": "",
+      "sources": [
+        {
+          "attribution": "wwPDB Chemical Component Dictionary, CFF ideal model. Coordinates and source connectivity rendered by ARCHIMEDES.",
+          "terms": "CC0 1.0",
+          "reference": "https://www.rcsb.org/pages/usage-policy"
+        },
+        {
+          "attribution": "Thomas McCauley (2014), Higgs candidate events for use in education and outreach, CMS, CERN Open Data Portal, DOI 10.7483/OPENDATA.CMS.N9MJ.QEEC. ARCHIMEDES renders a bounded selection.",
+          "terms": "CC0 1.0",
+          "reference": "https://opendata.cern.ch/record/300"
+        },
+        {
+          "attribution": "ARCHIMEDES contributors",
+          "terms": "MIT",
+          "reference": "../../LICENSE"
+        }
+      ]
+    },
+    {
+      "application_version": "1.1.0",
+      "certified_source_commit": "20dfea45063292531faad1f0431ae04a9c77c1e6",
+      "executable_sha256": "76cc018402ec17428202234666b061b8948b3f6b84ab20b417a080e307ab72ef",
+      "capture_date": "2026-12-07",
+      "platform": "macOS ARM64, Ghostty; dedicated empty demonstration profile",
+      "dataset_requirements": "Core only",
+      "redistribution": "Cleared with the credits and applicable source terms in credits.md",
+      "path": "screenshots/archive.png",
+      "bytes": 1205266,
+      "sha256": "9f018cc789dcd6d777910fb0b73b267bfd70f20d3a9f2c2ad5a2a0250c671ea7",
+      "kind": "Native window screenshot",
+      "laboratories": [
+        "Intelligence Archive"
+      ],
+      "reproduce": [
+        ":archive"
+      ],
+      "classification": [
+        "Editorial collection and historical photograph"
+      ],
+      "annotation": "",
+      "sources": [
+        {
+          "attribution": "ARCHIMEDES contributors",
+          "terms": "MIT",
+          "reference": "../../LICENSE"
+        },
+        {
+          "attribution": "Ferdinand Schmutzer, 1921, restoration by Adam Cuerden",
+          "terms": "Public-domain reproduction",
+          "reference": "https://commons.wikimedia.org/wiki/File:Einstein_1921_by_F_Schmutzer_-_restoration.jpg"
+        }
+      ]
+    },
+    {
+      "application_version": "1.1.0",
+      "certified_source_commit": "20dfea45063292531faad1f0431ae04a9c77c1e6",
+      "executable_sha256": "76cc018402ec17428202234666b061b8948b3f6b84ab20b417a080e307ab72ef",
+      "capture_date": "2026-12-07",
+      "platform": "macOS ARM64, Ghostty; dedicated empty demonstration profile",
+      "dataset_requirements": "Core only",
+      "redistribution": "Cleared with the credits and applicable source terms in credits.md",
+      "path": "animations/drafting.webp",
+      "bytes": 170836,
+      "sha256": "ab4f1f98dd608f00b1134a8af03a5c5e875e2abae6b00397dbc2b0e2b2fb7719",
+      "kind": "Loop from native recording",
+      "laboratories": [
+        "Precision drafting"
+      ],
+      "reproduce": [
+        ":cad → :example 03 → :circle 0,0 12"
+      ],
+      "classification": [
+        "Original engineering drawing"
+      ],
+      "annotation": "1× wall time, 8 frames per second. Pan the construction with arrow keys.",
+      "sources": [
+        {
+          "attribution": "ARCHIMEDES contributors",
+          "terms": "MIT",
+          "reference": "../../LICENSE"
+        }
+      ]
+    },
+    {
+      "application_version": "1.1.0",
+      "certified_source_commit": "20dfea45063292531faad1f0431ae04a9c77c1e6",
+      "executable_sha256": "76cc018402ec17428202234666b061b8948b3f6b84ab20b417a080e307ab72ef",
+      "capture_date": "2026-12-07",
+      "platform": "macOS ARM64, Ghostty; dedicated empty demonstration profile",
+      "dataset_requirements": "Core only",
+      "redistribution": "Cleared with the credits and applicable source terms in credits.md",
+      "path": "animations/transmission.webp",
+      "bytes": 397206,
+      "sha256": "49151cc49aa56f298ef927abd4d04a41385101e312a63228f3d5349c3b17ee62",
+      "kind": "Loop from native recording",
+      "laboratories": [
+        "Compound gear train"
+      ],
+      "reproduce": [
+        ":visualize compound → Space"
+      ],
+      "classification": [
+        "Analytical model"
+      ],
+      "annotation": "1× wall time, 8 frames per second. ",
+      "sources": [
+        {
+          "attribution": "ARCHIMEDES contributors",
+          "terms": "MIT",
+          "reference": "../../LICENSE"
+        }
+      ]
+    },
+    {
+      "application_version": "1.1.0",
+      "certified_source_commit": "20dfea45063292531faad1f0431ae04a9c77c1e6",
+      "executable_sha256": "76cc018402ec17428202234666b061b8948b3f6b84ab20b417a080e307ab72ef",
+      "capture_date": "2026-12-07",
+      "platform": "macOS ARM64, Ghostty; dedicated empty demonstration profile",
+      "dataset_requirements": "Core only",
+      "redistribution": "Cleared with the credits and applicable source terms in credits.md",
+      "path": "animations/bell.webp",
+      "bytes": 267856,
+      "sha256": "09de1e6303328dd95412629ba5796bcce53747757405fa7a28a2c6eb9bf1023a",
+      "kind": "Loop from native recording",
+      "laboratories": [
+        "Bell-state workbench"
+      ],
+      "reproduce": [
+        ":quantum bell → :run → :shots 1024"
+      ],
+      "classification": [
+        "State-vector simulation"
+      ],
+      "annotation": "1× wall time, 8 frames per second. Build the Bell circuit with :new 2, :gate h 0, :gate cx 0 1 and :run.",
+      "sources": [
+        {
+          "attribution": "ARCHIMEDES contributors",
+          "terms": "MIT",
+          "reference": "../../LICENSE"
+        }
+      ]
+    },
+    {
+      "application_version": "1.1.0",
+      "certified_source_commit": "20dfea45063292531faad1f0431ae04a9c77c1e6",
+      "executable_sha256": "76cc018402ec17428202234666b061b8948b3f6b84ab20b417a080e307ab72ef",
+      "capture_date": "2026-12-07",
+      "platform": "macOS ARM64, Ghostty; dedicated empty demonstration profile",
+      "dataset_requirements": "Core only",
+      "redistribution": "Cleared with the credits and applicable source terms in credits.md",
+      "path": "animations/bloch.webp",
+      "bytes": 168812,
+      "sha256": "558c356807c2a25a462c44f47422f109d7dcbb69b87208388d47e79215174cb3",
+      "kind": "Loop from native recording",
+      "laboratories": [
+        "Bloch sphere"
+      ],
+      "reproduce": [
+        ":visualize bloch → drag to orbit"
+      ],
+      "classification": [
+        "Analytical single-qubit representation"
+      ],
+      "annotation": "1× wall time, 8 frames per second. ",
+      "sources": [
+        {
+          "attribution": "ARCHIMEDES contributors",
+          "terms": "MIT",
+          "reference": "../../LICENSE"
+        }
+      ]
+    },
+    {
+      "application_version": "1.1.0",
+      "certified_source_commit": "20dfea45063292531faad1f0431ae04a9c77c1e6",
+      "executable_sha256": "76cc018402ec17428202234666b061b8948b3f6b84ab20b417a080e307ab72ef",
+      "capture_date": "2026-12-07",
+      "platform": "macOS ARM64, Ghostty; dedicated empty demonstration profile",
+      "dataset_requirements": "Core only",
+      "redistribution": "Cleared with the credits and applicable source terms in credits.md",
+      "path": "animations/saturn.webp",
+      "bytes": 96950,
+      "sha256": "b755b2a50d83e55b2a262838591097dd805daec136dd3d195985c14523f2865d",
+      "kind": "Loop from native recording",
+      "laboratories": [
+        "Saturn and its rings"
+      ],
+      "reproduce": [
+        ":astronomy surface body=Saturn → drag to orbit"
+      ],
+      "classification": [
+        "Idealized geometry and sourced planetary data"
+      ],
+      "annotation": "1× wall time, 8 frames per second. ",
+      "sources": [
+        {
+          "attribution": "ARCHIMEDES contributors",
+          "terms": "MIT",
+          "reference": "../../LICENSE"
+        },
+        {
+          "attribution": "NASA/JPL Solar System Dynamics, JPL Horizons and NAIF. Rendered geometric state and analytical geometry.",
+          "terms": "Retain source acknowledgment",
+          "reference": "../ASTRONOMY_DATA.md"
+        }
+      ]
+    },
+    {
+      "application_version": "1.1.0",
+      "certified_source_commit": "20dfea45063292531faad1f0431ae04a9c77c1e6",
+      "executable_sha256": "76cc018402ec17428202234666b061b8948b3f6b84ab20b417a080e307ab72ef",
+      "capture_date": "2026-12-07",
+      "platform": "macOS ARM64, Ghostty; dedicated empty demonstration profile",
+      "dataset_requirements": "Core only",
+      "redistribution": "Cleared with the credits and applicable source terms in credits.md",
+      "path": "animations/scope.webp",
+      "bytes": 213070,
+      "sha256": "b9c2b500632b067f4f0c38bb968b35d590b9efc2661b986d5fa83efd47b250ff",
+      "kind": "Loop from native recording",
+      "laboratories": [
+        "Virtual oscilloscope"
+      ],
+      "reproduce": [
+        ":electrical instruments → :el cursor 40 → :el cursor-b 120"
+      ],
+      "classification": [
+        "Circuit simulation"
+      ],
+      "annotation": "1× wall time, 8 frames per second. Press Space to run the acquisition.",
+      "sources": [
+        {
+          "attribution": "ARCHIMEDES contributors",
+          "terms": "MIT",
+          "reference": "../../LICENSE"
+        }
+      ]
+    },
+    {
+      "application_version": "1.1.0",
+      "certified_source_commit": "20dfea45063292531faad1f0431ae04a9c77c1e6",
+      "executable_sha256": "76cc018402ec17428202234666b061b8948b3f6b84ab20b417a080e307ab72ef",
+      "capture_date": "2026-12-07",
+      "platform": "macOS ARM64, Ghostty; dedicated empty demonstration profile",
+      "dataset_requirements": "Core only",
+      "redistribution": "Cleared with the credits and applicable source terms in credits.md",
+      "path": "animations/caffeine.webp",
+      "bytes": 114080,
+      "sha256": "be8ce253c313fd53b651ac2877616a8a66d15af0e434e09542f88dd1bc1a781e",
+      "kind": "Loop from native recording",
+      "laboratories": [
+        "Molecular Studio"
+      ],
+      "reproduce": [
+        ":matter molecules CFF → :matter measure 1 2 → drag to orbit"
+      ],
+      "classification": [
+        "Computed ideal structure"
+      ],
+      "annotation": "1× wall time, 8 frames per second. ",
+      "sources": [
+        {
+          "attribution": "wwPDB Chemical Component Dictionary, CFF ideal model. Coordinates and source connectivity rendered by ARCHIMEDES.",
+          "terms": "CC0 1.0",
+          "reference": "https://www.rcsb.org/pages/usage-policy"
+        },
+        {
+          "attribution": "ARCHIMEDES contributors",
+          "terms": "MIT",
+          "reference": "../../LICENSE"
+        }
+      ]
+    },
+    {
+      "application_version": "1.1.0",
+      "certified_source_commit": "20dfea45063292531faad1f0431ae04a9c77c1e6",
+      "executable_sha256": "76cc018402ec17428202234666b061b8948b3f6b84ab20b417a080e307ab72ef",
+      "capture_date": "2026-12-07",
+      "platform": "macOS ARM64, Ghostty; dedicated empty demonstration profile",
+      "dataset_requirements": "Core only",
+      "redistribution": "Cleared with the credits and applicable source terms in credits.md",
+      "path": "animations/cms.webp",
+      "bytes": 198002,
+      "sha256": "f41293cb205bfa85e90f83757f9ec6529cb4263b36f6681d72bf18f45d7647d3",
+      "kind": "Loop from native recording",
+      "laboratories": [
+        "Collision Observatory"
+      ],
+      "reproduce": [
+        ":matter collisions candidate → drag to orbit"
+      ],
+      "classification": [
+        "Recorded event and reconstructed objects"
+      ],
+      "annotation": "1× wall time, 8 frames per second. ",
+      "sources": [
+        {
+          "attribution": "Thomas McCauley (2014), Higgs candidate events for use in education and outreach, CMS, CERN Open Data Portal, DOI 10.7483/OPENDATA.CMS.N9MJ.QEEC. ARCHIMEDES renders a bounded selection.",
+          "terms": "CC0 1.0",
+          "reference": "https://opendata.cern.ch/record/300"
+        },
+        {
+          "attribution": "ARCHIMEDES contributors",
+          "terms": "MIT",
+          "reference": "../../LICENSE"
+        }
+      ]
+    },
+    {
+      "application_version": "1.1.0",
+      "certified_source_commit": "20dfea45063292531faad1f0431ae04a9c77c1e6",
+      "executable_sha256": "76cc018402ec17428202234666b061b8948b3f6b84ab20b417a080e307ab72ef",
+      "capture_date": "2026-12-07",
+      "platform": "macOS ARM64, Ghostty; dedicated empty demonstration profile",
+      "dataset_requirements": "Core only",
+      "redistribution": "Cleared with the credits and applicable source terms in credits.md",
+      "path": "hero/workstation-montage.jpg",
+      "bytes": 232193,
+      "sha256": "8452ceae3126a5f752138d77267be6a8211c3ef31c338981c53771dce917623b",
+      "kind": "Editorial montage",
+      "laboratories": [
+        "Compound gear train",
+        "Saturn and its rings",
+        "Hydrogenic orbital"
+      ],
+      "reproduce": [
+        ":visualize compound → Space",
+        ":astronomy surface body=Saturn → drag to orbit",
+        ":matter orbitals 3dxy → drag to orbit"
+      ],
+      "classification": [
+        "Analytical model",
+        "Idealized geometry and sourced planetary data",
+        "Analytical hydrogenic model"
+      ],
+      "annotation": "Three labeled crops from distinct genuine views. Typeset title and captions.",
+      "sources": [
+        {
+          "attribution": "ARCHIMEDES contributors",
+          "terms": "MIT",
+          "reference": "../../LICENSE"
+        },
+        {
+          "attribution": "NASA/JPL Solar System Dynamics, JPL Horizons and NAIF. Rendered geometric state and analytical geometry.",
+          "terms": "Retain source acknowledgment",
+          "reference": "../ASTRONOMY_DATA.md"
+        }
+      ]
+    },
+    {
+      "application_version": "1.1.0",
+      "certified_source_commit": "20dfea45063292531faad1f0431ae04a9c77c1e6",
+      "executable_sha256": "76cc018402ec17428202234666b061b8948b3f6b84ab20b417a080e307ab72ef",
+      "capture_date": "2026-12-07",
+      "platform": "macOS ARM64, Ghostty; dedicated empty demonstration profile",
+      "dataset_requirements": "Core only",
+      "redistribution": "Cleared with the credits and applicable source terms in credits.md",
+      "path": "hero/social-preview.jpg",
+      "bytes": 153594,
+      "sha256": "bb05d446074f6989e3c42b46de3a452a7c26b4eae628ed652cc266363fb30a15",
+      "kind": "Editorial montage",
+      "laboratories": [
+        "Compound gear train",
+        "Saturn and its rings",
+        "Hydrogenic orbital"
+      ],
+      "reproduce": [
+        ":visualize compound → Space",
+        ":astronomy surface body=Saturn → drag to orbit",
+        ":matter orbitals 3dxy → drag to orbit"
+      ],
+      "classification": [
+        "Analytical model",
+        "Idealized geometry and sourced planetary data",
+        "Analytical hydrogenic model"
+      ],
+      "annotation": "Three labeled crops from distinct genuine views. Typeset title and captions.",
+      "sources": [
+        {
+          "attribution": "ARCHIMEDES contributors",
+          "terms": "MIT",
+          "reference": "../../LICENSE"
+        },
+        {
+          "attribution": "NASA/JPL Solar System Dynamics, JPL Horizons and NAIF. Rendered geometric state and analytical geometry.",
+          "terms": "Retain source acknowledgment",
+          "reference": "../ASTRONOMY_DATA.md"
+        }
+      ]
+    },
+    {
+      "application_version": "1.1.0",
+      "certified_source_commit": "20dfea45063292531faad1f0431ae04a9c77c1e6",
+      "executable_sha256": "76cc018402ec17428202234666b061b8948b3f6b84ab20b417a080e307ab72ef",
+      "capture_date": "2026-12-07",
+      "platform": "macOS ARM64, Ghostty; dedicated empty demonstration profile",
+      "dataset_requirements": "Core only",
+      "redistribution": "Cleared with the credits and applicable source terms in credits.md",
+      "path": "demonstrations/workstation.mp4",
+      "bytes": 2067537,
+      "sha256": "8dfe00c4f3f8b21b84e3b6c5e087945316aabc07e7f658a4fd3cf5ab56dcd03c",
+      "kind": "Edited native screen recordings",
+      "laboratories": [
+        "Frontispiece",
+        "Scientific Discovery Atlas",
+        "Precision drafting",
+        "Compound gear train",
+        "Bell-state workbench",
+        "Bloch sphere",
+        "Earth surface",
+        "Saturn and its rings",
+        "Virtual oscilloscope",
+        "ARC16 processor",
+        "Molecular Studio",
+        "Hydrogenic orbital",
+        "Collision Observatory",
+        "Personal research"
+      ],
+      "reproduce": [
+        "Open ARCHIMEDES with its intro enabled.",
+        ":atlas",
+        ":cad → :example 03 → :circle 0,0 12",
+        ":visualize compound → Space",
+        ":quantum bell → :run → :shots 1024",
+        ":visualize bloch → drag to orbit",
+        ":astronomy surface body=Earth → drag to orbit",
+        ":astronomy surface body=Saturn → drag to orbit",
+        ":electrical instruments → :el cursor 40 → :el cursor-b 120",
+        ":electrical cpu sum → press . four times",
+        ":matter molecules CFF → :matter measure 1 2 → drag to orbit",
+        ":matter orbitals 3dxy → drag to orbit",
+        ":matter collisions candidate → drag to orbit",
+        ":capture Photon pair | CMS educational event → :matter molecules CFF → :capture Caffeine | Ideal CCD coordinates → :notebook"
+      ],
+      "classification": [
+        "Historical portrait",
+        "Editorial knowledge graph",
+        "Original engineering drawing",
+        "Analytical model",
+        "State-vector simulation",
+        "Analytical single-qubit representation",
+        "Historical composite imagery and calculated illumination",
+        "Idealized geometry and sourced planetary data",
+        "Circuit simulation",
+        "Virtual processor execution",
+        "Computed ideal structure",
+        "Analytical hydrogenic model",
+        "Recorded event and reconstructed objects",
+        "New demonstration notebook with public data"
+      ],
+      "annotation": "1× wall time; presentation encoded at 24 fps. The three ring bands and the orbital are modeled.",
+      "sources": [
+        {
+          "attribution": "wwPDB Chemical Component Dictionary, CFF ideal model. Coordinates and source connectivity rendered by ARCHIMEDES.",
+          "terms": "CC0 1.0",
+          "reference": "https://www.rcsb.org/pages/usage-policy"
+        },
+        {
+          "attribution": "Thomas McCauley (2014), Higgs candidate events for use in education and outreach, CMS, CERN Open Data Portal, DOI 10.7483/OPENDATA.CMS.N9MJ.QEEC. ARCHIMEDES renders a bounded selection.",
+          "terms": "CC0 1.0",
+          "reference": "https://opendata.cern.ch/record/300"
+        },
+        {
+          "attribution": "ARCHIMEDES contributors",
+          "terms": "MIT",
+          "reference": "../../LICENSE"
+        },
+        {
+          "attribution": "Reto Stöckli, NASA Earth Observatory, Blue Marble Next Generation, July 2004. ARCHIMEDES reduced the map and rendered illumination.",
+          "terms": "NASA image use guidelines and credit",
+          "reference": "https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/"
+        },
+        {
+          "attribution": "Domenico Fetti, Portrait of a Scholar, c. 1620, Gemäldegalerie Alte Meister, Dresden. Identification of the sitter is uncertain.",
+          "terms": "Public-domain reproduction",
+          "reference": "https://commons.wikimedia.org/wiki/File:Domenico-Fetti_Archimedes_1620.jpg"
+        },
+        {
+          "attribution": "NASA/JPL Solar System Dynamics, JPL Horizons and NAIF. Rendered geometric state and analytical geometry.",
+          "terms": "Retain source acknowledgment",
+          "reference": "../ASTRONOMY_DATA.md"
+        }
+      ]
+    }
+  ]
+}

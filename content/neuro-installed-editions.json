@@ -1,0 +1,3216 @@
+{
+  "schema": 1,
+  "redistribution": "Exclude each unresolved file from source, binary and public media. Commercial rights and derivative obligations unresolved. The file digest identifies the installed edition. Sources identify original inputs prior to processing.",
+  "files": [
+    {
+      "pack": "worm",
+      "file": "witvliet-d8-head24-v1.json",
+      "bytes": 71060,
+      "sha256": "2e72925740375c4ed305c51c5571e2ff7c31fedfc8e7845006eb5eb4082ce7ec",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/dwitvliet/nature2021/0646af9d25896ae660f97d462eab2d67282f5625/data/skeletons/Dataset8_skeletons.json",
+          "sha256": "660bbca51439287adcc7cf600de0942e8c2f69d40b1bbd2526f299a08ce7487f"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/dwitvliet/nature2021/0646af9d25896ae660f97d462eab2d67282f5625/data/synapses/Dataset8_synapses.json",
+          "sha256": "234ff5d5e88d004329898330ad17548afa9cfd66b11c6496d812e1a7798b4282"
+        }
+      ],
+      "attribution": "Witvliet et al., Nature 596 (2021), specimen 8.",
+      "terms": "Exact GitHub JSON files not cleared for redistribution. Separate Zenodo mesh deposit has CC BY 4.0.",
+      "classification": "E",
+      "edition": "Pinned acquisition 660bbca51439"
+    },
+    {
+      "pack": "flywire630",
+      "file": "2023_03_23_completeness_630_final.csv",
+      "bytes": 3057611,
+      "sha256": "e6b71e17671a9bdb05f55e4bc6774640a1418cb7a05125e0fc994ad40f9bfdfb",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/philshiu/Drosophila_brain_model/91bdd1e7dcf193f3e7ca5a8933497fcef63b7960/2023_03_23_completeness_630_final.csv",
+          "sha256": "e6b71e17671a9bdb05f55e4bc6774640a1418cb7a05125e0fc994ad40f9bfdfb"
+        }
+      ],
+      "attribution": "FlyWire Consortium; Shiu et al., Nature 634 (2024); Schlegel and Jefferis, v630 skeletons.",
+      "terms": "Private local pack. MIT code license is not evidence of redistribution rights for the upstream connectivity tables and skeletons.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "2023_03_23_connectivity_630_final.parquet",
+      "bytes": 86630944,
+      "sha256": "94db8c650533bc36ffa3223f2e62325d5648b8d6bd31c3a4e1c804628c7557b3",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/philshiu/Drosophila_brain_model/91bdd1e7dcf193f3e7ca5a8933497fcef63b7960/2023_03_23_connectivity_630_final.parquet",
+          "sha256": "94db8c650533bc36ffa3223f2e62325d5648b8d6bd31c3a4e1c804628c7557b3"
+        }
+      ],
+      "attribution": "FlyWire Consortium; Shiu et al., Nature 634 (2024); Schlegel and Jefferis, v630 skeletons.",
+      "terms": "Private local pack. MIT code license is not evidence of redistribution rights for the upstream connectivity tables and skeletons.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940603895584.skel",
+      "bytes": 26328,
+      "sha256": "c298b5efb83b01d3156cbd29783950c2504950af342b221a2774c4c6576b6394",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940603895584",
+          "sha256": "c298b5efb83b01d3156cbd29783950c2504950af342b221a2774c4c6576b6394"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940604395622.skel",
+      "bytes": 87504,
+      "sha256": "7c099df7a4a054aff83f3da154115a7ebe067c14b54ac513b0f27125b0b6a191",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940604395622",
+          "sha256": "7c099df7a4a054aff83f3da154115a7ebe067c14b54ac513b0f27125b0b6a191"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940607208540.skel",
+      "bytes": 16776,
+      "sha256": "fcd6ca3e13d2b6a5b0c98545f5dc6f5a81c424141171f0194b9fab9f98f8d00b",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940607208540",
+          "sha256": "fcd6ca3e13d2b6a5b0c98545f5dc6f5a81c424141171f0194b9fab9f98f8d00b"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940607869193.skel",
+      "bytes": 44568,
+      "sha256": "9226642d69feecc17eab2e6deb5805aa0b4fc71f47a51af8e1265b64794c3a59",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940607869193",
+          "sha256": "9226642d69feecc17eab2e6deb5805aa0b4fc71f47a51af8e1265b64794c3a59"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940608090581.skel",
+      "bytes": 32088,
+      "sha256": "cd674af5b251e5c616f7063d38571338377619a13dbb07a6ec6221154a6f858e",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940608090581",
+          "sha256": "cd674af5b251e5c616f7063d38571338377619a13dbb07a6ec6221154a6f858e"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940608345867.skel",
+      "bytes": 19800,
+      "sha256": "711931ac6cdf5e91cd2c19bbb35dc9decdf273eadb1bf18cf806437c5180ef89",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940608345867",
+          "sha256": "711931ac6cdf5e91cd2c19bbb35dc9decdf273eadb1bf18cf806437c5180ef89"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940608970453.skel",
+      "bytes": 58056,
+      "sha256": "737ecf2fda774c1a62b89722caf9a413fe48d0be66873d44ebdec8198fd664ea",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940608970453",
+          "sha256": "737ecf2fda774c1a62b89722caf9a413fe48d0be66873d44ebdec8198fd664ea"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940609934365.skel",
+      "bytes": 5328,
+      "sha256": "b17764bca1be5273daff8d5c28764f6a3f842b40dd88e224b229dc761fc03c60",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940609934365",
+          "sha256": "b17764bca1be5273daff8d5c28764f6a3f842b40dd88e224b229dc761fc03c60"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940610529656.skel",
+      "bytes": 22248,
+      "sha256": "9279a4511d456f3715813ffbc7f51447e9ac44aa66267389cc06c2645afe055c",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940610529656",
+          "sha256": "9279a4511d456f3715813ffbc7f51447e9ac44aa66267389cc06c2645afe055c"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940610699187.skel",
+      "bytes": 137928,
+      "sha256": "cb8b02ddde69eb24171f61b8651eb3c484bd15aaf3316862b7cb8455a5136ac3",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940610699187",
+          "sha256": "cb8b02ddde69eb24171f61b8651eb3c484bd15aaf3316862b7cb8455a5136ac3"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940610739666.skel",
+      "bytes": 11976,
+      "sha256": "1a7b449f487ad59f65e10889e59ad0e829876077177d3245b623ab198e18723e",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940610739666",
+          "sha256": "1a7b449f487ad59f65e10889e59ad0e829876077177d3245b623ab198e18723e"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940610768994.skel",
+      "bytes": 38904,
+      "sha256": "d9f412909971af1bddad3d1c5058c67969de119fe57e9c54759b6bdb8b8cad9f",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940610768994",
+          "sha256": "d9f412909971af1bddad3d1c5058c67969de119fe57e9c54759b6bdb8b8cad9f"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940610876770.skel",
+      "bytes": 36264,
+      "sha256": "2a639241caadbb6ae8faf62b26d98aac7260b2724ac9e746ed984e17aad3015f",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940610876770",
+          "sha256": "2a639241caadbb6ae8faf62b26d98aac7260b2724ac9e746ed984e17aad3015f"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940611048306.skel",
+      "bytes": 36480,
+      "sha256": "fabfb30dfaf82c205822c19474e5655c0c34447db313d3327d2f413a761a7761",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940611048306",
+          "sha256": "fabfb30dfaf82c205822c19474e5655c0c34447db313d3327d2f413a761a7761"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940612783218.skel",
+      "bytes": 38016,
+      "sha256": "b8b8dc3c63c44e6409a938bae0676886d61bc2229768ea9fdfd84da7023601a0",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940612783218",
+          "sha256": "b8b8dc3c63c44e6409a938bae0676886d61bc2229768ea9fdfd84da7023601a0"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940612924054.skel",
+      "bytes": 21816,
+      "sha256": "17b4d37d2116e52bd9e4160fbcb29f9c62dfbc3b6baaed4c770281c884979c27",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940612924054",
+          "sha256": "17b4d37d2116e52bd9e4160fbcb29f9c62dfbc3b6baaed4c770281c884979c27"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940612953714.skel",
+      "bytes": 87312,
+      "sha256": "c55ebb1b3826576cf9a45eab0de17fb6055ec715a6c401715dca3c11cb5bfdec",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940612953714",
+          "sha256": "c55ebb1b3826576cf9a45eab0de17fb6055ec715a6c401715dca3c11cb5bfdec"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940613098134.skel",
+      "bytes": 30696,
+      "sha256": "16839ba2ba162c45dcff9789b1e9938406b7dfda5da835e3ab1a26ee7b2fa29c",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940613098134",
+          "sha256": "16839ba2ba162c45dcff9789b1e9938406b7dfda5da835e3ab1a26ee7b2fa29c"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940613867682.skel",
+      "bytes": 23544,
+      "sha256": "bf895a402d48455027008e7996440c46e3573dd50fb1ec8443b9c1a47f3eca09",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940613867682",
+          "sha256": "bf895a402d48455027008e7996440c46e3573dd50fb1ec8443b9c1a47f3eca09"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940613871527.skel",
+      "bytes": 131616,
+      "sha256": "0f0166dad3d53228bc9802cd961771ac43bc0be4fae60b884f085da2b4e2a100",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940613871527",
+          "sha256": "0f0166dad3d53228bc9802cd961771ac43bc0be4fae60b884f085da2b4e2a100"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940614042822.skel",
+      "bytes": 30528,
+      "sha256": "d74fad1b1d3ea3d50d9da469f47027c99735a1682124bbfdf8b05e75b70d45c6",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940614042822",
+          "sha256": "d74fad1b1d3ea3d50d9da469f47027c99735a1682124bbfdf8b05e75b70d45c6"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940614514886.skel",
+      "bytes": 3264,
+      "sha256": "5a6eeef82e2c40978a74dac4f70933960c33f6282074236a915c2bd998c3cde0",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940614514886",
+          "sha256": "5a6eeef82e2c40978a74dac4f70933960c33f6282074236a915c2bd998c3cde0"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940614705810.skel",
+      "bytes": 114456,
+      "sha256": "edfc7a4226312e01f5ac341e9d5305b9fe97dc57c8647d315ecd81277642c5f0",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940614705810",
+          "sha256": "edfc7a4226312e01f5ac341e9d5305b9fe97dc57c8647d315ecd81277642c5f0"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940614723495.skel",
+      "bytes": 11784,
+      "sha256": "d6a94c65db82b27f351969897e3e860b2daf9d0d59a76ee4dc87fba1e76b83fe",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940614723495",
+          "sha256": "d6a94c65db82b27f351969897e3e860b2daf9d0d59a76ee4dc87fba1e76b83fe"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940614811078.skel",
+      "bytes": 31896,
+      "sha256": "806f74a341c332602a4d3c9b29988d89bd2a1daabb5aa355a75b1abf19b95ad7",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940614811078",
+          "sha256": "806f74a341c332602a4d3c9b29988d89bd2a1daabb5aa355a75b1abf19b95ad7"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940614890902.skel",
+      "bytes": 20856,
+      "sha256": "917f4cc81d5a9b4820057d781324ee31bb7233725a6c55d6c49a1080057309e6",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940614890902",
+          "sha256": "917f4cc81d5a9b4820057d781324ee31bb7233725a6c55d6c49a1080057309e6"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940614953565.skel",
+      "bytes": 37512,
+      "sha256": "d0ec9b0a5f9c1a603feb9ce4112d00cd1a3ce126f6b281f336aae83432f2d73b",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940614953565",
+          "sha256": "d0ec9b0a5f9c1a603feb9ce4112d00cd1a3ce126f6b281f336aae83432f2d73b"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940614993164.skel",
+      "bytes": 14736,
+      "sha256": "46dc6437c167534a1d8ea7eaf99b80b69e0f06966cfbc44c05ea75b388faac5f",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940614993164",
+          "sha256": "46dc6437c167534a1d8ea7eaf99b80b69e0f06966cfbc44c05ea75b388faac5f"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940615139326.skel",
+      "bytes": 8736,
+      "sha256": "8a1ee47b3b363f9a0bc2608861a13ede1f2b04937d07de72b0a296b80d61fde2",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940615139326",
+          "sha256": "8a1ee47b3b363f9a0bc2608861a13ede1f2b04937d07de72b0a296b80d61fde2"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940615177099.skel",
+      "bytes": 43008,
+      "sha256": "6150a6a43181ca5f814ebc1df9fe7ea7175c158daa2b1b6f556963d685301097",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940615177099",
+          "sha256": "6150a6a43181ca5f814ebc1df9fe7ea7175c158daa2b1b6f556963d685301097"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940615225055.skel",
+      "bytes": 7920,
+      "sha256": "c3485bef353558c98a70c63691f09096fff461a7309f868ad88e3a9111180d56",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940615225055",
+          "sha256": "c3485bef353558c98a70c63691f09096fff461a7309f868ad88e3a9111180d56"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940615387846.skel",
+      "bytes": 5832,
+      "sha256": "0f12ba8b373faa894527e5cb2e6462f1deec9849837ad27935462968847c0a0f",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940615387846",
+          "sha256": "0f12ba8b373faa894527e5cb2e6462f1deec9849837ad27935462968847c0a0f"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940615581140.skel",
+      "bytes": 24984,
+      "sha256": "094e1abb371e14bab2f247d9f4a0f2af35f22ab7c41a890d8b368ed1c680e057",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940615581140",
+          "sha256": "094e1abb371e14bab2f247d9f4a0f2af35f22ab7c41a890d8b368ed1c680e057"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940615600690.skel",
+      "bytes": 19776,
+      "sha256": "21e011b6001b1e27a2c2b4cf12ee2d0fa3faf4bf0bf3349c625422d273666a95",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940615600690",
+          "sha256": "21e011b6001b1e27a2c2b4cf12ee2d0fa3faf4bf0bf3349c625422d273666a95"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940615606489.skel",
+      "bytes": 43536,
+      "sha256": "2bd339431f83e00fc691fd74a75a7ea79c076ee21282979b956605328ff1a5d2",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940615606489",
+          "sha256": "2bd339431f83e00fc691fd74a75a7ea79c076ee21282979b956605328ff1a5d2"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940616052597.skel",
+      "bytes": 36792,
+      "sha256": "a44974f6e96db5ce7ae9406e4159ea43356f2528724239d5183f02e415c93f32",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940616052597",
+          "sha256": "a44974f6e96db5ce7ae9406e4159ea43356f2528724239d5183f02e415c93f32"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940616097093.skel",
+      "bytes": 67992,
+      "sha256": "59c0382f6c51c818a160097d12aadf7e3e4528c8511855d931a107199c9f8e11",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940616097093",
+          "sha256": "59c0382f6c51c818a160097d12aadf7e3e4528c8511855d931a107199c9f8e11"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940616109398.skel",
+      "bytes": 21384,
+      "sha256": "c0a48a129349941cd3637e1471d097b544a3e7bf5f3f116739a1454e96e8405c",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940616109398",
+          "sha256": "c0a48a129349941cd3637e1471d097b544a3e7bf5f3f116739a1454e96e8405c"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940616197021.skel",
+      "bytes": 30216,
+      "sha256": "e6f4c137fc12455f143938a0848f24374f5d9aab482404dbbd532f10a94002df",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940616197021",
+          "sha256": "e6f4c137fc12455f143938a0848f24374f5d9aab482404dbbd532f10a94002df"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940616276829.skel",
+      "bytes": 35088,
+      "sha256": "be65d64b475e20c8d070a9b147caf26cc1c16117847344c2a0691249d2940358",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940616276829",
+          "sha256": "be65d64b475e20c8d070a9b147caf26cc1c16117847344c2a0691249d2940358"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940616370065.skel",
+      "bytes": 60744,
+      "sha256": "2126bd05c992bdcecdeda35c30fcad7a73fd0bfbb8c045096015e9c48ad5c000",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940616370065",
+          "sha256": "2126bd05c992bdcecdeda35c30fcad7a73fd0bfbb8c045096015e9c48ad5c000"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940616425797.skel",
+      "bytes": 27816,
+      "sha256": "49b96e4aa062e4d412085a1715665387539ec850fe477638b3ad33f09ca6433d",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940616425797",
+          "sha256": "49b96e4aa062e4d412085a1715665387539ec850fe477638b3ad33f09ca6433d"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940616824965.skel",
+      "bytes": 10320,
+      "sha256": "93ec62464ae4f1d98b6a96297ab51584f91f37a7719b401cd4bb1480654e3fe9",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940616824965",
+          "sha256": "93ec62464ae4f1d98b6a96297ab51584f91f37a7719b401cd4bb1480654e3fe9"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940617336886.skel",
+      "bytes": 14856,
+      "sha256": "12b7a4e5b1fa328cfe4f274e04dd374b4ec3e1f86922be9ec8a36c9c720734c4",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940617336886",
+          "sha256": "12b7a4e5b1fa328cfe4f274e04dd374b4ec3e1f86922be9ec8a36c9c720734c4"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940617498166.skel",
+      "bytes": 11424,
+      "sha256": "eb7d8565196692e445f80b1f39d814e5f4a82ab07b1c93d192415803839901b9",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940617498166",
+          "sha256": "eb7d8565196692e445f80b1f39d814e5f4a82ab07b1c93d192415803839901b9"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940617642580.skel",
+      "bytes": 14112,
+      "sha256": "2cedd99da1cdf8f5788e9d9f17b4576cb28bc30e17bc3786cca395b9a357dae9",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940617642580",
+          "sha256": "2cedd99da1cdf8f5788e9d9f17b4576cb28bc30e17bc3786cca395b9a357dae9"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940617937543.skel",
+      "bytes": 11472,
+      "sha256": "d36a15008b8e64520aeefde078f08ffbdb827cc418a48394d521a6cfd6b3ae71",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940617937543",
+          "sha256": "d36a15008b8e64520aeefde078f08ffbdb827cc418a48394d521a6cfd6b3ae71"
+        }
+      ],
+      "attribution": "FlyWire Consortium; Shiu et al., Nature 634 (2024); Schlegel and Jefferis, v630 skeletons.",
+      "terms": "Private local pack. MIT code license is not evidence of redistribution rights for the upstream connectivity tables and skeletons.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940617973204.skel",
+      "bytes": 50424,
+      "sha256": "55793a271fc1da37a5de951dcc0839b963d1eee4f73a75f31246c44abd2177b0",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940617973204",
+          "sha256": "55793a271fc1da37a5de951dcc0839b963d1eee4f73a75f31246c44abd2177b0"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940618389208.skel",
+      "bytes": 96456,
+      "sha256": "acbdae02fbb25d2b5635cedefa32d34d45952fcf1c4de4c170f3279c2592ea46",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940618389208",
+          "sha256": "acbdae02fbb25d2b5635cedefa32d34d45952fcf1c4de4c170f3279c2592ea46"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940618728368.skel",
+      "bytes": 22752,
+      "sha256": "c46305094d08baeb3fcf6a34455cd95be03d141627b2f0e51e54d2f9d54ce2da",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940618728368",
+          "sha256": "c46305094d08baeb3fcf6a34455cd95be03d141627b2f0e51e54d2f9d54ce2da"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940618867627.skel",
+      "bytes": 28488,
+      "sha256": "c7b6fca7a3867ce7624ca6e3de8ca2866b83f4b5afc511dab96ab1eb65868b3f",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940618867627",
+          "sha256": "c7b6fca7a3867ce7624ca6e3de8ca2866b83f4b5afc511dab96ab1eb65868b3f"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940618912158.skel",
+      "bytes": 49032,
+      "sha256": "f4bfe4bcc02461637cff66d603867e44f89f54e2f1bab22b8721722796d6c8f1",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940618912158",
+          "sha256": "f4bfe4bcc02461637cff66d603867e44f89f54e2f1bab22b8721722796d6c8f1"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940618976853.skel",
+      "bytes": 55296,
+      "sha256": "c6c1500c286c1d30bf5680063e03ae8eb19b7ed56480c60878ecac9693ec7da4",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940618976853",
+          "sha256": "c6c1500c286c1d30bf5680063e03ae8eb19b7ed56480c60878ecac9693ec7da4"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940619226689.skel",
+      "bytes": 21072,
+      "sha256": "144abedaeb08b08b4335ab0d614b76b0d567a2be509f8c02bc1f100c68ad9b60",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940619226689",
+          "sha256": "144abedaeb08b08b4335ab0d614b76b0d567a2be509f8c02bc1f100c68ad9b60"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940619508033.skel",
+      "bytes": 10848,
+      "sha256": "bb5d5c0f7691a9f3bf25fa2d2621c045bbd8ba20d44198202f5ca8996a0dcd3f",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940619508033",
+          "sha256": "bb5d5c0f7691a9f3bf25fa2d2621c045bbd8ba20d44198202f5ca8996a0dcd3f"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940619559956.skel",
+      "bytes": 12432,
+      "sha256": "54255baf7f380dd690a845305fc47ce40550efbe5e2a58073ef6c2610d637862",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940619559956",
+          "sha256": "54255baf7f380dd690a845305fc47ce40550efbe5e2a58073ef6c2610d637862"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940619596709.skel",
+      "bytes": 45288,
+      "sha256": "9f6673768d1aa3b754efad2dde8b8964889cad74aaebafd7b4bfd533d4659660",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940619596709",
+          "sha256": "9f6673768d1aa3b754efad2dde8b8964889cad74aaebafd7b4bfd533d4659660"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940619850411.skel",
+      "bytes": 75192,
+      "sha256": "a97c53c153014640266367b4e4b2a2b3c5be878f2c0ffe84bee703888feac5cd",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940619850411",
+          "sha256": "a97c53c153014640266367b4e4b2a2b3c5be878f2c0ffe84bee703888feac5cd"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940619865547.skel",
+      "bytes": 38280,
+      "sha256": "a13f4880168d0125f0af7c5455b11fbb41c4acacc89a565f43646eb68d95460f",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940619865547",
+          "sha256": "a13f4880168d0125f0af7c5455b11fbb41c4acacc89a565f43646eb68d95460f"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940620320438.skel",
+      "bytes": 24912,
+      "sha256": "4ba02db1b5087bb096bc707b738bdf34648c154d3fb26234a6b16e180d7e2028",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940620320438",
+          "sha256": "4ba02db1b5087bb096bc707b738bdf34648c154d3fb26234a6b16e180d7e2028"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940620769472.skel",
+      "bytes": 12744,
+      "sha256": "ad2b9b6ba8e925cd3f2dd6d2f17dc34dc0f56e28881d5f271882a52c487dbdef",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940620769472",
+          "sha256": "ad2b9b6ba8e925cd3f2dd6d2f17dc34dc0f56e28881d5f271882a52c487dbdef"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940620913773.skel",
+      "bytes": 116040,
+      "sha256": "eaf0a914bb6136dd92326d5b590c9a1de871972271fe3874462f5026f4dbde98",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940620913773",
+          "sha256": "eaf0a914bb6136dd92326d5b590c9a1de871972271fe3874462f5026f4dbde98"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940621021892.skel",
+      "bytes": 26760,
+      "sha256": "62464fae85e9a7538f3a4cd0a2d35b85a185403322f8eb4dbb85fb2ba76d716c",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940621021892",
+          "sha256": "62464fae85e9a7538f3a4cd0a2d35b85a185403322f8eb4dbb85fb2ba76d716c"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940621303565.skel",
+      "bytes": 5040,
+      "sha256": "840543b668044fd6f2d28b6d0efeddfeb5e02eebbed8deeb34ede9decc0baeb2",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940621303565",
+          "sha256": "840543b668044fd6f2d28b6d0efeddfeb5e02eebbed8deeb34ede9decc0baeb2"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940621508717.skel",
+      "bytes": 155016,
+      "sha256": "502caef84b53d929a3597e1cfe3a4f81c482f9b7a957b4adacd5d6e988c8a31d",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940621508717",
+          "sha256": "502caef84b53d929a3597e1cfe3a4f81c482f9b7a957b4adacd5d6e988c8a31d"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940621556743.skel",
+      "bytes": 26208,
+      "sha256": "579ad05cb79dc172d20d48cedb51e102bfb24b381da6f99b57470683aa1e932e",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940621556743",
+          "sha256": "579ad05cb79dc172d20d48cedb51e102bfb24b381da6f99b57470683aa1e932e"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940621590132.skel",
+      "bytes": 7776,
+      "sha256": "c055782964eed044b90c704af35f0cf67cfbc8cb77f8541e7a84ed1cc4261d51",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940621590132",
+          "sha256": "c055782964eed044b90c704af35f0cf67cfbc8cb77f8541e7a84ed1cc4261d51"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940621911834.skel",
+      "bytes": 13248,
+      "sha256": "e81e83d2c7518ba4f113c6afe4e0083a7f6c2d5372a50a28d2abce7169f4a7fc",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940621911834",
+          "sha256": "e81e83d2c7518ba4f113c6afe4e0083a7f6c2d5372a50a28d2abce7169f4a7fc"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940621961200.skel",
+      "bytes": 20304,
+      "sha256": "c87521270c44949df97252729cc3bea0715db487572cda5fe38a8b2f23aea12d",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940621961200",
+          "sha256": "c87521270c44949df97252729cc3bea0715db487572cda5fe38a8b2f23aea12d"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940622241461.skel",
+      "bytes": 40896,
+      "sha256": "0d64b9464feb1f63d5b87f8fe82fe91b549fdb9413d901a732ef62f5f127a832",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940622241461",
+          "sha256": "0d64b9464feb1f63d5b87f8fe82fe91b549fdb9413d901a732ef62f5f127a832"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940622329420.skel",
+      "bytes": 69840,
+      "sha256": "f33bae6490c01243b078ae763060652f237a9fbc3a5c09f080789adadb112f25",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940622329420",
+          "sha256": "f33bae6490c01243b078ae763060652f237a9fbc3a5c09f080789adadb112f25"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940622344472.skel",
+      "bytes": 37800,
+      "sha256": "cd53c39699ad9232aec4e4079e0db11b00012beaac88042ff3bd287c6f83415b",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940622344472",
+          "sha256": "cd53c39699ad9232aec4e4079e0db11b00012beaac88042ff3bd287c6f83415b"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940622514695.skel",
+      "bytes": 11568,
+      "sha256": "a12f1af7340e1ad2db350885fda1304968a541c21ec99b5dbeee9855cd3910e8",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940622514695",
+          "sha256": "a12f1af7340e1ad2db350885fda1304968a541c21ec99b5dbeee9855cd3910e8"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940622671655.skel",
+      "bytes": 40728,
+      "sha256": "65d886b2d07118beac796a62877c095ad79801a4a0ed33f1e7917b1f2e8966ab",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940622671655",
+          "sha256": "65d886b2d07118beac796a62877c095ad79801a4a0ed33f1e7917b1f2e8966ab"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940623192675.skel",
+      "bytes": 17568,
+      "sha256": "8ff468b4a6dd72ae738ae092ae141441510080524bf7aca3540949bb6f674767",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940623192675",
+          "sha256": "8ff468b4a6dd72ae738ae092ae141441510080524bf7aca3540949bb6f674767"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940623210445.skel",
+      "bytes": 95304,
+      "sha256": "b1bd0ba0e3167bea4c0b16bbd46c81845f925290ed596c9412e9c81c9b8b4a28",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940623210445",
+          "sha256": "b1bd0ba0e3167bea4c0b16bbd46c81845f925290ed596c9412e9c81c9b8b4a28"
+        }
+      ],
+      "attribution": "FlyWire Consortium; Shiu et al., Nature 634 (2024); Schlegel and Jefferis, v630 skeletons.",
+      "terms": "Private local pack. MIT code license is not evidence of redistribution rights for the upstream connectivity tables and skeletons.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940623342861.skel",
+      "bytes": 7704,
+      "sha256": "dd010dcca5205742960f14f81eb97225925ff69fb23e2cf697226f1f0e4513e0",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940623342861",
+          "sha256": "dd010dcca5205742960f14f81eb97225925ff69fb23e2cf697226f1f0e4513e0"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940623398397.skel",
+      "bytes": 18792,
+      "sha256": "036b2d71fd4324a7ff997a9f400b0f058af8a3355e9f8851055420364aec3cee",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940623398397",
+          "sha256": "036b2d71fd4324a7ff997a9f400b0f058af8a3355e9f8851055420364aec3cee"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940623580413.skel",
+      "bytes": 37152,
+      "sha256": "e506a460a2bc48b6b08eabe652af56be47714f6057c215d3497e412913a3145f",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940623580413",
+          "sha256": "e506a460a2bc48b6b08eabe652af56be47714f6057c215d3497e412913a3145f"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940623637482.skel",
+      "bytes": 6960,
+      "sha256": "4f1b0e5be4fd3de7334a8c2b955bf5873be16a16da0b85b2f9f96f1f4259e0c6",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940623637482",
+          "sha256": "4f1b0e5be4fd3de7334a8c2b955bf5873be16a16da0b85b2f9f96f1f4259e0c6"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940623911354.skel",
+      "bytes": 22512,
+      "sha256": "c4754db2d0f091d79a6df5c64b97e7908f7cb98c5bae0c4ec11eafafcbf108e0",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940623911354",
+          "sha256": "c4754db2d0f091d79a6df5c64b97e7908f7cb98c5bae0c4ec11eafafcbf108e0"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940624283891.skel",
+      "bytes": 4440,
+      "sha256": "069368239c3efc3370449af1fd8d3c17e1eb83f981c8939fa01560a97e682ba9",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940624283891",
+          "sha256": "069368239c3efc3370449af1fd8d3c17e1eb83f981c8939fa01560a97e682ba9"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940624355051.skel",
+      "bytes": 8304,
+      "sha256": "e02e1d9d765e09ed56d2c7a0a0ad345b3e4ba0263b22b76f717ab1a6d4fc44c0",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940624355051",
+          "sha256": "e02e1d9d765e09ed56d2c7a0a0ad345b3e4ba0263b22b76f717ab1a6d4fc44c0"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940624389988.skel",
+      "bytes": 42528,
+      "sha256": "bfe45515a90318623d08eb0ec319d4e9076999be2dc65eb7abbae12348386903",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940624389988",
+          "sha256": "bfe45515a90318623d08eb0ec319d4e9076999be2dc65eb7abbae12348386903"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940624750480.skel",
+      "bytes": 175728,
+      "sha256": "7de924b088fd9df6602b13201b67cf8c908e4b06361af1e0f0047a55da9357ce",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940624750480",
+          "sha256": "7de924b088fd9df6602b13201b67cf8c908e4b06361af1e0f0047a55da9357ce"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940624972988.skel",
+      "bytes": 58944,
+      "sha256": "1cc09ec37d65bbbdd4a873b11c3f4dd8e9eac02a03bfbcdc7260e434f3d7d976",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940624972988",
+          "sha256": "1cc09ec37d65bbbdd4a873b11c3f4dd8e9eac02a03bfbcdc7260e434f3d7d976"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940625229861.skel",
+      "bytes": 4488,
+      "sha256": "e25b1d83f89fdf2606c39823e005212efe2f9d87dab2a2fe1fef32c251b23a87",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940625229861",
+          "sha256": "e25b1d83f89fdf2606c39823e005212efe2f9d87dab2a2fe1fef32c251b23a87"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940625397022.skel",
+      "bytes": 34680,
+      "sha256": "caf05f5b7b60727a402c6771c281efd3f4bff1d20311f03b90d468dc13eb9b06",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940625397022",
+          "sha256": "caf05f5b7b60727a402c6771c281efd3f4bff1d20311f03b90d468dc13eb9b06"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940625560189.skel",
+      "bytes": 23496,
+      "sha256": "fbd9ed7f473986bf9082441b41886eb852edfd4a26372182ac998798bfaefa9c",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940625560189",
+          "sha256": "fbd9ed7f473986bf9082441b41886eb852edfd4a26372182ac998798bfaefa9c"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940625605905.skel",
+      "bytes": 7560,
+      "sha256": "4287bf3ba9105c48b9794f1bc6f99e9f46576f078e46bdeae55ca59ae90b7176",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940625605905",
+          "sha256": "4287bf3ba9105c48b9794f1bc6f99e9f46576f078e46bdeae55ca59ae90b7176"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940625720890.skel",
+      "bytes": 11544,
+      "sha256": "fc459264d97900bc478ac8a0c848dc27d75dcddf96d5a580afba90dc3f0cf65e",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940625720890",
+          "sha256": "fc459264d97900bc478ac8a0c848dc27d75dcddf96d5a580afba90dc3f0cf65e"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940625867056.skel",
+      "bytes": 355560,
+      "sha256": "e4770520a6085de93589020cdd239e55ee9f6b702a7048d01a60f2b4ca10931d",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940625867056",
+          "sha256": "e4770520a6085de93589020cdd239e55ee9f6b702a7048d01a60f2b4ca10931d"
+        }
+      ],
+      "attribution": "FlyWire Consortium; Shiu et al., Nature 634 (2024); Schlegel and Jefferis, v630 skeletons.",
+      "terms": "Private local pack. MIT code license is not evidence of redistribution rights for the upstream connectivity tables and skeletons.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940626203394.skel",
+      "bytes": 147312,
+      "sha256": "26069c805561cde451afc48ddfba257a023803e0e736f1586e862c6b26433749",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940626203394",
+          "sha256": "26069c805561cde451afc48ddfba257a023803e0e736f1586e862c6b26433749"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940626270266.skel",
+      "bytes": 6672,
+      "sha256": "6a5e845450fabb6cdfe82596655a7074070c7f1d730c359b623b29df93ae1a02",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940626270266",
+          "sha256": "6a5e845450fabb6cdfe82596655a7074070c7f1d730c359b623b29df93ae1a02"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940626315975.skel",
+      "bytes": 25968,
+      "sha256": "8885f0e8358b00993c113496a29976c7525525602475c2a39179cb43f2411889",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940626315975",
+          "sha256": "8885f0e8358b00993c113496a29976c7525525602475c2a39179cb43f2411889"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940626634789.skel",
+      "bytes": 1316160,
+      "sha256": "b2bbd91609f60a61c2c044a1c68a2803fef715a15b673b2fe4bbfbf76adbacbb",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940626634789",
+          "sha256": "b2bbd91609f60a61c2c044a1c68a2803fef715a15b673b2fe4bbfbf76adbacbb"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940626709514.skel",
+      "bytes": 44832,
+      "sha256": "c1844f099561652788d66274863c6cf0aa2422e65abbcad17d7be625e7bb2074",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940626709514",
+          "sha256": "c1844f099561652788d66274863c6cf0aa2422e65abbcad17d7be625e7bb2074"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940626726021.skel",
+      "bytes": 11568,
+      "sha256": "e07f815b4e6f00710d9d843207061588adcb86525890ca4950e18d7be5ce0db1",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940626726021",
+          "sha256": "e07f815b4e6f00710d9d843207061588adcb86525890ca4950e18d7be5ce0db1"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940627174247.skel",
+      "bytes": 45912,
+      "sha256": "0add3a9b97b95e96c7f0d2136be56999646e781934a89b40f8b9cb908be90398",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940627174247",
+          "sha256": "0add3a9b97b95e96c7f0d2136be56999646e781934a89b40f8b9cb908be90398"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940627194267.skel",
+      "bytes": 46704,
+      "sha256": "69cd05b407722a05e4279f0850e82055bf798f44994597307e17d519c3247cfb",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940627194267",
+          "sha256": "69cd05b407722a05e4279f0850e82055bf798f44994597307e17d519c3247cfb"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940627282279.skel",
+      "bytes": 7560,
+      "sha256": "08d3b2be8a170b060b33f2a5b6d2e456fac1f99c0f98b65edfa78b33600bfe36",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940627282279",
+          "sha256": "08d3b2be8a170b060b33f2a5b6d2e456fac1f99c0f98b65edfa78b33600bfe36"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940627383685.skel",
+      "bytes": 125064,
+      "sha256": "861f3fcb2a1c8e5aca2f52fa8c0da3a6e8177200feaeb9f4290dc83fdc8d99ae",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940627383685",
+          "sha256": "861f3fcb2a1c8e5aca2f52fa8c0da3a6e8177200feaeb9f4290dc83fdc8d99ae"
+        }
+      ],
+      "attribution": "FlyWire Consortium; Shiu et al., Nature 634 (2024); Schlegel and Jefferis, v630 skeletons.",
+      "terms": "Private local pack. MIT code license is not evidence of redistribution rights for the upstream connectivity tables and skeletons.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940627631360.skel",
+      "bytes": 14784,
+      "sha256": "e55b8992f36505dd994c2d10ee3e20f1b7d64c6d7f0d947435dbbefbd37d447e",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940627631360",
+          "sha256": "e55b8992f36505dd994c2d10ee3e20f1b7d64c6d7f0d947435dbbefbd37d447e"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940628003739.skel",
+      "bytes": 75360,
+      "sha256": "36bf2dd14b703a68e936fca6c6e12d31e1696da6107a27242e9e94e3b6dcf344",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940628003739",
+          "sha256": "36bf2dd14b703a68e936fca6c6e12d31e1696da6107a27242e9e94e3b6dcf344"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940628076544.skel",
+      "bytes": 43056,
+      "sha256": "da50769d7ebd0e0c8a838212b2484ea4e79526f3e0f903b57688a0aa26043fda",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940628076544",
+          "sha256": "da50769d7ebd0e0c8a838212b2484ea4e79526f3e0f903b57688a0aa26043fda"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940628114684.skel",
+      "bytes": 34152,
+      "sha256": "cbc46b2e8f5d2ae1325d0456facc5203da1b69f763f1f0915e5e3f2385fd95f9",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940628114684",
+          "sha256": "cbc46b2e8f5d2ae1325d0456facc5203da1b69f763f1f0915e5e3f2385fd95f9"
+        }
+      ],
+      "attribution": "FlyWire Consortium; Shiu et al., Nature 634 (2024); Schlegel and Jefferis, v630 skeletons.",
+      "terms": "Private local pack. MIT code license is not evidence of redistribution rights for the upstream connectivity tables and skeletons.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940628115561.skel",
+      "bytes": 20640,
+      "sha256": "e6146c6a4204696cd23102864bcaf50ccf64e13524cc7d232b1a561e42e251f3",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940628115561",
+          "sha256": "e6146c6a4204696cd23102864bcaf50ccf64e13524cc7d232b1a561e42e251f3"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940628321531.skel",
+      "bytes": 13392,
+      "sha256": "16cf9164a7a9f97deb9437a7132c28b75f188179e6090735d502d6ee687d8796",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940628321531",
+          "sha256": "16cf9164a7a9f97deb9437a7132c28b75f188179e6090735d502d6ee687d8796"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940628361802.skel",
+      "bytes": 60048,
+      "sha256": "2640e19d5eb89a3b904c056ca1c8bf4b3f7ed1b01da5cde38727d69b4ce0c2e1",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940628361802",
+          "sha256": "2640e19d5eb89a3b904c056ca1c8bf4b3f7ed1b01da5cde38727d69b4ce0c2e1"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940628493572.skel",
+      "bytes": 72576,
+      "sha256": "1dba30ea344f172c2aeed705b8c9381afd8c3f68909f5451f4a2129c571fdd14",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940628493572",
+          "sha256": "1dba30ea344f172c2aeed705b8c9381afd8c3f68909f5451f4a2129c571fdd14"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940628631639.skel",
+      "bytes": 12432,
+      "sha256": "1a8b53ed8b242dace9b32b9b31f50cc383f7e5edd20d3168af4d8cfc5cafe877",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940628631639",
+          "sha256": "1a8b53ed8b242dace9b32b9b31f50cc383f7e5edd20d3168af4d8cfc5cafe877"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940628669292.skel",
+      "bytes": 35784,
+      "sha256": "2bb09a3adb8e34a3c9d6d33c4b6cd4bc22c123393a7c1daba94cf59e99646a73",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940628669292",
+          "sha256": "2bb09a3adb8e34a3c9d6d33c4b6cd4bc22c123393a7c1daba94cf59e99646a73"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940628764265.skel",
+      "bytes": 34176,
+      "sha256": "c1c7fc807b43073674f554e4b434743c3983e2e10121ddbf2f4a5ad8c0aac052",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940628764265",
+          "sha256": "c1c7fc807b43073674f554e4b434743c3983e2e10121ddbf2f4a5ad8c0aac052"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940629002716.skel",
+      "bytes": 37392,
+      "sha256": "26d3942ac89e4ad619507ba65cb5b62afddfca9bb005b069daebbec1e065296a",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940629002716",
+          "sha256": "26d3942ac89e4ad619507ba65cb5b62afddfca9bb005b069daebbec1e065296a"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940629141775.skel",
+      "bytes": 6744,
+      "sha256": "555d7915a826310b4378d070356b7082100fee89caf625eb3be7a669e7ccd13e",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940629141775",
+          "sha256": "555d7915a826310b4378d070356b7082100fee89caf625eb3be7a669e7ccd13e"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940629162870.skel",
+      "bytes": 14664,
+      "sha256": "3aa4565b3a31fcfb67a4f9eefb06f0f0ef7aaabbb2395ea058f6f65795642b77",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940629162870",
+          "sha256": "3aa4565b3a31fcfb67a4f9eefb06f0f0ef7aaabbb2395ea058f6f65795642b77"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940629330944.skel",
+      "bytes": 45936,
+      "sha256": "3b947d82df5e2250caec8033e9fa513b7e210080d1f1835d52373e63bdb04fe2",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940629330944",
+          "sha256": "3b947d82df5e2250caec8033e9fa513b7e210080d1f1835d52373e63bdb04fe2"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940629544812.skel",
+      "bytes": 77496,
+      "sha256": "1fa13b453834bbb406bfeed579c0ec0b0fa759b4be070978ad303ae598f724ec",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940629544812",
+          "sha256": "1fa13b453834bbb406bfeed579c0ec0b0fa759b4be070978ad303ae598f724ec"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940629551375.skel",
+      "bytes": 29568,
+      "sha256": "ec8ce23bcda015bbadd7583aaf485f6c439175bd1df398e50b9b0883a5c1ebc2",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940629551375",
+          "sha256": "ec8ce23bcda015bbadd7583aaf485f6c439175bd1df398e50b9b0883a5c1ebc2"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940629582300.skel",
+      "bytes": 9384,
+      "sha256": "09e4d0a5a75ac1ec78b347768285254c17f9791d63e4622a0c1c67eb649c6a49",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940629582300",
+          "sha256": "09e4d0a5a75ac1ec78b347768285254c17f9791d63e4622a0c1c67eb649c6a49"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940629662415.skel",
+      "bytes": 32088,
+      "sha256": "eab6f7ec6f1b68d4d9027bc79a5293e65d15753cab1a7ba125ca32ce31b7556e",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940629662415",
+          "sha256": "eab6f7ec6f1b68d4d9027bc79a5293e65d15753cab1a7ba125ca32ce31b7556e"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940629728988.skel",
+      "bytes": 11760,
+      "sha256": "939eae7e64031e305ca0e90e64168a027e0c153f4ff1bd3494f6ccd5f4094e4c",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940629728988",
+          "sha256": "939eae7e64031e305ca0e90e64168a027e0c153f4ff1bd3494f6ccd5f4094e4c"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940629823735.skel",
+      "bytes": 23928,
+      "sha256": "b8002a1f01f5a7bee7ca426b7ae254f43b5f87a92d02713b678cd288f362626a",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940629823735",
+          "sha256": "b8002a1f01f5a7bee7ca426b7ae254f43b5f87a92d02713b678cd288f362626a"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940629902206.skel",
+      "bytes": 127512,
+      "sha256": "59b977a429307bd140dfbcf09c5196d70a010fbacc6235ce595bebfed45f1e4d",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940629902206",
+          "sha256": "59b977a429307bd140dfbcf09c5196d70a010fbacc6235ce595bebfed45f1e4d"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940630028599.skel",
+      "bytes": 32328,
+      "sha256": "b87e89d89b9a7bc120dfbae7185587d24ed2a082d1b37b90dbeeb3fe7d26254e",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940630028599",
+          "sha256": "b87e89d89b9a7bc120dfbae7185587d24ed2a082d1b37b90dbeeb3fe7d26254e"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940630502604.skel",
+      "bytes": 5472,
+      "sha256": "fa4fd5a3e45c2fd508e2c3d57466196bd150eaf28aa865ebf7b8a8ca8dfc93f0",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940630502604",
+          "sha256": "fa4fd5a3e45c2fd508e2c3d57466196bd150eaf28aa865ebf7b8a8ca8dfc93f0"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940631261714.skel",
+      "bytes": 42480,
+      "sha256": "6e1b0f2b414bc465fb2955ca493c8807b088a52febecbfe605806dead50e4c17",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940631261714",
+          "sha256": "6e1b0f2b414bc465fb2955ca493c8807b088a52febecbfe605806dead50e4c17"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940631349335.skel",
+      "bytes": 348624,
+      "sha256": "b3120d29f078ea395ad9f23eaf02341ac6e8c2927f3671b04d4b72a965f2ce1f",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940631349335",
+          "sha256": "b3120d29f078ea395ad9f23eaf02341ac6e8c2927f3671b04d4b72a965f2ce1f"
+        }
+      ],
+      "attribution": "FlyWire Consortium; Shiu et al., Nature 634 (2024); Schlegel and Jefferis, v630 skeletons.",
+      "terms": "Private local pack. MIT code license is not evidence of redistribution rights for the upstream connectivity tables and skeletons.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940631469098.skel",
+      "bytes": 5304,
+      "sha256": "0d6ab7266abff883e3ccb48316b2f4202db9e92036d516e93b6b77f8edfba50a",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940631469098",
+          "sha256": "0d6ab7266abff883e3ccb48316b2f4202db9e92036d516e93b6b77f8edfba50a"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940631693866.skel",
+      "bytes": 33648,
+      "sha256": "7d4f61b504b70a38aa54720d99386767577aef1ad8940e24723117230d734b46",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940631693866",
+          "sha256": "7d4f61b504b70a38aa54720d99386767577aef1ad8940e24723117230d734b46"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940631729720.skel",
+      "bytes": 63432,
+      "sha256": "f6bc01eacaa6613745adc76d9b433b82e706a3f1d735fe61c21201c52b73ee14",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940631729720",
+          "sha256": "f6bc01eacaa6613745adc76d9b433b82e706a3f1d735fe61c21201c52b73ee14"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940631740068.skel",
+      "bytes": 108600,
+      "sha256": "debbbf2470b46ef440197a4f61d5eb6ea2406177433f5b16f5f15d8f6aa03843",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940631740068",
+          "sha256": "debbbf2470b46ef440197a4f61d5eb6ea2406177433f5b16f5f15d8f6aa03843"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940631833155.skel",
+      "bytes": 25488,
+      "sha256": "caf27e8361c4d3bb7f7443a06912ffa93035a7ecddfee9e547e970b8b855b97d",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940631833155",
+          "sha256": "caf27e8361c4d3bb7f7443a06912ffa93035a7ecddfee9e547e970b8b855b97d"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940631992082.skel",
+      "bytes": 40968,
+      "sha256": "672bd275fbab2b669e6a1451dc80b831a919007dd3610286c11848a4fc6aa4c5",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940631992082",
+          "sha256": "672bd275fbab2b669e6a1451dc80b831a919007dd3610286c11848a4fc6aa4c5"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940631994439.skel",
+      "bytes": 21888,
+      "sha256": "b111377198dce48297745d1d25a79100af746cb65b8d8d491c4bc7f989375cbe",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940631994439",
+          "sha256": "b111377198dce48297745d1d25a79100af746cb65b8d8d491c4bc7f989375cbe"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940632149217.skel",
+      "bytes": 36456,
+      "sha256": "b8c98b366a6d828ce0fcc044c249693e6bfcf7853d81270fa4063810c7ff2dea",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940632149217",
+          "sha256": "b8c98b366a6d828ce0fcc044c249693e6bfcf7853d81270fa4063810c7ff2dea"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940632475859.skel",
+      "bytes": 7200,
+      "sha256": "1746263aadac4ebe7af02b8fb9c1207d2fd4ecd2a3f66f761b8def823303f3e8",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940632475859",
+          "sha256": "1746263aadac4ebe7af02b8fb9c1207d2fd4ecd2a3f66f761b8def823303f3e8"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940632826925.skel",
+      "bytes": 156264,
+      "sha256": "209a0a3b391a052e69aa225b8fe640e5c934d9cb5ff37dbe8a475076eedbcb00",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940632826925",
+          "sha256": "209a0a3b391a052e69aa225b8fe640e5c934d9cb5ff37dbe8a475076eedbcb00"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940633032599.skel",
+      "bytes": 19944,
+      "sha256": "064369727c501025d1af2e9fe24912c723e64ed9341cfcb6afbf6a7f04177593",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940633032599",
+          "sha256": "064369727c501025d1af2e9fe24912c723e64ed9341cfcb6afbf6a7f04177593"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940633523100.skel",
+      "bytes": 17208,
+      "sha256": "f731d067e5010ec648c31def4996eb437f698a8dbcdac90f7bdd3b2350961dcb",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940633523100",
+          "sha256": "f731d067e5010ec648c31def4996eb437f698a8dbcdac90f7bdd3b2350961dcb"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940633599071.skel",
+      "bytes": 29112,
+      "sha256": "1d62e501124ed5bc0cfa3ee908e4f013ff353619027db7c73ac78f38ab394337",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940633599071",
+          "sha256": "1d62e501124ed5bc0cfa3ee908e4f013ff353619027db7c73ac78f38ab394337"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940633656255.skel",
+      "bytes": 5352,
+      "sha256": "c065c3e46e126670af972aa1854c9b9565ce7628049eb61f6914b46049ab6c2a",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940633656255",
+          "sha256": "c065c3e46e126670af972aa1854c9b9565ce7628049eb61f6914b46049ab6c2a"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940633692570.skel",
+      "bytes": 65160,
+      "sha256": "d75809ba609575bdea5e901f6bcca5560a8271adbabc75f3f3316797e2d68b08",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940633692570",
+          "sha256": "d75809ba609575bdea5e901f6bcca5560a8271adbabc75f3f3316797e2d68b08"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940633728537.skel",
+      "bytes": 27792,
+      "sha256": "594b3e43c30c18edbb7f4a607092ec72ad4a0528033ff01b4aea2e8090a9caed",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940633728537",
+          "sha256": "594b3e43c30c18edbb7f4a607092ec72ad4a0528033ff01b4aea2e8090a9caed"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940634239423.skel",
+      "bytes": 45432,
+      "sha256": "db3678eeccbc278a2e9749b7728b406058f6dac292512110307950d73ebef1ec",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940634239423",
+          "sha256": "db3678eeccbc278a2e9749b7728b406058f6dac292512110307950d73ebef1ec"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940635395429.skel",
+      "bytes": 37896,
+      "sha256": "bae4801dab00d5e72b9a199564dd64cc0779629de483f809cb94ba518800e845",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940635395429",
+          "sha256": "bae4801dab00d5e72b9a199564dd64cc0779629de483f809cb94ba518800e845"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940635932272.skel",
+      "bytes": 29208,
+      "sha256": "fdc93497210e311de136a42fcf6b9b66b88ac15ef7e0805de8897eae0fa82c15",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940635932272",
+          "sha256": "fdc93497210e311de136a42fcf6b9b66b88ac15ef7e0805de8897eae0fa82c15"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940636607886.skel",
+      "bytes": 46536,
+      "sha256": "d59180fcd140470a9a085b35e4915cea74889c67365710244f0d42b0c82551bd",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940636607886",
+          "sha256": "d59180fcd140470a9a085b35e4915cea74889c67365710244f0d42b0c82551bd"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940636735198.skel",
+      "bytes": 52440,
+      "sha256": "a416640b3c11bf67174f6735a64fae746a33191ee784785e7c0030302ff37abb",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940636735198",
+          "sha256": "a416640b3c11bf67174f6735a64fae746a33191ee784785e7c0030302ff37abb"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940637416026.skel",
+      "bytes": 40776,
+      "sha256": "e71ad8f2276e284610d1871a4b0cf373851c690d47ad8925a524c151aafc1651",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940637416026",
+          "sha256": "e71ad8f2276e284610d1871a4b0cf373851c690d47ad8925a524c151aafc1651"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940637696484.skel",
+      "bytes": 23424,
+      "sha256": "16bb246218b7235cff1ef7ca389b582c8b6d616c673af63fcc3c78a0e815de71",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940637696484",
+          "sha256": "16bb246218b7235cff1ef7ca389b582c8b6d616c673af63fcc3c78a0e815de71"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940638038973.skel",
+      "bytes": 16008,
+      "sha256": "80cfcb688b2fe7dc8bc56a12d4c7b4a542dc30cb759f596e3e90a5bfdd56cfab",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940638038973",
+          "sha256": "80cfcb688b2fe7dc8bc56a12d4c7b4a542dc30cb759f596e3e90a5bfdd56cfab"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940638109668.skel",
+      "bytes": 114408,
+      "sha256": "11bbb16096f158eed3dbf5dd48caa0be8b801f2054be5089cc9be9bb389c70f6",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940638109668",
+          "sha256": "11bbb16096f158eed3dbf5dd48caa0be8b801f2054be5089cc9be9bb389c70f6"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940638379598.skel",
+      "bytes": 55416,
+      "sha256": "922348cd2733f9d034303a52ed86fe783973a43cad983dcf80302d07c681e666",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940638379598",
+          "sha256": "922348cd2733f9d034303a52ed86fe783973a43cad983dcf80302d07c681e666"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940638664437.skel",
+      "bytes": 5400,
+      "sha256": "4eeb2bcf871305286d494fe246893e7ab8b91f390402f3cb20af90dd09aff763",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940638664437",
+          "sha256": "4eeb2bcf871305286d494fe246893e7ab8b91f390402f3cb20af90dd09aff763"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940639791067.skel",
+      "bytes": 33096,
+      "sha256": "08da23870b31605433d05e9bc97102de8ae360ec91ee2d7e570db35332732099",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940639791067",
+          "sha256": "08da23870b31605433d05e9bc97102de8ae360ec91ee2d7e570db35332732099"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940640942837.skel",
+      "bytes": 230688,
+      "sha256": "59ceee123e1814b351afa4dd799cf28bcadf9be667583ad9fffe97a0e47e3b77",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940640942837",
+          "sha256": "59ceee123e1814b351afa4dd799cf28bcadf9be667583ad9fffe97a0e47e3b77"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940642049736.skel",
+      "bytes": 37632,
+      "sha256": "e5b63253c2281b5c4d85214ea5241a8ed4e19953001c32aeafb4389b4b61ff93",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940642049736",
+          "sha256": "e5b63253c2281b5c4d85214ea5241a8ed4e19953001c32aeafb4389b4b61ff93"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940643401326.skel",
+      "bytes": 29112,
+      "sha256": "c397626716a738e41d3bfdf4588a808ee34776a9bee6495bb7abbf0174509a03",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940643401326",
+          "sha256": "c397626716a738e41d3bfdf4588a808ee34776a9bee6495bb7abbf0174509a03"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940643991319.skel",
+      "bytes": 33024,
+      "sha256": "ac0c0aef54b4f4993015855e5134472a5d557c92949e403008633faf57072891",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940643991319",
+          "sha256": "ac0c0aef54b4f4993015855e5134472a5d557c92949e403008633faf57072891"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940644615716.skel",
+      "bytes": 126960,
+      "sha256": "c561266c31f3fd150727e66377b08d4d3e9fa0abf4c8947bfdaad88ad823295f",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940644615716",
+          "sha256": "c561266c31f3fd150727e66377b08d4d3e9fa0abf4c8947bfdaad88ad823295f"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940645022260.skel",
+      "bytes": 18744,
+      "sha256": "abc44e6b63b2923e5988972e6b3f3af262417b745f2bddb47a5f1650e63099d3",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940645022260",
+          "sha256": "abc44e6b63b2923e5988972e6b3f3af262417b745f2bddb47a5f1650e63099d3"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940646256772.skel",
+      "bytes": 45480,
+      "sha256": "c498b6b74227c62f7cada5db2ba1d5ffc14451ce14c6bad931dc2eb411c9d870",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940646256772",
+          "sha256": "c498b6b74227c62f7cada5db2ba1d5ffc14451ce14c6bad931dc2eb411c9d870"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940647100548.skel",
+      "bytes": 36096,
+      "sha256": "eb039f464a664c3dc05bb0bc5a617a8edba168a77070fa4815e4729e530f1eed",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940647100548",
+          "sha256": "eb039f464a664c3dc05bb0bc5a617a8edba168a77070fa4815e4729e530f1eed"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940648191609.skel",
+      "bytes": 14352,
+      "sha256": "bdefb14699da4aa6d5070142e84f28a146a4775952efc3516a008e83f9871f7a",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940648191609",
+          "sha256": "bdefb14699da4aa6d5070142e84f28a146a4775952efc3516a008e83f9871f7a"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "720575940651689206.skel",
+      "bytes": 14688,
+      "sha256": "9717898981590662901710bd4e7fb1fd8ec0d0171a27428837685c47b5c9825e",
+      "sources": [
+        {
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940651689206",
+          "sha256": "9717898981590662901710bd4e7fb1fd8ec0d0171a27428837685c47b5c9825e"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "atlas.json",
+      "bytes": 47761,
+      "sha256": "4c9a7bf736bd1f12389efe1d15f184eb978d6b8dee644cc8ee8dfd889d43c764",
+      "sources": [
+        {
+          "url": "https://storage.googleapis.com/flywire-data/codex/data/fafb/630/neurons.csv.gz",
+          "sha256": "a0be4670993d86cea0a4724ba24f874c9d867a24f4e248ff30dcf9b6565d81bb"
+        },
+        {
+          "url": "https://storage.googleapis.com/flywire-data/codex/data/fafb/630/classification.csv.gz",
+          "sha256": "b2cf34ef76f5750e647334b56c73ae7f49c96f0fee3371e8a52d26c835a3b499"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "coordinates.csv.gz",
+      "bytes": 4584155,
+      "sha256": "d2c874401be8a4c68b23b461107ede9d3ae3e32f4e993ed2fa06b04cc7996038",
+      "sources": [
+        {
+          "url": "https://storage.googleapis.com/flywire-data/codex/data/fafb/630/coordinates.csv.gz",
+          "sha256": "d2c874401be8a4c68b23b461107ede9d3ae3e32f4e993ed2fa06b04cc7996038"
+        }
+      ],
+      "attribution": "FlyWire Consortium; Shiu et al., Nature 634 (2024); Schlegel and Jefferis, v630 skeletons.",
+      "terms": "Private local pack. MIT code license is not evidence of redistribution rights for the upstream connectivity tables and skeletons.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "flywire630",
+      "file": "neuropils.zip",
+      "bytes": 1081524,
+      "sha256": "75637dc4aee119211ab20788da0cb6c5a0495cc4bdaf9ae09cd17a7a44cf34b1",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/flyconnectome/fafbseg-py/b62bed6572afb98ac6e64e738b8805341e7ee027/fafbseg/data/JFRC2NP.surf.fw.zip",
+          "sha256": "75637dc4aee119211ab20788da0cb6c5a0495cc4bdaf9ae09cd17a7a44cf34b1"
+        }
+      ],
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "classification": "E",
+      "edition": "FlyWire FAFB v630"
+    },
+    {
+      "pack": "glif",
+      "file": "human-42.bin",
+      "bytes": 960000,
+      "sha256": "4ed370742eade54b7adbf21c434790b9126028a06f4e87d7fd3203eb6389f2d8",
+      "sources": [
+        {
+          "url": "https://api.brain-map.org/api/v2/well_known_file_download/662669669",
+          "sha256": "658f424a2b0de5e5775c128913ca4c7a83a67e26a64e4acb4a0c498b2ae91390"
+        }
+      ],
+      "attribution": "Allen Institute for Brain Science, Cell Types Database. Matched specimen morphology, NWB recordings and GLIF1 model.",
+      "terms": "Operator-acquired, private only. Allen Institute terms of use apply; public redistribution not cleared.",
+      "classification": "E",
+      "edition": "Pinned acquisition 658f424a2b0d"
+    },
+    {
+      "pack": "glif",
+      "file": "human-45.bin",
+      "bytes": 960000,
+      "sha256": "326bba75cbed8b7952e2a766d3e12c85aef98584f4aa23e3eb5dc0ca2497b0e3",
+      "sources": [
+        {
+          "url": "https://api.brain-map.org/api/v2/well_known_file_download/662669669",
+          "sha256": "658f424a2b0de5e5775c128913ca4c7a83a67e26a64e4acb4a0c498b2ae91390"
+        }
+      ],
+      "attribution": "Allen Institute for Brain Science, Cell Types Database. Matched specimen morphology, NWB recordings and GLIF1 model.",
+      "terms": "Operator-acquired, private only. Allen Institute terms of use apply; public redistribution not cleared.",
+      "classification": "E",
+      "edition": "Pinned acquisition 658f424a2b0d"
+    },
+    {
+      "pack": "glif",
+      "file": "human-51.bin",
+      "bytes": 960000,
+      "sha256": "552ca363632063106b1b281a56aae9add3e43550c550582e7e9afc13b01e6410",
+      "sources": [
+        {
+          "url": "https://api.brain-map.org/api/v2/well_known_file_download/662669669",
+          "sha256": "658f424a2b0de5e5775c128913ca4c7a83a67e26a64e4acb4a0c498b2ae91390"
+        }
+      ],
+      "attribution": "Allen Institute for Brain Science, Cell Types Database. Matched specimen morphology, NWB recordings and GLIF1 model.",
+      "terms": "Operator-acquired, private only. Allen Institute terms of use apply; public redistribution not cleared.",
+      "classification": "E",
+      "edition": "Pinned acquisition 658f424a2b0d"
+    },
+    {
+      "pack": "glif",
+      "file": "human-53.bin",
+      "bytes": 960000,
+      "sha256": "8ac49662bbe4841b2f6f9667455c89db8dfbb4e0671c72e40d71e143a8652079",
+      "sources": [
+        {
+          "url": "https://api.brain-map.org/api/v2/well_known_file_download/662669669",
+          "sha256": "658f424a2b0de5e5775c128913ca4c7a83a67e26a64e4acb4a0c498b2ae91390"
+        }
+      ],
+      "attribution": "Allen Institute for Brain Science, Cell Types Database. Matched specimen morphology, NWB recordings and GLIF1 model.",
+      "terms": "Operator-acquired, private only. Allen Institute terms of use apply; public redistribution not cleared.",
+      "classification": "E",
+      "edition": "Pinned acquisition 658f424a2b0d"
+    },
+    {
+      "pack": "glif",
+      "file": "human-60.bin",
+      "bytes": 960000,
+      "sha256": "ca1e4ab056301a7214f4aec5c4dc896451180fd176278fd5c508e60d89c8cd98",
+      "sources": [
+        {
+          "url": "https://api.brain-map.org/api/v2/well_known_file_download/662669669",
+          "sha256": "658f424a2b0de5e5775c128913ca4c7a83a67e26a64e4acb4a0c498b2ae91390"
+        }
+      ],
+      "attribution": "Allen Institute for Brain Science, Cell Types Database. Matched specimen morphology, NWB recordings and GLIF1 model.",
+      "terms": "Operator-acquired, private only. Allen Institute terms of use apply; public redistribution not cleared.",
+      "classification": "E",
+      "edition": "Pinned acquisition 658f424a2b0d"
+    },
+    {
+      "pack": "glif",
+      "file": "human-config.json",
+      "bytes": 944,
+      "sha256": "dd3611b8046be5427f04573d92c5e1edce65b3334ded958fe637acd7229d3839",
+      "sources": [
+        {
+          "url": "https://api.brain-map.org/api/v2/well_known_file_download/573445037",
+          "sha256": "85ad28b2576cc542e1a1641b084d6e07c9450bb999827f602b4129c40c747bb3"
+        }
+      ],
+      "attribution": "Allen Institute for Brain Science, Cell Types Database. Matched specimen morphology, NWB recordings and GLIF1 model.",
+      "terms": "Operator-acquired, private only. Allen Institute terms of use apply; public redistribution not cleared.",
+      "classification": "E",
+      "edition": "Pinned acquisition 85ad28b2576c"
+    },
+    {
+      "pack": "glif",
+      "file": "human-sweeps.json",
+      "bytes": 805,
+      "sha256": "17462326f3b5f50165a5c7bdc4cb14bd2beda8689fa22d4f2606507a8548d4c6",
+      "sources": [
+        {
+          "url": "https://api.brain-map.org/api/v2/well_known_file_download/662669669",
+          "sha256": "658f424a2b0de5e5775c128913ca4c7a83a67e26a64e4acb4a0c498b2ae91390"
+        }
+      ],
+      "attribution": "Allen Institute for Brain Science, Cell Types Database. Matched specimen morphology, NWB recordings and GLIF1 model.",
+      "terms": "Operator-acquired, private only. Allen Institute terms of use apply; public redistribution not cleared.",
+      "classification": "E",
+      "edition": "Pinned acquisition 658f424a2b0d"
+    },
+    {
+      "pack": "glif",
+      "file": "human.swc",
+      "bytes": 1357552,
+      "sha256": "85a7526cce5b0495fd237c8842965446b04fd87735581ed94a02582f64801c0b",
+      "sources": [
+        {
+          "url": "https://api.brain-map.org/api/v2/well_known_file_download/605485784",
+          "sha256": "85a7526cce5b0495fd237c8842965446b04fd87735581ed94a02582f64801c0b"
+        }
+      ],
+      "attribution": "Allen Institute for Brain Science, Cell Types Database. Matched specimen morphology, NWB recordings and GLIF1 model.",
+      "terms": "Operator-acquired, private only. Allen Institute terms of use apply; public redistribution not cleared.",
+      "classification": "E",
+      "edition": "Pinned acquisition 85a7526cce5b"
+    },
+    {
+      "pack": "glif",
+      "file": "mouse-35.bin",
+      "bytes": 960000,
+      "sha256": "c7070826543ab0469d12044e08c8b8a1f85eba9b564a12b493f7dbe1b4177c41",
+      "sources": [
+        {
+          "url": "https://api.brain-map.org/api/v2/well_known_file_download/562383189",
+          "sha256": "00ca5c8f8b49618917b3144e6a54c3ee34a7dff5c324cff9bcd2f0591aa7c323"
+        }
+      ],
+      "attribution": "Allen Institute for Brain Science, Cell Types Database. Matched specimen morphology, NWB recordings and GLIF1 model.",
+      "terms": "Operator-acquired, private only. Allen Institute terms of use apply; public redistribution not cleared.",
+      "classification": "E",
+      "edition": "Pinned acquisition 00ca5c8f8b49"
+    },
+    {
+      "pack": "glif",
+      "file": "mouse-38.bin",
+      "bytes": 960000,
+      "sha256": "d5e8600755e25c84f37df245165742f070c6dcafe48cdfeddbfee26af944cb42",
+      "sources": [
+        {
+          "url": "https://api.brain-map.org/api/v2/well_known_file_download/562383189",
+          "sha256": "00ca5c8f8b49618917b3144e6a54c3ee34a7dff5c324cff9bcd2f0591aa7c323"
+        }
+      ],
+      "attribution": "Allen Institute for Brain Science, Cell Types Database. Matched specimen morphology, NWB recordings and GLIF1 model.",
+      "terms": "Operator-acquired, private only. Allen Institute terms of use apply; public redistribution not cleared.",
+      "classification": "E",
+      "edition": "Pinned acquisition 00ca5c8f8b49"
+    },
+    {
+      "pack": "glif",
+      "file": "mouse-43.bin",
+      "bytes": 960000,
+      "sha256": "f7054f9b5e4a9809c8f1f51ab4bb0b5ddc020277b4db4324c621dba1b6253154",
+      "sources": [
+        {
+          "url": "https://api.brain-map.org/api/v2/well_known_file_download/562383189",
+          "sha256": "00ca5c8f8b49618917b3144e6a54c3ee34a7dff5c324cff9bcd2f0591aa7c323"
+        }
+      ],
+      "attribution": "Allen Institute for Brain Science, Cell Types Database. Matched specimen morphology, NWB recordings and GLIF1 model.",
+      "terms": "Operator-acquired, private only. Allen Institute terms of use apply; public redistribution not cleared.",
+      "classification": "E",
+      "edition": "Pinned acquisition 00ca5c8f8b49"
+    },
+    {
+      "pack": "glif",
+      "file": "mouse-45.bin",
+      "bytes": 960000,
+      "sha256": "ce006811aab6b40612eab9a1f3f269961b5fb6e48bbf38d39effe3a17dc0c8fc",
+      "sources": [
+        {
+          "url": "https://api.brain-map.org/api/v2/well_known_file_download/562383189",
+          "sha256": "00ca5c8f8b49618917b3144e6a54c3ee34a7dff5c324cff9bcd2f0591aa7c323"
+        }
+      ],
+      "attribution": "Allen Institute for Brain Science, Cell Types Database. Matched specimen morphology, NWB recordings and GLIF1 model.",
+      "terms": "Operator-acquired, private only. Allen Institute terms of use apply; public redistribution not cleared.",
+      "classification": "E",
+      "edition": "Pinned acquisition 00ca5c8f8b49"
+    },
+    {
+      "pack": "glif",
+      "file": "mouse-49.bin",
+      "bytes": 960000,
+      "sha256": "b4dbd07f7983faf004ea49b5d8e4829f1675257c7444870e6bfceaa7b88f3b0c",
+      "sources": [
+        {
+          "url": "https://api.brain-map.org/api/v2/well_known_file_download/562383189",
+          "sha256": "00ca5c8f8b49618917b3144e6a54c3ee34a7dff5c324cff9bcd2f0591aa7c323"
+        }
+      ],
+      "attribution": "Allen Institute for Brain Science, Cell Types Database. Matched specimen morphology, NWB recordings and GLIF1 model.",
+      "terms": "Operator-acquired, private only. Allen Institute terms of use apply; public redistribution not cleared.",
+      "classification": "E",
+      "edition": "Pinned acquisition 00ca5c8f8b49"
+    },
+    {
+      "pack": "glif",
+      "file": "mouse-config.json",
+      "bytes": 934,
+      "sha256": "4fea99303cded7db9e2a3137bf79b0b359d3c2d9d0717f707c9efe88275a9129",
+      "sources": [
+        {
+          "url": "https://api.brain-map.org/api/v2/well_known_file_download/566614978",
+          "sha256": "3900d7cf7cff0bee500f373baee7fa4510c4264787b4b4846380e54d9cd41731"
+        }
+      ],
+      "attribution": "Allen Institute for Brain Science, Cell Types Database. Matched specimen morphology, NWB recordings and GLIF1 model.",
+      "terms": "Operator-acquired, private only. Allen Institute terms of use apply; public redistribution not cleared.",
+      "classification": "E",
+      "edition": "Pinned acquisition 3900d7cf7cff"
+    },
+    {
+      "pack": "glif",
+      "file": "mouse-sweeps.json",
+      "bytes": 760,
+      "sha256": "df98b1e7943afc83b7e25eccdbd8949766282022aa32941c7129fdb350cd98c0",
+      "sources": [
+        {
+          "url": "https://api.brain-map.org/api/v2/well_known_file_download/562383189",
+          "sha256": "00ca5c8f8b49618917b3144e6a54c3ee34a7dff5c324cff9bcd2f0591aa7c323"
+        }
+      ],
+      "attribution": "Allen Institute for Brain Science, Cell Types Database. Matched specimen morphology, NWB recordings and GLIF1 model.",
+      "terms": "Operator-acquired, private only. Allen Institute terms of use apply; public redistribution not cleared.",
+      "classification": "E",
+      "edition": "Pinned acquisition 00ca5c8f8b49"
+    },
+    {
+      "pack": "glif",
+      "file": "mouse.swc",
+      "bytes": 115556,
+      "sha256": "1c494b9b43e99e0325918aefa0d93e116873f839483ebd176af74036c7f517e5",
+      "sources": [
+        {
+          "url": "https://api.brain-map.org/api/v2/well_known_file_download/553511057",
+          "sha256": "1c494b9b43e99e0325918aefa0d93e116873f839483ebd176af74036c7f517e5"
+        }
+      ],
+      "attribution": "Allen Institute for Brain Science, Cell Types Database. Matched specimen morphology, NWB recordings and GLIF1 model.",
+      "terms": "Operator-acquired, private only. Allen Institute terms of use apply; public redistribution not cleared.",
+      "classification": "E",
+      "edition": "Pinned acquisition 1c494b9b43e9"
+    },
+    {
+      "pack": "worm-adult",
+      "file": "cook-herm.json",
+      "bytes": 5843687,
+      "sha256": "98bdafffce1341d3443a83066a6225a977c8218c28c27d69e4bd465782bd4cc8",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/openworm/ConnectomeToolbox/ffe570268b7cffb9329cd009a1bb37d60db2d465/cect/cache/Cook2019HermReader.json",
+          "sha256": "98bdafffce1341d3443a83066a6225a977c8218c28c27d69e4bd465782bd4cc8"
+        }
+      ],
+      "attribution": "Cook et al. 2019, corrected adult hermaphrodite adjacency tables, ConnectomeToolbox cache ffe5702; Witvliet et al. Dataset 8 separate specimen morphology.",
+      "terms": "Local use only pending review of source table and annotations. MIT software license applies separately.",
+      "classification": "E",
+      "edition": "Pinned acquisition 98bdafffce13"
+    },
+    {
+      "pack": "worm-adult",
+      "file": "skeletons.json",
+      "bytes": 27260206,
+      "sha256": "660bbca51439287adcc7cf600de0942e8c2f69d40b1bbd2526f299a08ce7487f",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/dwitvliet/nature2021/0646af9d25896ae660f97d462eab2d67282f5625/data/skeletons/Dataset8_skeletons.json",
+          "sha256": "660bbca51439287adcc7cf600de0942e8c2f69d40b1bbd2526f299a08ce7487f"
+        }
+      ],
+      "attribution": "Cook et al. 2019, corrected adult hermaphrodite adjacency tables, ConnectomeToolbox cache ffe5702; Witvliet et al. Dataset 8 separate specimen morphology.",
+      "terms": "Local use only pending review of source table and annotations. MIT software license applies separately.",
+      "classification": "E",
+      "edition": "Pinned acquisition 660bbca51439"
+    },
+    {
+      "pack": "morphology",
+      "file": "human.swc",
+      "bytes": 414397,
+      "sha256": "b682ed4d439873e373da966c3a883089447fbaca4e3ef1795328ab62c50a320f",
+      "sources": [
+        {
+          "url": "https://api.brain-map.org/api/v2/well_known_file_download/667320018",
+          "sha256": "b682ed4d439873e373da966c3a883089447fbaca4e3ef1795328ab62c50a320f"
+        }
+      ],
+      "attribution": "Allen Institute for Brain Science, Janelia FlyEM, Virtual Fly Brain, mapZebrain and deposit authors; see neuro-morphology.json.",
+      "terms": "Local-only copies. Zebrafish archive deposit CC BY 4.0. Confirm all underlying sources before redistribution.",
+      "classification": "E",
+      "edition": "Pinned acquisition b682ed4d4398"
+    },
+    {
+      "pack": "morphology",
+      "file": "larva.swc",
+      "bytes": 164697,
+      "sha256": "b6d52c8c565ca2d55910f42f568b82d6db5dc7fabaf0fdeedfc6f0a72d898fc7",
+      "sources": [
+        {
+          "url": "https://l1em.catmaid.virtualflybrain.org/1/skeleton/18248435/swc",
+          "sha256": "b6d52c8c565ca2d55910f42f568b82d6db5dc7fabaf0fdeedfc6f0a72d898fc7"
+        }
+      ],
+      "attribution": "Allen Institute for Brain Science, Janelia FlyEM, Virtual Fly Brain, mapZebrain and deposit authors; see neuro-morphology.json.",
+      "terms": "Local-only copies. Zebrafish archive deposit CC BY 4.0. Confirm all underlying sources before redistribution.",
+      "classification": "E",
+      "edition": "Pinned acquisition b6d52c8c565c"
+    },
+    {
+      "pack": "morphology",
+      "file": "male-cns.swc",
+      "bytes": 46930,
+      "sha256": "a7554e03c8709e47e4c50dd658389021ad55eeac2e37dd3d8c7ec9f5f9e1f147",
+      "sources": [
+        {
+          "url": "https://storage.googleapis.com/flyem-male-cns/v1.0/segmentation/skeletons-malecns/skeletons-swc/100001.swc",
+          "sha256": "a7554e03c8709e47e4c50dd658389021ad55eeac2e37dd3d8c7ec9f5f9e1f147"
+        }
+      ],
+      "attribution": "Allen Institute for Brain Science, Janelia FlyEM, Virtual Fly Brain, mapZebrain and deposit authors; see neuro-morphology.json.",
+      "terms": "Local-only copies. Zebrafish archive deposit CC BY 4.0. Confirm all underlying sources before redistribution.",
+      "classification": "E",
+      "edition": "Pinned acquisition a7554e03c870"
+    },
+    {
+      "pack": "morphology",
+      "file": "male-dn.swc",
+      "bytes": 552929,
+      "sha256": "84f14c2f8b98da664db2c322c6f3f47f83b61c412207bddfa67e2315b86fc699",
+      "sources": [
+        {
+          "url": "https://storage.googleapis.com/flyem-male-cns/v1.0/segmentation/skeletons-malecns/skeletons-swc/12781.swc",
+          "sha256": "84f14c2f8b98da664db2c322c6f3f47f83b61c412207bddfa67e2315b86fc699"
+        }
+      ],
+      "attribution": "Allen Institute for Brain Science, Janelia FlyEM, Virtual Fly Brain, mapZebrain and deposit authors; see neuro-morphology.json.",
+      "terms": "Local-only copies. Zebrafish archive deposit CC BY 4.0. Confirm all underlying sources before redistribution.",
+      "classification": "E",
+      "edition": "Pinned acquisition 84f14c2f8b98"
+    },
+    {
+      "pack": "morphology",
+      "file": "mouse.swc",
+      "bytes": 83865,
+      "sha256": "833a94e1b6de4b4bc5beef4ccc75f84cfec9d5e5f40752d7cefb0ed1f545bbda",
+      "sources": [
+        {
+          "url": "https://api.brain-map.org/api/v2/well_known_file_download/500961530",
+          "sha256": "833a94e1b6de4b4bc5beef4ccc75f84cfec9d5e5f40752d7cefb0ed1f545bbda"
+        }
+      ],
+      "attribution": "Allen Institute for Brain Science, Janelia FlyEM, Virtual Fly Brain, mapZebrain and deposit authors; see neuro-morphology.json.",
+      "terms": "Local-only copies. Zebrafish archive deposit CC BY 4.0. Confirm all underlying sources before redistribution.",
+      "classification": "E",
+      "edition": "Pinned acquisition 833a94e1b6de"
+    },
+    {
+      "pack": "morphology",
+      "file": "zebrafish.swc",
+      "bytes": 9265,
+      "sha256": "182ec87593dfa93db391c457497ab48233c85722218fcb170f7f6799259e0d13",
+      "sources": [
+        {
+          "url": "https://zenodo.org/api/records/15102704/files/zebrafish%20data%20%26%20analysis.zip/content",
+          "sha256": "746f9cd3ad18b32beafeb27cb568ec5bec0c447e3b82eef98ca216704e9810d2"
+        }
+      ],
+      "attribution": "Allen Institute for Brain Science, Janelia FlyEM, Virtual Fly Brain, mapZebrain and deposit authors; see neuro-morphology.json.",
+      "terms": "Local-only copies. Zebrafish archive deposit CC BY 4.0. Confirm all underlying sources before redistribution.",
+      "classification": "E",
+      "edition": "Pinned acquisition 746f9cd3ad18"
+    },
+    {
+      "pack": "synphys",
+      "file": "human.json",
+      "bytes": 79195,
+      "sha256": "909a07b3cde9b0fa3ca2d3fa1305ae58e287849f27f98c8c997dee4a7ceddcfb",
+      "sources": [
+        {
+          "url": "https://api.brain-map.org/api/v2/well_known_file_download/937779595",
+          "sha256": "e95ccfde13bce9191d1a5ba63691b2b4460bec868215a5a22d5f05e697cf3fe0"
+        }
+      ],
+      "attribution": "Allen Institute for Brain Science, Synaptic Physiology, 2019-08-29 small r1.0.",
+      "terms": "Operator-acquired local data. Review Allen Institute terms and dataset-specific citation guidelines before redistribution.",
+      "classification": "E",
+      "edition": "Pinned acquisition e95ccfde13bc"
+    },
+    {
+      "pack": "synphys",
+      "file": "mouse.json",
+      "bytes": 65567,
+      "sha256": "38c309432ded136426c6ed6b5e3ffae04f05af0cd6cd7e2d45bb3f91def27735",
+      "sources": [
+        {
+          "url": "https://api.brain-map.org/api/v2/well_known_file_download/937779595",
+          "sha256": "e95ccfde13bce9191d1a5ba63691b2b4460bec868215a5a22d5f05e697cf3fe0"
+        }
+      ],
+      "attribution": "Allen Institute for Brain Science, Synaptic Physiology, 2019-08-29 small r1.0.",
+      "terms": "Operator-acquired local data. Review Allen Institute terms and dataset-specific citation guidelines before redistribution.",
+      "classification": "E",
+      "edition": "Pinned acquisition e95ccfde13bc"
+    },
+    {
+      "pack": "flywire630",
+      "file": "figures.ipynb",
+      "bytes": 33229,
+      "sha256": "33cd73c0b4b4a291c51b7bab639c4fa28978e49e111ff0d6adbca5687addb84c",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/philshiu/Drosophila_brain_model/91bdd1e7dcf193f3e7ca5a8933497fcef63b7960/figures.ipynb",
+          "sha256": "33cd73c0b4b4a291c51b7bab639c4fa28978e49e111ff0d6adbca5687addb84c"
+        }
+      ],
+      "attribution": "Shiu et al., Nature 634 (2024)",
+      "terms": "Separate optional operator-acquired protocol notebook; exact redistribution rights for incorporated data unresolved.",
+      "classification": "E",
+      "edition": "91bdd1e7dcf193f3e7ca5a8933497fcef63b7960"
+    }
+  ],
+  "rights_profiles": {
+    "E": {
+      "license": "Exact-file redistribution grant unresolved. Source terms apply.",
+      "redistribution": "Excluded from public packages. Operator-provided local editions only.",
+      "commercial_use": "Undetermined",
+      "derived_data": "Upstream terms need individual confirmation before redistribution."
+    },
+    "zebrafish": {
+      "deposit_license": "CC BY 4.0",
+      "license_url": "https://zenodo.org/records/15102704",
+      "commercial_use": "Allowed by the deposit license with attribution.",
+      "derived_data": "Credit the deposit and underlying reconstruction and indicate changes. Underlying contributor clearance remains under review."
+    },
+    "Allen": {
+      "terms_url": "https://alleninstitute.org/legal/terms-of-use",
+      "attribution": "Allen Institute for Brain Science, dataset and exact specimen identifier."
+    }
+  }
+}

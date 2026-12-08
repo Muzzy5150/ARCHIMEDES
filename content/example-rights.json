@@ -1,0 +1,145 @@
+[
+  {
+    "file": "examples/cad/01-screw.arc",
+    "sha256": "cef2bbee87020dbb618ebc47a93a1aa49b9f6cbd8fdcd156498b70df8430c2e2",
+    "bytes": 32712,
+    "rights": "APPROVED FOR REDISTRIBUTION",
+    "license": "MIT",
+    "source": "ARCHIMEDES source repository",
+    "classification": "EDUCATIONAL RECONSTRUCTION",
+    "credit": "ARCHIMEDES contributors",
+    "terms": "LICENSE"
+  },
+  {
+    "file": "examples/cad/02-pulley.arc",
+    "sha256": "3972a5359efe5289bbed093ca6f9dc21d10989784525f9b8a7b3d8a336e9b7d0",
+    "bytes": 7076,
+    "rights": "APPROVED FOR REDISTRIBUTION",
+    "license": "MIT",
+    "source": "ARCHIMEDES source repository",
+    "classification": "EDUCATIONAL RECONSTRUCTION",
+    "credit": "ARCHIMEDES contributors",
+    "terms": "LICENSE"
+  },
+  {
+    "file": "examples/cad/03-lever.arc",
+    "sha256": "25f1d96b63d451ff4e83497eadb9bc5a3a2c041102abb8320320458ce86aae88",
+    "bytes": 5684,
+    "rights": "APPROVED FOR REDISTRIBUTION",
+    "license": "MIT",
+    "source": "ARCHIMEDES source repository",
+    "classification": "EDUCATIONAL RECONSTRUCTION",
+    "credit": "ARCHIMEDES contributors",
+    "terms": "LICENSE"
+  },
+  {
+    "file": "examples/cad/04-gear.arc",
+    "sha256": "ba6a4d06751970885eb1fdde6400b3497157af5d6dbc896a3a3dade5477a37f1",
+    "bytes": 31924,
+    "rights": "APPROVED FOR REDISTRIBUTION",
+    "license": "MIT",
+    "source": "ARCHIMEDES source repository",
+    "classification": "EDUCATIONAL RECONSTRUCTION",
+    "credit": "ARCHIMEDES contributors",
+    "terms": "LICENSE"
+  },
+  {
+    "file": "examples/cad/05-column.arc",
+    "sha256": "04ce74055a7de2310b15a575dcaa6481341ed910786f922c0fbb9eea38e4bcbd",
+    "bytes": 4692,
+    "rights": "APPROVED FOR REDISTRIBUTION",
+    "license": "MIT",
+    "source": "ARCHIMEDES source repository",
+    "classification": "EDUCATIONAL RECONSTRUCTION",
+    "credit": "ARCHIMEDES contributors",
+    "terms": "LICENSE"
+  },
+  {
+    "file": "examples/cad/06-temple.arc",
+    "sha256": "4b5b6adaacbc3932afc467e0d3fea6ab1d3687adc6c1ba5e4a88fbcef8d2ab67",
+    "bytes": 8756,
+    "rights": "APPROVED FOR REDISTRIBUTION",
+    "license": "MIT",
+    "source": "ARCHIMEDES source repository",
+    "classification": "EDUCATIONAL RECONSTRUCTION",
+    "credit": "ARCHIMEDES contributors",
+    "terms": "LICENSE"
+  },
+  {
+    "file": "examples/cad/07-hydraulic.arc",
+    "sha256": "5fe5e0daf22fbae7ab478c4e3a84b90389e22c819140dd8d67636cdacbc3acf2",
+    "bytes": 6916,
+    "rights": "APPROVED FOR REDISTRIBUTION",
+    "license": "MIT",
+    "source": "ARCHIMEDES source repository",
+    "classification": "EDUCATIONAL RECONSTRUCTION",
+    "credit": "ARCHIMEDES contributors",
+    "terms": "LICENSE"
+  },
+  {
+    "file": "examples/cad/08-spiral.arc",
+    "sha256": "5c62a249fea29fb8bb07a69fae25635a724bd126e4c82155eefe5a083489b388",
+    "bytes": 20113,
+    "rights": "APPROVED FOR REDISTRIBUTION",
+    "license": "MIT",
+    "source": "ARCHIMEDES source repository",
+    "classification": "EDUCATIONAL RECONSTRUCTION",
+    "credit": "ARCHIMEDES contributors",
+    "terms": "LICENSE"
+  },
+  {
+    "file": "examples/cad/09-linkage.arc",
+    "sha256": "b72a518258064a30917b422f8f73fabe577b4e005bdad73d0307420d201d4024",
+    "bytes": 5692,
+    "rights": "APPROVED FOR REDISTRIBUTION",
+    "license": "MIT",
+    "source": "ARCHIMEDES source repository",
+    "classification": "EDUCATIONAL RECONSTRUCTION",
+    "credit": "ARCHIMEDES contributors",
+    "terms": "LICENSE"
+  },
+  {
+    "file": "examples/cad/10-construction.arc",
+    "sha256": "7c108f916cf9a594766d56e763b6f6f9c7eb85d5df6eade53e7640df6191b263",
+    "bytes": 3288,
+    "rights": "APPROVED FOR REDISTRIBUTION",
+    "license": "MIT",
+    "source": "ARCHIMEDES source repository",
+    "classification": "EDUCATIONAL RECONSTRUCTION",
+    "credit": "ARCHIMEDES contributors",
+    "terms": "LICENSE"
+  },
+  {
+    "file": "examples/cad/lever.arc",
+    "sha256": "cde0e4d2ccb2bae2ae67af98a1037822b45cb26d17b7d0e99f2af60fdba4abb9",
+    "bytes": 1311,
+    "rights": "APPROVED FOR REDISTRIBUTION",
+    "license": "MIT",
+    "source": "ARCHIMEDES source repository",
+    "classification": "EDUCATIONAL RECONSTRUCTION",
+    "credit": "ARCHIMEDES contributors",
+    "terms": "LICENSE"
+  },
+  {
+    "file": "examples/quantum/bell.qasm",
+    "sha256": "6648fba6510dca0e4a025b7e69f2ca50d4c7aec70c27f1f7659d201b0a515068",
+    "bytes": 80,
+    "rights": "APPROVED FOR REDISTRIBUTION",
+    "license": "MIT",
+    "source": "ARCHIMEDES source repository",
+    "classification": "NUMERICAL SIMULATION",
+    "credit": "ARCHIMEDES contributors",
+    "terms": "LICENSE"
+  },
+  {
+    "file": "examples/quantum/random.qasm",
+    "sha256": "b274aef6cf7d1900849aef5fd0af5dcfa5f2e99809592a98aa0e361394e5cfab",
+    "bytes": 66,
+    "rights": "APPROVED FOR REDISTRIBUTION",
+    "license": "MIT",
+    "source": "ARCHIMEDES source repository",
+    "classification": "NUMERICAL SIMULATION",
+    "credit": "ARCHIMEDES contributors",
+    "terms": "LICENSE"
+  }
+]

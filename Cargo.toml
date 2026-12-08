@@ -1,0 +1,34 @@
+[package]
+name = "archimedes"
+version = "1.1.0"
+edition = "2024"
+license = "MIT"
+description = "An offline-first, terminal-native scientific workstation for engineering, mathematics, quantum computing, astronomy, electronics and the exploration of matter"
+
+[dependencies]
+strsim = "0.11"
+time = "0.3"
+anyhow = "1"
+clap = {version="4.5",features=["derive"]}
+crossterm = "0.29"
+directories = "6"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png"] }
+ratatui = {version="0.30",default-features=false,features=["crossterm","unstable-rendered-line-info"]}
+ratatui-image = {version="12",default-features=false,features=["crossterm"]}
+rusqlite = {version="0.41",features=["bundled"]}
+serde = {version="1",features=["derive"]}
+serde_json = { version="1", features=["float_roundtrip"] }
+sha2 = "0.10"
+tempfile = "3"
+signal-hook = "0.3"
+tracing = "0.1"
+num-complex = "0.4"
+rand = "0.8"
+rand_chacha = "0.3"
+roxmltree = "0.21.2"
+font8x8 = "0.3.1"
+tiny-skia = "0.12.0"
+base64 = "0.22"
+
+[profile.dev]
+debug = 0

@@ -1,0 +1,36 @@
+ARCHIMEDES is an independent Rust implementation. ArchimedesCAD/Archimedes
+is credited as a software reference. Its br.org.archimedes.core/LICENSE.TXT
+contains the Eclipse Public License 1.0. The reference checkout stays outside
+this distribution. No upstream implementation, icons, fonts or binaries were
+copied into this repository.
+
+Public-domain images retain their credits in assets/manifest.json and
+docs/ASSET_LICENSES.md. Screenshots include those artworks as displayed by
+Ghostty. Original diagrams and numerical reconstructions are by ARCHIMEDES
+contributors. Cargo dependencies retain their own licenses. See
+docs/DEPENDENCY_LICENSES.md for the ARM64 macOS dependency inventory.
+
+Additional image credits include Ferdinand Schmutzer, Adam Cuerden, Albert Einstein,
+NASA/JPL, NASA, the U.S. Army, Y. Colombe/NIST and the U.S. Department of Energy.
+The optional Python packages are installed independently. See tools/quantum-requirements.txt.
+
+The ten engineering drawings and their PNG previews are original MIT-licensed
+reconstructions. DXF, PNG and PDF adapters use separately installed packages
+listed in tools/cad-requirements.txt.
+
+Engineering illustrations added in 0.4.0
+Table of Mechanicks, Chambers, Cyclopaedia, volume 2 (1728), public domain.
+An Archimedean Screw, Augsburg (1529), courtesy of Science History Institute,
+Roy G. Neville Historical Chemical Library, public domain.
+Source URLs and reproduction metadata appear in assets/manifest.json.
+
+Matter data credits and individual redistribution conditions appear in
+assets/matter/manifest.json and docs/MATTER_SOURCES.md. The modified element
+compilation retains CC BY-SA 3.0. The CMS educational datasets are credited
+to Thomas McCauley. The Marie Curie photograph is credited to Bain News
+Service and the Library of Congress in assets/manifest.json.
+
+For the workstation candidate, content/rights.json indexes bundled
+scientific and visual assets. The package includes a target-specific
+CycloneDX inventory, dependency license texts and the source of the
+MPL-licensed component. The terminal uses the operator's terminal font.

@@ -1,0 +1,62 @@
+[
+  {
+    "key": "mouse",
+    "label": "Mouse visual cortex L5",
+    "identifier": "Allen Cell Types specimen 485909730",
+    "coordinates": "micrometres",
+    "url": "https://api.brain-map.org/api/v2/well_known_file_download/500961530",
+    "sha256": "833a94e1b6de4b4bc5beef4ccc75f84cfec9d5e5f40752d7cefb0ed1f545bbda",
+    "redistribution": "Local optional acquisition; excluded from distribution",
+    "node_sha256": "6f5a10991faa055cace2ed8edebcb6a64b6e012cbcce722f3d0ba2007d83c519"
+  },
+  {
+    "key": "human",
+    "label": "Human middle temporal gyrus L3",
+    "identifier": "Allen Cell Types specimen 519832676",
+    "coordinates": "micrometres",
+    "url": "https://api.brain-map.org/api/v2/well_known_file_download/667320018",
+    "sha256": "b682ed4d439873e373da966c3a883089447fbaca4e3ef1795328ab62c50a320f",
+    "redistribution": "Local optional acquisition; excluded from distribution",
+    "node_sha256": "25bcf5cb40965851e7e1af38c940a90e003dd020dea306123120f2a09d046059"
+  },
+  {
+    "key": "larva",
+    "label": "Larval fly ASB Lonely right",
+    "identifier": "CATMAID L1EM skeleton 18248435; Winding et al. 2023",
+    "coordinates": "nanometres",
+    "url": "https://l1em.catmaid.virtualflybrain.org/1/skeleton/18248435/swc",
+    "sha256": "b6d52c8c565ca2d55910f42f568b82d6db5dc7fabaf0fdeedfc6f0a72d898fc7",
+    "redistribution": "Local optional acquisition; excluded from distribution",
+    "node_sha256": "b74a9c36c0f7165c566b974429c1b9657784701583221d5b17bc6c35c04778ab"
+  },
+  {
+    "key": "male-cns",
+    "label": "Adult male fly CNS body 100001",
+    "identifier": "Janelia male-cns v1.0; body 100001",
+    "coordinates": "native segmentation coordinates",
+    "url": "https://storage.googleapis.com/flyem-male-cns/v1.0/segmentation/skeletons-malecns/skeletons-swc/100001.swc",
+    "sha256": "a7554e03c8709e47e4c50dd658389021ad55eeac2e37dd3d8c7ec9f5f9e1f147",
+    "redistribution": "Local optional acquisition; excluded from distribution",
+    "node_sha256": "b201cf3f73973afcd0b56b2a411f2b914227f16e2232388096ccc732287cfd6b"
+  },
+  {
+    "key": "zebrafish",
+    "label": "Larval zebrafish aligned tracing",
+    "identifier": "mapZebrain aligned neurons / 20150327_1013_BGUG_HuC_ltRFP_d5_F2.swc; Kabbur Hanumanthappa Manjunatha and dal Maschio",
+    "coordinates": "registered source coordinates",
+    "url": "https://doi.org/10.5281/zenodo.15102704",
+    "sha256": "182ec87593dfa93db391c457497ab48233c85722218fcb170f7f6799259e0d13",
+    "redistribution": "Local optional acquisition; excluded from distribution",
+    "node_sha256": "057b7b483fbb115f864a269da843b4af48eae47d6d90270eb6c2c62f57c092de"
+  },
+  {
+    "key": "male-dn",
+    "label": "Adult male fly DNge104_R",
+    "identifier": "Janelia male-cns v1.0; descending neuron body 12781",
+    "coordinates": "8 nm source voxels",
+    "url": "https://storage.googleapis.com/flyem-male-cns/v1.0/segmentation/skeletons-malecns/skeletons-swc/12781.swc",
+    "sha256": "84f14c2f8b98da664db2c322c6f3f47f83b61c412207bddfa67e2315b86fc699",
+    "redistribution": "Local optional acquisition; excluded from distribution",
+    "node_sha256": "0bc6ba2fdf99ce95ddd92d8b8c42b95abdb09bf6cc66a3adaca157dac36177bd"
+  }
+]

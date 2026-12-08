@@ -1,0 +1,236 @@
+{
+  "retrieved": "2026-12-07",
+  "packs": {
+    "worm": {
+      "attribution": "Witvliet et al., Nature 596 (2021), specimen 8.",
+      "terms": "Exact GitHub JSON files not cleared for redistribution. Separate Zenodo mesh deposit has CC BY 4.0.",
+      "files": [
+        {
+          "name": "skeletons.json",
+          "url": "https://raw.githubusercontent.com/dwitvliet/nature2021/0646af9d25896ae660f97d462eab2d67282f5625/data/skeletons/Dataset8_skeletons.json",
+          "bytes": 27260206,
+          "sha256": "660bbca51439287adcc7cf600de0942e8c2f69d40b1bbd2526f299a08ce7487f"
+        },
+        {
+          "name": "synapses.json",
+          "url": "https://raw.githubusercontent.com/dwitvliet/nature2021/0646af9d25896ae660f97d462eab2d67282f5625/data/synapses/Dataset8_synapses.json",
+          "bytes": 2215286,
+          "sha256": "234ff5d5e88d004329898330ad17548afa9cfd66b11c6496d812e1a7798b4282"
+        }
+      ]
+    },
+    "flywire630": {
+      "attribution": "FlyWire Consortium; Shiu et al., Nature 634 (2024); Schlegel and Jefferis, v630 skeletons.",
+      "terms": "Private local pack. MIT code license is not evidence of redistribution rights for the upstream connectivity tables and skeletons.",
+      "files": [
+        {
+          "name": "2023_03_23_completeness_630_final.csv",
+          "url": "https://raw.githubusercontent.com/philshiu/Drosophila_brain_model/91bdd1e7dcf193f3e7ca5a8933497fcef63b7960/2023_03_23_completeness_630_final.csv",
+          "bytes": 3057611,
+          "sha256": "e6b71e17671a9bdb05f55e4bc6774640a1418cb7a05125e0fc994ad40f9bfdfb"
+        },
+        {
+          "name": "2023_03_23_connectivity_630_final.parquet",
+          "url": "https://raw.githubusercontent.com/philshiu/Drosophila_brain_model/91bdd1e7dcf193f3e7ca5a8933497fcef63b7960/2023_03_23_connectivity_630_final.parquet",
+          "bytes": 86630944,
+          "sha256": "94db8c650533bc36ffa3223f2e62325d5648b8d6bd31c3a4e1c804628c7557b3"
+        },
+        {
+          "name": "720575940617937543.skel",
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940617937543",
+          "bytes": 11472,
+          "sha256": "d36a15008b8e64520aeefde078f08ffbdb827cc418a48394d521a6cfd6b3ae71"
+        },
+        {
+          "name": "720575940623210445.skel",
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940623210445",
+          "bytes": 95304,
+          "sha256": "b1bd0ba0e3167bea4c0b16bbd46c81845f925290ed596c9412e9c81c9b8b4a28"
+        },
+        {
+          "name": "720575940625867056.skel",
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940625867056",
+          "bytes": 355560,
+          "sha256": "e4770520a6085de93589020cdd239e55ee9f6b702a7048d01a60f2b4ca10931d"
+        },
+        {
+          "name": "720575940627383685.skel",
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940627383685",
+          "bytes": 125064,
+          "sha256": "861f3fcb2a1c8e5aca2f52fa8c0da3a6e8177200feaeb9f4290dc83fdc8d99ae"
+        },
+        {
+          "name": "720575940628114684.skel",
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940628114684",
+          "bytes": 34152,
+          "sha256": "cbc46b2e8f5d2ae1325d0456facc5203da1b69f763f1f0915e5e3f2385fd95f9"
+        },
+        {
+          "name": "720575940631349335.skel",
+          "url": "https://flyem.mrc-lmb.cam.ac.uk/flyconnectome/flywire_skeletons_630/720575940631349335",
+          "bytes": 348624,
+          "sha256": "b3120d29f078ea395ad9f23eaf02341ac6e8c2927f3671b04d4b72a965f2ce1f"
+        },
+        {
+          "name": "coordinates.csv.gz",
+          "bytes": 4584155,
+          "sha256": "d2c874401be8a4c68b23b461107ede9d3ae3e32f4e993ed2fa06b04cc7996038",
+          "url": "https://storage.googleapis.com/flywire-data/codex/data/fafb/630/coordinates.csv.gz"
+        }
+      ]
+    },
+    "morphology": {
+      "attribution": "Allen Institute for Brain Science, Janelia FlyEM, Virtual Fly Brain, mapZebrain and deposit authors; see neuro-morphology.json.",
+      "terms": "Local-only copies. Zebrafish archive deposit CC BY 4.0. Confirm all underlying sources before redistribution.",
+      "files": [
+        {
+          "name": "mouse.swc",
+          "url": "https://api.brain-map.org/api/v2/well_known_file_download/500961530",
+          "bytes": 83865,
+          "sha256": "833a94e1b6de4b4bc5beef4ccc75f84cfec9d5e5f40752d7cefb0ed1f545bbda"
+        },
+        {
+          "name": "human.swc",
+          "url": "https://api.brain-map.org/api/v2/well_known_file_download/667320018",
+          "bytes": 414397,
+          "sha256": "b682ed4d439873e373da966c3a883089447fbaca4e3ef1795328ab62c50a320f"
+        },
+        {
+          "name": "larva.swc",
+          "url": "https://l1em.catmaid.virtualflybrain.org/1/skeleton/18248435/swc",
+          "bytes": 164697,
+          "sha256": "b6d52c8c565ca2d55910f42f568b82d6db5dc7fabaf0fdeedfc6f0a72d898fc7"
+        },
+        {
+          "name": "male-cns.swc",
+          "url": "https://storage.googleapis.com/flyem-male-cns/v1.0/segmentation/skeletons-malecns/skeletons-swc/100001.swc",
+          "bytes": 46930,
+          "sha256": "a7554e03c8709e47e4c50dd658389021ad55eeac2e37dd3d8c7ec9f5f9e1f147"
+        },
+        {
+          "name": "zebrafish.swc",
+          "url": "https://zenodo.org/api/records/15102704/files/zebrafish%20data%20%26%20analysis.zip/content",
+          "bytes": 98605074,
+          "sha256": "746f9cd3ad18b32beafeb27cb568ec5bec0c447e3b82eef98ca216704e9810d2",
+          "member": "mapzebrain - Aligned neurons dataset/20150327_1013_BGUG_HuC_ltRFP_d5_F2.swc",
+          "member_sha256": "182ec87593dfa93db391c457497ab48233c85722218fcb170f7f6799259e0d13",
+          "member_bytes": 9265
+        },
+        {
+          "name": "male-dn.swc",
+          "url": "https://storage.googleapis.com/flyem-male-cns/v1.0/segmentation/skeletons-malecns/skeletons-swc/12781.swc",
+          "bytes": 552929,
+          "sha256": "84f14c2f8b98da664db2c322c6f3f47f83b61c412207bddfa67e2315b86fc699"
+        }
+      ]
+    },
+    "synphys": {
+      "attribution": "Allen Institute for Brain Science, Synaptic Physiology, 2019-08-29 small r1.0.",
+      "terms": "Operator-acquired local data. Review Allen Institute terms and dataset-specific citation guidelines before redistribution.",
+      "files": [
+        {
+          "name": "synphys.sqlite",
+          "url": "https://api.brain-map.org/api/v2/well_known_file_download/937779595",
+          "bytes": 73129984,
+          "sha256": "e95ccfde13bce9191d1a5ba63691b2b4460bec868215a5a22d5f05e697cf3fe0"
+        }
+      ]
+    },
+    "fly-atlas": {
+      "attribution": "FlyWire Consortium, Schlegel and Jefferis; Codex FAFB v630; fafbseg JFRC2 neuropil surfaces transformed to FlyWire space.",
+      "terms": "Operator-acquired local data. Redistribution of these exact files is uncleared.",
+      "files": [
+        {
+          "name": "neuropils.zip",
+          "url": "https://raw.githubusercontent.com/flyconnectome/fafbseg-py/b62bed6572afb98ac6e64e738b8805341e7ee027/fafbseg/data/JFRC2NP.surf.fw.zip",
+          "bytes": 1081524,
+          "sha256": "75637dc4aee119211ab20788da0cb6c5a0495cc4bdaf9ae09cd17a7a44cf34b1"
+        }
+      ]
+    },
+    "worm-adult": {
+      "attribution": "Cook et al. 2019, corrected adult hermaphrodite adjacency tables, ConnectomeToolbox cache ffe5702; Witvliet et al. Dataset 8 separate specimen morphology.",
+      "terms": "Local use only pending review of source table and annotations. MIT software license applies separately.",
+      "files": [
+        {
+          "name": "cook-herm.json",
+          "url": "https://raw.githubusercontent.com/openworm/ConnectomeToolbox/ffe570268b7cffb9329cd009a1bb37d60db2d465/cect/cache/Cook2019HermReader.json",
+          "bytes": 5843687,
+          "sha256": "98bdafffce1341d3443a83066a6225a977c8218c28c27d69e4bd465782bd4cc8"
+        },
+        {
+          "name": "skeletons.json",
+          "url": "https://raw.githubusercontent.com/dwitvliet/nature2021/0646af9d25896ae660f97d462eab2d67282f5625/data/skeletons/Dataset8_skeletons.json",
+          "bytes": 27260206,
+          "sha256": "660bbca51439287adcc7cf600de0942e8c2f69d40b1bbd2526f299a08ce7487f"
+        }
+      ]
+    },
+    "glif": {
+      "attribution": "Allen Institute for Brain Science, Cell Types Database. Matched specimen morphology, NWB recordings and GLIF1 model.",
+      "specimens": {
+        "mouse": {
+          "specimen": 515524026,
+          "model": 516421835,
+          "name": "Rbp4-Cre_KL100;Ai14-243058.04.02.01"
+        },
+        "human": {
+          "specimen": 571427524,
+          "model": 573430216,
+          "name": "H17.06.005.12.15.01"
+        }
+      },
+      "terms": "Operator-acquired, private only. Allen Institute terms of use apply; public redistribution not cleared.",
+      "files": [
+        {
+          "name": "mouse-config.json",
+          "url": "https://api.brain-map.org/api/v2/well_known_file_download/566614978",
+          "bytes": 1173,
+          "sha256": "3900d7cf7cff0bee500f373baee7fa4510c4264787b4b4846380e54d9cd41731"
+        },
+        {
+          "name": "mouse.nwb",
+          "url": "https://api.brain-map.org/api/v2/well_known_file_download/562383189",
+          "bytes": 13705313,
+          "sha256": "00ca5c8f8b49618917b3144e6a54c3ee34a7dff5c324cff9bcd2f0591aa7c323"
+        },
+        {
+          "name": "mouse.swc",
+          "url": "https://api.brain-map.org/api/v2/well_known_file_download/553511057",
+          "bytes": 115556,
+          "sha256": "1c494b9b43e99e0325918aefa0d93e116873f839483ebd176af74036c7f517e5"
+        },
+        {
+          "name": "human-config.json",
+          "url": "https://api.brain-map.org/api/v2/well_known_file_download/573445037",
+          "bytes": 1146,
+          "sha256": "85ad28b2576cc542e1a1641b084d6e07c9450bb999827f602b4129c40c747bb3"
+        },
+        {
+          "name": "human.nwb",
+          "url": "https://api.brain-map.org/api/v2/well_known_file_download/662669669",
+          "bytes": 19099530,
+          "sha256": "658f424a2b0de5e5775c128913ca4c7a83a67e26a64e4acb4a0c498b2ae91390"
+        },
+        {
+          "name": "human.swc",
+          "url": "https://api.brain-map.org/api/v2/well_known_file_download/605485784",
+          "bytes": 1357552,
+          "sha256": "85a7526cce5b0495fd237c8842965446b04fd87735581ed94a02582f64801c0b"
+        }
+      ]
+    },
+    "shiu-protocols": {
+      "attribution": "Shiu et al., Nature 634 (2024), pinned figures notebook.",
+      "terms": "Operator-acquired local notebook. Upstream code license and underlying neuron population data are reviewed separately.",
+      "files": [
+        {
+          "name": "figures.ipynb",
+          "url": "https://raw.githubusercontent.com/philshiu/Drosophila_brain_model/91bdd1e7dcf193f3e7ca5a8933497fcef63b7960/figures.ipynb",
+          "bytes": 33229,
+          "sha256": "33cd73c0b4b4a291c51b7bab639c4fa28978e49e111ff0d6adbca5687addb84c"
+        }
+      ]
+    }
+  }
+}

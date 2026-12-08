@@ -1,0 +1,686 @@
+[
+  {
+    "title": "A geometer in Syracuse",
+    "label": "LIBRARY OF SYRACUSE   /   BIOGRAPHY",
+    "confidence": "Scholarly interpretation",
+    "body": "Archimedes worked in Syracuse in the third century BCE. His surviving treatises let us hear from a working mathematician through the problems he chose and the colleagues he addressed. In On Spirals he recalls sending propositions to Alexandria for others to prove. A theorem could travel across the Mediterranean before its demonstration did.\n\nThe portrait in this collection belongs to another period entirely. Fetti painted a scholar around 1620. The identification with Archimedes remains uncertain. The picture documents how later Europe imagined a thinker at work.",
+    "source": "J. J. O’Connor & E. F. Robertson, MacTutor, University of St Andrews; Dresden painting record on Wikimedia Commons.",
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/",
+    "id": 0
+  },
+  {
+    "title": "Reading beneath the prayers",
+    "label": "LIBRARY OF SYRACUSE   /   MANUSCRIPTS",
+    "confidence": "Documented",
+    "body": "A medieval copy of Archimedes survived because its parchment could be used twice. A scribe took apart an earlier book, erased its writing and made a prayer book from the leaves. The new text runs across the old lines.\n\nAmong the works preserved underneath are The Method and On Floating Bodies in Greek. Conservators first had to separate fragile leaves. Imaging in different wavelengths then helped scholars distinguish traces of the earlier ink. Each recovered reading depends on both a physical object and an interpretation of its marks.",
+    "source": "The Archimedes Palimpsest Project, About the Palimpsest and Imaging.",
+    "url": "https://archimedespalimpsest.org/about/",
+    "id": 1
+  },
+  {
+    "title": "Measuring the circle",
+    "label": "LIBRARY OF SYRACUSE   /   GEOMETRY",
+    "confidence": "Documented",
+    "body": "In Measurement of a Circle, a hexagon is the beginning of a calculation. Double its sides, then double them again. The polygon inside the circle gains perimeter. The polygon formed by tangents outside it loses perimeter. Both constrain the same circumference.\n\nArchimedes carried the construction to 96 sides and established bounds of 223/71 and 22/7 for the ratio of circumference to diameter. The laboratory uses modern trigonometry to reconstruct the polygon lengths. Its decimal readouts are distinct from the original rational estimates.",
+    "source": "T. L. Heath, The Works of Archimedes (1897), Measurement of a Circle, Proposition 3.",
+    "url": "https://archive.org/details/worksofarchimede00arch",
+    "id": 2,
+    "division": 7,
+    "figure": "Inscribed  ⬡   ⊂   ◯   ⊂   ⬡  Circumscribed\nn sin(π/n) < π < n tan(π/n)",
+    "related": [
+      101,
+      109
+    ],
+    "experiment": "math",
+    "plate": 0,
+    "plate_caption": "Domenico Fetti · Portrait of a scholar, c. 1620"
+  },
+  {
+    "title": "Entanglement and Bell correlations",
+    "label": "QS–001   /   QUANTUM SCIENCE",
+    "confidence": "Established theory · experimental result",
+    "body": "Two qubits can have a definite joint state while each separately has an unpredictable measurement. Prepare |00⟩, apply a Hadamard to the first wire and a controlled X to the second. The amplitudes of |00⟩ and |11⟩ become 1/√2. Their squared magnitudes give equal probabilities.\n\nA classical mixture of 00 and 11 has the same histogram in this basis. Change both measurement bases to X. The coherent Bell pair still agrees every time, while a classical mixture loses that correlation. This distinction requires phase information.\n\n1935 · Einstein, Podolsky and Rosen question completeness. 1964 · Bell derives a constraint on local hidden-variable theories. 2022 · the physics Nobel recognizes experiments with entangled photons.\n\nLIMITS AND QUESTIONS\nFinite samples constrain statistical precision. A two-wire simulator illustrates an ideal state; a Bell test additionally needs independent choices of measurement settings. How does readout noise change the observed contrast?",
+    "source": "Bell, On the Einstein Podolsky Rosen paradox (1964), Physics 1, 195. Nobel Prize in Physics, scientific background (4 October 2022).",
+    "url": "https://www.nobelprize.org/prizes/physics/2022/press-release/",
+    "id": 100,
+    "division": 0,
+    "experiment": "bell",
+    "figure": "q0  ── H ── ● ── M    q1  ────── X ── M\n|00⟩ → (|00⟩+|11⟩)/√2",
+    "related": [
+      101,
+      102,
+      103
+    ],
+    "plate": 7,
+    "plate_caption": "Ion trapping apparatus, 2011 · Y. Colombe / NIST."
+  },
+  {
+    "title": "Inside the Eclipse workbench",
+    "label": "PROJECT ARCHIVES   /   SOFTWARE RECORD",
+    "confidence": "Documented",
+    "body": "The preserved Git history spans January 2008 through February 2013 at the researched revision. Its README is a developer tutorial for Java SE and Eclipse RCP. The product starts from br.org.archimedes.core/archimedes.product.\n\nA line enters the workbench through plugin.xml. The line bundle registers a model class, a factory and a keyboard shortcut against the core element extension point. Separate bundles contribute intersections, editing operations, and file I/O. OpenGL fragments serve platform-specific rendering.\n\nThe XML test fixture emptyDrawing.arc records a viewport, zoom and a layer container. The Rust workstation stores Cartesian entities in versioned JSON. The formats are distinct. The original core carries Eclipse Public License 1.0.",
+    "source": "ArchimedesCAD/Archimedes, revision 297843661a78f6941f4f296a73f558f47da1c94b. README, line/plugin.xml, core/LICENSE.TXT and io.xml.tests.",
+    "url": "https://github.com/ArchimedesCAD/Archimedes/tree/297843661a78f6941f4f296a73f558f47da1c94b",
+    "id": 4
+  },
+  {
+    "id": 101,
+    "division": 0,
+    "title": "From radiation quanta to wave mechanics",
+    "label": "QS–002   /   QUANTUM HISTORY",
+    "confidence": "Established principles · historical record",
+    "body": "1900  ·  Counting energy\nTo account for the shape of thermal radiation, Max Planck counted exchanges of energy in units hν. Einstein’s 1905 light-quantum proposal made a different claim: radiation itself can transfer a localized quantum of energy. In the photoelectric effect the stopping energy changes with frequency. Merely making a dim beam brighter does not give each absorbed quantum more energy.\n\n1913  ·  Spectral lines\nBohr assigned discrete energies to hydrogen. A line indicates a difference, hν = E₂ − E₁. The model explained a striking regularity but did not supply a general dynamics for many-electron atoms.\n\n1925–1926  ·  Two descriptions\nHeisenberg organized transitions into arrays whose multiplication depends on order. Schrödinger described evolution with iℏ∂ψ/∂t = Hψ. Modern circuits use their shared linear structure: exchanging the order of a Hadamard and a phase gate can change an interference measurement.\n\nOBJECT STUDY\nSchmutzer’s photograph shows Einstein in Vienna in 1921. The manuscript plate is from his work on general relativity, a separate theory. Compare the evidence in a handwritten derivation with an experimental spectrum. Which observations distinguish two models that fit the same line positions?",
+    "source": "Planck (1900), Einstein (1905), Bohr (1913), Heisenberg (1925), Schrödinger (1926). Historical survey: Heriot-Watt University, A brief history of quantum mechanics.",
+    "url": "https://www.macs.hw.ac.uk/~bernd/F14ZD1/qcnotes.pdf",
+    "experiment": "slits",
+    "figure": "Resonator → energy levels → spectral line\nEₙ = nhν     ΔE = hν",
+    "related": [
+      100,
+      102,
+      106
+    ],
+    "plate": 2,
+    "plate_caption": "Albert Einstein in Vienna, 1921 · Ferdinand Schmutzer. Restoration by Adam Cuerden."
+  },
+  {
+    "id": 102,
+    "division": 0,
+    "title": "A computer for amplitudes",
+    "label": "QS–003   /   QUANTUM ALGORITHMS",
+    "confidence": "Established principles · historical record",
+    "body": "1982 · Richard Feynman asked how a computer could efficiently reproduce quantum dynamics. An n-qubit pure state has 2ⁿ complex amplitudes. Tracking every amplitude on a classical machine makes the resource cost visible. Measurement reveals one sampled outcome, not a table of amplitudes.\n\n1985 · David Deutsch formulated a universal quantum computer. A reversible oracle can encode a function in relative phase. In the Deutsch–Jozsa promise problem, a second interference step turns that phase pattern into a measurable distinction between constant and balanced functions.\n\n1994 · Peter Shor reduced factoring to finding a period. A Fourier transform concentrates probability near frequencies related to its reciprocal. Factoring also needs classical arithmetic and repeated trials. The laboratory compiles only the period-two case for 15.\n\n1996 · Lov Grover’s search alternates a phase oracle with reflection about the initial superposition. One iteration suffices for one marked element among four. Its O(√N) query bound counts oracle uses; the cost of building the oracle still matters. Compare a distribution before and after diffusion.",
+    "source": "Feynman, Simulating Physics with Computers (1982); Deutsch (1985); Shor, FOCS (1994); Grover, STOC (1996).",
+    "url": "https://doi.org/10.1007/BF02650179",
+    "experiment": "grover",
+    "figure": "Prepare → phase oracle → interfere → measure\nQFT |x⟩ = Σₖ exp(2πixk/N)|k⟩/√N",
+    "related": [
+      100,
+      104,
+      105
+    ],
+    "plate": 7,
+    "plate_caption": "Ion trapping apparatus, 2011 · Y. Colombe / NIST."
+  },
+  {
+    "id": 103,
+    "division": 8,
+    "title": "Choosing a physical qubit",
+    "label": "XT–001   /   EXPERIMENTAL TECHNOLOGIES",
+    "confidence": "Established principles · historical record",
+    "body": "A qubit needs two addressable states, controlled evolution and readout. Hardware families realize this abstraction in different ways. A superconducting circuit uses nonlinear energy levels and microwave control. Trapped ions store information in internal atomic states; collective motion can mediate operations between ions. Photonic encodings use optical modes. Loss then removes a carrier from the experiment.\n\nThe ideal gate fidelity says little about an entire computation unless one also knows connectivity, calibration, correlated errors and readout. Repeating a circuit measures a distribution over outcomes. Counts alone cannot identify which physical mechanism caused an error.\n\n1995 · Cirac and Zoller proposed ion-trap computation. 1995 · Shor proposed a quantum error-correcting code. Syndrome measurements can expose an error without reading the encoded logical bit. A code cycle uses auxiliary qubits, repeated gates and decoding. Which improvement in a particular device would reduce its logical error per cycle?",
+    "source": "Cirac & Zoller, Physical Review Letters 74 (1995), 4091; Shor, Physical Review A 52 (1995), R2493; NIST Ion Traps research overview.",
+    "url": "https://www.nist.gov/programs-projects/ion-traps",
+    "experiment": "bell",
+    "figure": "Prepare → control pulse → coupled register → readout\np(i) = Tr(ρ Πᵢ)",
+    "related": [
+      100,
+      102,
+      107
+    ],
+    "plate": 7,
+    "plate_caption": "Ion trapping apparatus, 2011 · Y. Colombe / NIST."
+  },
+  {
+    "id": 104,
+    "division": 2,
+    "title": "Secrets, signatures and noisy lattices",
+    "label": "CI–001   /   CRYPTOGRAPHY",
+    "confidence": "Established principles · historical record",
+    "body": "A public-key exchange and a signature solve different problems. In a discrete-log exchange, both parties compute the same group element using different private inputs. A sufficiently large fault-tolerant quantum computer running Shor’s algorithm would change the cost of recovering a discrete logarithm. A demonstration on a five-wire register measures no production attack cost.\n\n2024 · NIST published FIPS 203 and 204. ML-KEM establishes a shared secret by encapsulation and decapsulation. Its security reasoning uses structured lattice problems including learning with errors: small hidden errors in modular equations obscure the secret. ML-DSA signs bytes and checks the signature against a public verification key. They are distinct algorithms with different key material.\n\n1948 · Shannon’s entropy H = −Σ p log₂ p measures uncertainty in a specified distribution. A flat single-bit histogram says little about correlations between successive bits. In the crypto bench, change one message byte and compare its hash and verification outcome. In the hybrid example both parties combine two key agreements using a labeled KDF. Authentication, downgrade protection and protocol review remain separate engineering tasks.",
+    "source": "NIST FIPS 203 and FIPS 204, both published 13 August 2024; Shannon, A Mathematical Theory of Communication (1948).",
+    "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
+    "experiment": "crypto",
+    "figure": "Public key → encapsulate → ciphertext → decapsulate\nH(X) = −Σ p(x) log₂ p(x)",
+    "related": [
+      102,
+      105,
+      106
+    ],
+    "plate": 7,
+    "plate_caption": "Ion trapping apparatus, 2011 · Y. Colombe / NIST."
+  },
+  {
+    "id": 105,
+    "division": 1,
+    "title": "A machine, a program and a model",
+    "label": "CA–001   /   COMPUTING & AI",
+    "confidence": "Established principles · historical record",
+    "body": "Babbage’s plans separated a store for numbers from a mill for arithmetic. Lovelace’s 1843 notes describe a procedure for the proposed machine. A design and a working implementation answer different historical questions.\n\n1936 · Alan Turing used a tape, a finite control and a transition rule to define computation independently of a particular machine. This abstraction says whether a procedure exists. It does not determine its speed or the memory traffic of a real implementation.\n\n1947 · The transistor supplied a physical switching element. In modern processors a matrix product can be spread across many arithmetic units; moving operands may then dominate the cost. A neural-network layer y = σ(Wx+b) combines that product with a nonlinearity. Learning changes W from examples. The quantum simulator also applies matrices, but restricts ideal gates to unitary transformations. Inspect how rapidly memory grows when the register gains a wire.",
+    "source": "Turing, On Computable Numbers (1936–37); Computer History Museum, The Babbage Engine; Bardeen and Brattain, Physical Review (1948).",
+    "url": "https://www.computerhistory.org/babbage/",
+    "experiment": "circuit",
+    "figure": "memory ⇄ control ⇄ arithmetic unit\ny = σ(Wx + b)",
+    "related": [
+      102,
+      104,
+      109
+    ],
+    "plate": 6,
+    "plate_caption": "ENIAC · U.S. Army photograph, 1940s."
+  },
+  {
+    "id": 106,
+    "division": 3,
+    "title": "Voyager and the cost of distance",
+    "label": "SA–001   /   SPACE & ASTRONOMY",
+    "confidence": "Established principles · historical record",
+    "body": "1977 · Both Voyager vehicles launched on trajectories to the outer planets. Planetary flybys changed the direction of each spacecraft’s velocity relative to a moving planet. In the solar frame this can exchange orbital energy with the planet. Propulsion supplies launch energy and smaller trajectory corrections.\n\nA one-way radio signal takes t = R/c to cross range R. The received power from an ideal isotropic source falls as 1/R². Dish gain, receiver noise, integration time and coding therefore enter the same communications budget. The instruments measure a changing environment long before anyone on Earth can reply.\n\nVoyager 1 crossed the heliopause in 2012 and Voyager 2 in 2018. This boundary is inferred from plasma and particle measurements. It differs from a gravitational boundary of the solar system. How could an observer distinguish a changing particle population from a drifting detector calibration?",
+    "source": "NASA Voyager mission history and science record, launches (1977), heliopause crossings (2012 and 2018).",
+    "url": "https://science.nasa.gov/mission/voyager/",
+    "experiment": "crypto",
+    "figure": "Transmitter → spherical wavefront → receiving dish\nflux = P/(4πR²)     delay = R/c",
+    "related": [
+      104,
+      101
+    ],
+    "plate": 4,
+    "plate_caption": "Voyager spacecraft and high-gain antenna · NASA / JPL."
+  },
+  {
+    "id": 107,
+    "division": 4,
+    "title": "Holding a plasma away from a wall",
+    "label": "EN–001   /   ENERGY & NUCLEAR PHYSICS",
+    "confidence": "Established principles · historical record",
+    "body": "Fusion and fission both change nuclear binding energy. Fission splits a heavy nucleus. Fusion joins light nuclei. In a thermal fusion plasma, charged particles collide over a distribution of energies. Quantum tunneling permits reactions below the peak electrostatic barrier.\n\nA tokamak combines toroidal and poloidal magnetic fields. Charged particles spiral about the local field while field lines wind around the torus. Confinement is imperfect: heat and particles still reach surfaces. A useful accounting quantity is τE = stored thermal energy / power lost. Increasing temperature alone cannot determine the net power balance.\n\n1950s · The tokamak concept emerged in the Soviet fusion programme. Superconducting magnets later offered a path to strong sustained fields, with substantial cryogenic demands. How can a machine remove exhaust heat while preserving the conditions needed in the plasma core? The one-dimensional barrier experiment treats transmission analytically and excludes plasma transport.",
+    "source": "ITER, What is a tokamak?; J. D. Lawson, Some Criteria for a Power Producing Thermonuclear Reactor (1957).",
+    "url": "https://www.iter.org/machine/what-tokamak",
+    "experiment": "tunnel",
+    "figure": "Heating → confined plasma → exhaust surfaces\nτE = W/P_loss",
+    "related": [
+      101,
+      103
+    ],
+    "plate": 8,
+    "plate_caption": "TFTR plasma viewed through a diagnostic port · U.S. Department of Energy."
+  },
+  {
+    "id": 108,
+    "division": 5,
+    "title": "Control near a singular configuration",
+    "label": "RA–001   /   ROBOTICS & AUTOMATION",
+    "confidence": "Established principles · historical record",
+    "body": "An automaton can repeat a prescribed motion. Feedback compares a measurement with a target and adjusts the command. An industrial arm or humanoid adds a further problem: a Cartesian task must map to motion at the joints.\n\nFor a planar two-link arm, x = l₁cosθ₁ + l₂cos(θ₁+θ₂). Differentiating position yields the Jacobian, v = J(q)q̇. With the links aligned, one instantaneous direction of end-point motion disappears. Larger motors cannot restore that missing direction at the same joint configuration.\n\n2017 · Lynch and Park’s Modern Robotics connects differential kinematics, statics and control in one framework. A damped inverse limits very large joint velocities near a singularity at the cost of tracking error. Which direction of a commanded displacement becomes expensive first? A CAD sketch can preserve the link geometry alongside that question.",
+    "source": "K. Lynch and F. Park, Modern Robotics, Cambridge University Press (2017), chapter 5.",
+    "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/velocity-kinematics-and-statics/",
+    "experiment": "mechanics",
+    "figure": "trajectory → inverse kinematics → joints → sensor ↺\nv = J(q) q̇     τ = Jᵀ F",
+    "related": [
+      109,
+      2
+    ],
+    "plate": 5,
+    "plate_caption": "Canadarm2, photographed from the ISS on 16 February 2022 · NASA."
+  },
+  {
+    "id": 109,
+    "division": 6,
+    "title": "From a vector boundary to a manufactured part",
+    "label": "AE–001   /   ADVANCED ENGINEERING",
+    "confidence": "Established principles · historical record",
+    "body": "A drafting curve describes nominal geometry. Structural mechanics and computational fluid dynamics solve boundary-value problems on a discretized domain. The mesh, material data and boundary conditions affect the answer as directly as the outline does.\n\nFor a linear elastic structure K u = f relates stiffness, displacements and loads after constraints are applied. Refining the mesh can reduce discretization error while leaving uncertain loads untouched. A sharp idealized corner can even make a local peak stress rise under refinement.\n\n1943 · Courant described variational approximation on triangular subregions. In additive manufacturing a toolpath introduces a different discretization: layers, thermal cycles and build direction influence the material actually produced. Microelectronic patterning also distinguishes mask geometry from the feature eventually measured. Which discrepancy belongs to geometric tolerance and which belongs to the physical model?",
+    "source": "Richard Courant, Variational Methods for the Solution of Problems of Equilibrium and Vibrations (1943), Bulletin of the AMS 49, 1–23.",
+    "url": "https://doi.org/10.1090/S0002-9904-1943-07818-4",
+    "experiment": "cad",
+    "figure": "CAD boundary → mesh → solve → compare with part\nK u = f",
+    "related": [
+      108,
+      2
+    ],
+    "plate": 5,
+    "plate_caption": "Canadarm2, photographed from the ISS on 16 February 2022 · NASA."
+  },
+  {
+    "id": 110,
+    "title": "Light, clocks and curved spacetime",
+    "division": 3,
+    "label": "SA–002   /   RELATIVITY",
+    "confidence": "Established theory · historical manuscript",
+    "body": "Einstein’s 1905 special theory made clock synchronization an experimental question. Two spatially separated events judged simultaneous by one inertial observer need not be simultaneous for another. The invariant spacetime interval ties the measurements together. Astronomers receive old light; correcting for travel time alone does not remove every dependence on the observer.\n\nIn 1915 Einstein presented the field equations of general relativity. Mass and energy affect spacetime curvature, and light propagates along null geodesics. Press I to examine the opening manuscript page of his 1915–16 account. The plate is evidence of a derivation; testing the theory also requires observations such as the deflection of starlight.\n\nSpace telescopes collect photons without atmospheric seeing. Even an ideal circular aperture of diameter D diffracts a point source into an extended image of characteristic angular scale 1.22λ/D. Gravitational lensing and optical diffraction can both spread a source across a detector. What distinguishes their dependence on wavelength? Open the interference bench to explore the optical side of the comparison.",
+    "source": "Einstein, On the Electrodynamics of Moving Bodies (1905) and The Foundation of the General Theory of Relativity (1916); manuscript facsimile credited in the asset register.",
+    "url": "https://doi.org/10.1002/andp.19163540702",
+    "figure": "Emission → null trajectory → telescope aperture → detector\nds² = c²dt² − dx² − dy² − dz²  (inertial coordinates)",
+    "related": [
+      101,
+      106
+    ],
+    "experiment": "slits",
+    "plate": 3,
+    "plate_caption": "Albert Einstein · manuscript on general relativity, 1915–1916."
+  },
+  {
+    "id": 111,
+    "title": "Balancing loads about a fulcrum",
+    "experiment": "mechanics lever",
+    "division": 6,
+    "label": "MECHANICAL SCIENCE   /   MS–111",
+    "confidence": "Documented source · analytical teaching reconstruction",
+    "body": "Archimedes treated balance geometrically in On the Equilibrium of Planes. The modern signed moment carries the same lever-arm comparison into a coordinate system. Place the origin at the pin. For a vertical force, the product of its horizontal distance and signed force gives its contribution to rotation. Translating the coordinate system leaves the moment about the pin unchanged.\n\nChambers’s 1728 plate gathers several simple machines on one sheet. Inspect the illustration, then put a 10 N load 0.8 m from a pin. A 20 N downward effort on the other side at 0.4 m balances it. The pin still supplies 30 N upward. Move the effort and load to the same side and change the effort sign to explore the second and third lever classes.\n\nIn a block and tackle, count the strands actually supporting the moving block. Inextensible rope relates free-end travel to lift by that count. Real bearings and rope bending absorb work. A constant lifting efficiency in the workshop represents aggregate loss and needs measurement to fit a particular apparatus.",
+    "source": "T. L. Heath, The Works of Archimedes (1897), On the Equilibrium of Planes; OpenStax, Physics (2020), §9.3; Chambers, Cyclopaedia (1728).",
+    "url": "https://openstax.org/books/physics/pages/9-3-simple-machines",
+    "figure": "ΣMpin = Σ(x − xpin) Fy       ΣFy = 0 at equilibrium",
+    "related": [
+      0,
+      112,
+      108
+    ],
+    "plate": 9,
+    "plate_caption": "Table of Mechanicks · Ephraim Chambers, Cyclopaedia, London, 1728, plate 11."
+  },
+  {
+    "id": 112,
+    "title": "From pitch circles to a gear train",
+    "experiment": "mechanics gears",
+    "division": 6,
+    "label": "MECHANICAL SCIENCE   /   MS–112",
+    "confidence": "Documented source · analytical teaching reconstruction",
+    "body": "A pitch circle is a reference for motion. At the pitch point two external gears have equal tangential speeds. Dividing the equal speeds by their radii gives opposite angular velocities in the inverse ratio of tooth counts. A separate idler reverses the sign once more. Its tooth count changes packaging and intermediate shaft speed but cancels from the end-to-end ratio.\n\nAn involute traces the end of a taut thread unwinding from a base circle. Its normal is tangent to that circle. Two conjugate flanks therefore share a straight line of action. The module fixes reference diameter per tooth. The pressure angle sets the base circle radius. The workshop starts with the editable 20-tooth teaching plate; change the driven tooth count and inspect both the speed ratio and shaft spacing.\n\nChambers’s engraving records how mechanical powers were illustrated in 1728. The accompanying adjustable assembly is a modern construction. It assumes rigid shafts, constant input speed and a fixed efficiency per mesh. It does not determine service life, backlash or a cutter path.",
+    "source": "Kohara Gear Industry, Calculation of Gear Dimensions, §4.1 (consulted 2026-12-05); Chambers, Cyclopaedia (1728), vol. 2, plate 11.",
+    "url": "https://khkgears.net/new/gear_knowledge/gear_technical_reference/calculation_gear_dimensions.html",
+    "figure": "v = ωr     d = mz     rb = (d/2) cos α     a = (d₁ + d₂)/2",
+    "related": [
+      109,
+      111,
+      115
+    ],
+    "plate": 9,
+    "plate_caption": "Table of Mechanicks · Ephraim Chambers, Cyclopaedia, London, 1728, plate 11."
+  },
+  {
+    "id": 113,
+    "title": "Lifting water and balancing pressure",
+    "experiment": "mechanics screw",
+    "division": 6,
+    "label": "MECHANICAL SCIENCE   /   MS–113",
+    "confidence": "Documented source · analytical teaching reconstruction",
+    "body": "A woodcut printed in Augsburg in 1529 shows an inclined water screw. The Science History Institute points out a telling difficulty in the picture: the inlet must actually enter the water. The machine was known in antiquity. Its association with Archimedes does not settle who first invented it.\n\nA turn advances the helical pattern by one pitch. Multiplying an annular area by pitch gives a geometric upper reference volume. The workshop applies a selected fill fraction and an illustrative inclination factor. Measure the actual discharge of a screw to determine how much water survives leakage and returns down the trough.\n\nTwo other water experiments use force balance. In a static liquid of uniform density, a column of height h adds ρgh to the pressure at its base. At equal elevation an imposed pressure increment acts on both pistons. In buoyancy, summing pressure over the immersed surface gives the weight of displaced liquid. A denser solid can be entirely immersed and still accelerate downward.",
+    "source": "Science History Institute, An Archimedean Screw, printed 1529; OpenStax, University Physics Volume 1 (2016), §§14.3–14.4.",
+    "url": "https://digital.sciencehistory.org/works/47429987k",
+    "figure": "Δp = ρgh      ΔV = A Δx      B = ρgVdisplaced",
+    "related": [
+      1,
+      111,
+      114
+    ],
+    "plate": 10,
+    "plate_caption": "An Archimedean Screw · Augsburg, 1529. Courtesy of Science History Institute."
+  },
+  {
+    "id": 114,
+    "title": "Reading a beam through three diagrams",
+    "experiment": "mechanics beam",
+    "division": 6,
+    "label": "MECHANICAL SCIENCE   /   MS–114",
+    "confidence": "Documented source · analytical teaching reconstruction",
+    "body": "Choose a cross-section and cut the beam there in imagination. Equilibrium of the isolated part gives internal shear and bending moment. A concentrated load makes a jump in shear. A distributed load changes shear continuously. The slope of the moment diagram equals shear away from point loads.\n\nDeflection introduces a material property and a section property. In the Euler–Bernoulli approximation, curvature is proportional to moment divided by EI. Integrating twice requires support conditions. A cantilever fixes displacement and slope at its root. A simple support fixes displacement while allowing rotation. Switching support cases changes the solution even when the same span and total load are entered.\n\nIn the bench compare midpoint and free-end deflections and inspect the signed moment at a station. The assembly exaggerates curvature so it remains visible; the plotted displacement and exported values carry their physical units. Large displacement, shear deformation and local stress concentrations require a different analysis.",
+    "source": "Air Force Flight Dynamics Laboratory, Stress Analysis Manual (1986), Simple Beam Bending; Chambers, Cyclopaedia (1728), contextual plate of mechanical powers.",
+    "url": "https://engineeringlibrary.org/reference/simple-beam-bending-air-force-stress-manual",
+    "figure": "dM/dx = V      |curvature| ≈ |M| / EI      σ = My/I",
+    "related": [
+      109,
+      111
+    ],
+    "plate": 9,
+    "plate_caption": "Table of Mechanicks · Ephraim Chambers, Cyclopaedia, London, 1728, plate 11."
+  },
+  {
+    "id": 115,
+    "title": "Closing the loop in a moving linkage",
+    "experiment": "mechanics linkage",
+    "division": 5,
+    "label": "MECHANICAL SCIENCE   /   MS–115",
+    "confidence": "Documented source · analytical teaching reconstruction",
+    "body": "A rotating crank pin lies on a circle. Attach a rod to a slider on the horizontal axis and the rod end must satisfy two constraints at once. A circle–line intersection gives two possible positions. The workshop follows the right-hand solution continuously. A short rod can make the square root cease to be real before a revolution ends.\n\nA four-bar mechanism replaces the straight guide with a rocker. Its moving joint is an intersection of two circles. Choosing the sign of the perpendicular component selects the open or crossed branch. At tangency the position may still exist while the velocity equations lose rank. For a full-revolution demonstration the model checks the extreme separation of the two circle centers before starting.\n\nAn open-chain robot presents the inverse question. Each set of joint angles fixes the tool position. A nominated tool position can have more than one joint solution. Compare the two elbow branches in the robotics bench and inspect what happens near a straightened arm.",
+    "source": "Kevin Lynch and Frank Park, Modern Robotics (Cambridge University Press, 2017), chapters 6 and 7, analytical kinematics. Historical plate from Chambers (1728).",
+    "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/kinematics-of-closed-chains/",
+    "figure": "Closure  |C−B| = b, |C−D| = c      velocity  (C−B)·(vC−vB) = 0",
+    "related": [
+      108,
+      112,
+      116
+    ],
+    "plate": 9,
+    "plate_caption": "Table of Mechanicks · Ephraim Chambers, Cyclopaedia, London, 1728, plate 11."
+  },
+  {
+    "id": 116,
+    "title": "Commanded motion and feedback",
+    "experiment": "mechanics robotics",
+    "division": 5,
+    "label": "MECHANICAL SCIENCE   /   MS–116",
+    "confidence": "Documented source · analytical teaching reconstruction",
+    "body": "An industrial machine can repeat a geometric motion without measuring the error it makes. A feedback device measures an output and adjusts the input in response. The centrifugal governor used on steam engines makes the distinction visible: shaft speed changes the height of rotating weights, and the mechanism adjusts steam admission. Smithsonian’s historical account describes Watt’s adaptation of an earlier mill mechanism.\n\nFor a robotic arm, kinematics specifies where the commanded joints would put the tool. Servo control must separately deal with inertia, delay, friction and measurement error. This bench solves the geometry with prescribed joint motion. Its annular circles show unrestricted radial reach. Joint limits and tool orientation further restrict which points can be commanded.\n\nTry a positive and a negative elbow branch for a reachable two-link target. At a straight elbow the determinant proportional to sin(q₂) vanishes. A position solution still exists there, but a general Cartesian velocity cannot be inverted to a finite joint velocity.",
+    "source": "Smithsonian Institution, Feedback Mechanisms, chapter 2, Steam Engine Governors; Lynch and Park, Modern Robotics (2017), chapter 6. NASA, Canadarm2 photograph (2022).",
+    "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/inverse-kinematics-of-open-chains/",
+    "figure": "p = Σ Lj (cos θj, sin θj)       det J₂ = L₁L₂ sin(q₂)",
+    "related": [
+      108,
+      115,
+      105
+    ],
+    "plate": 5,
+    "plate_caption": "Canadarm2 photographed in orbit · NASA, 2022. The bench uses a planar teaching arm."
+  },
+  {
+    "id": 117,
+    "title": "Reading a machine in a woodcut",
+    "label": "LIBRARY OF SYRACUSE   /   HYDRAULIC MACHINES",
+    "confidence": "Documented print · uncertain attribution",
+    "body": "An inclined screw occupies the page of a book printed in Augsburg in 1529. Follow the engraving from the crank to the inclined casing and ask where water enters. The Science History Institute notes that the lower end ought to be immersed. Prints can preserve the form of a device while leaving out a condition that makes it work.\n\nThe date belongs to this sheet. It cannot date the invention. Ancient use is documented, while the personal attribution to Archimedes remains uncertain. Begin an experiment by separating observations from assumptions: the drawing shows the axis and the person turning it; fill, leakage, rotational speed and discharge need other evidence.\n\nPress I to inspect the historical image. Press E to open the screw bench. Set fill=0 and turn the shaft, then restore the inlet fill. The helix still advances in the first trial, while the transported volume is zero. Save both records to compare the same geometry under two operating conditions.",
+    "source": "Science History Institute, An Archimedean Screw, in Vier Bücher der Ritterschafft, printed by Heinrich Stayner (1529).",
+    "url": "https://digital.sciencehistory.org/works/47429987k",
+    "plate": 10,
+    "plate_caption": "Augsburg woodcut, 1529 · Courtesy of Science History Institute.",
+    "experiment": "mechanics screw",
+    "related": [
+      0,
+      113
+    ]
+  },
+  {
+    "id": 118,
+    "division": 0,
+    "title": "From a transmon to a classical bit",
+    "label": "QUANTUM SCIENCE   /   QH-118",
+    "figure": "H dispersive ∝ χ a†a Z",
+    "body": "A patterned superconducting circuit can have a ladder of energy levels. A Josephson junction supplies the nonlinearity that makes the lowest transition distinguishable from the next. The transmon design suppresses sensitivity to charge noise by choosing the relative Josephson and charging energies. Its microwave pulse is controlled by room-temperature electronics through attenuated lines. A dilution refrigerator cools the chip and intercepts incoming heat at several stages. The drawing shows signal paths and thermal anchors; temperatures and wiring differ between instruments.\n\nA weakly coupled readout resonator responds differently to the two qubit states. Amplification and classical discrimination turn the outgoing signal into a bit. Errors in state preparation and misclassification can both contribute to a nonzero count of ones after a nominal zero preparation. The zero-state study measures their combined frequency. No single histogram identifies the share due to each. In 2004 Wallraff and colleagues reported strong coupling of a single artificial atom to a microwave photon. Circuit QED later developed into a general framework for control and readout.",
+    "source": "Koch et al., Physical Review A 76, 042319 (2007). Blais et al., Reviews of Modern Physics 93, 025005 (2021).",
+    "url": "https://doi.org/10.1103/RevModPhys.93.025005",
+    "plate": 11,
+    "plate_caption": "Original schematic of a cryogenic signal path and a dispersive readout circuit.",
+    "experiment": "study readout",
+    "related": [
+      103,
+      119,
+      120
+    ],
+    "confidence": "Documented scientific principles · original teaching diagrams"
+  },
+  {
+    "id": 119,
+    "division": 0,
+    "title": "Fabrication, connectivity and compilation",
+    "label": "QUANTUM SCIENCE   /   QH-119",
+    "figure": "dressed frequency ≠ logical wire index",
+    "body": "Lithography defines capacitors, transmission lines and junction electrodes on a substrate. Material interfaces and process variation affect loss and transition frequencies. Capacitive or resonator-mediated coupling makes selected two-qubit interactions available. The presence of a drawn edge gives neither a guaranteed gate error nor the direction of every instruction. A target may support different operations on the same pair.\n\nA compiler must choose physical wires and route interactions to the available pairs. A logically equivalent circuit can become deeper after swaps and native-gate decomposition. In the control center the mapping at measurement records where each classical bit came from. A target calibration is a dated observation of a particular device. A frozen SDK reference is suitable for testing this mapping but cannot predict the performance or availability of a live processor. Compare the same Bell circuit at two optimization levels and inspect the compiled instructions.",
+    "source": "Krantz et al., A quantum engineer’s guide to superconducting qubits, Applied Physics Reviews 6, 021318 (2019). IBM Quantum Compute, backend targets and ISA circuits, consulted 2026-12-05.",
+    "url": "https://doi.org/10.1063/1.5089550",
+    "plate": 11,
+    "plate_caption": "Original readout schematic. Actual processor connectivity is supplied separately by the selected backend.",
+    "experiment": "hardware",
+    "related": [
+      103,
+      118,
+      121
+    ],
+    "confidence": "Documented scientific principles · original teaching diagrams"
+  },
+  {
+    "id": 120,
+    "division": 0,
+    "title": "Relaxation, dephasing and incomplete knowledge",
+    "label": "QUANTUM SCIENCE   /   QH-120",
+    "figure": "ρ = (I + xX + yY + zZ)/2",
+    "body": "The diagonal entries of a density matrix give probabilities for a chosen measurement basis. Its off-diagonal entries capture coherence in that basis. A uniform mixture of zero and one and a pure plus state both have balanced Z outcomes. Their X outcomes distinguish them. In a zero-temperature relaxation model z approaches +1, while transverse components decay with T2. Spin echo, low-frequency drift and device-dependent relaxation can change what an experimentally fitted time describes.\n\nSingle-qubit tomography needs separately prepared ensembles for X, Y and Z measurements. Each zero/one contrast estimates a component. Finite statistics can put the empirical vector outside the Bloch ball. The local fit projects it onto that ball and reports the raw components and marginal intervals. Purity is the trace of ρ². An inference of coherence depends on the state-preparation and measurement model, including readout calibration. A Z histogram by itself cannot establish it.",
+    "source": "James et al., Measurement of qubits, Physical Review A 64, 052312 (2001). Krantz et al., Applied Physics Reviews 6, 021318 (2019).",
+    "url": "https://doi.org/10.1103/PhysRevA.64.052312",
+    "plate": 12,
+    "plate_caption": "Calculated exponential coherence and population imbalance for the stated initial state and equal time constants.",
+    "experiment": "study basis-x",
+    "related": [
+      100,
+      118,
+      121
+    ],
+    "confidence": "Documented scientific principles · original teaching diagrams"
+  },
+  {
+    "id": 121,
+    "division": 0,
+    "title": "A syndrome is information about an error",
+    "label": "QUANTUM SCIENCE   /   QH-121",
+    "figure": "s₀ = d₀ ⊕ d₁    s₁ = d₁ ⊕ d₂",
+    "body": "In a three-bit repetition encoding both 000 and 111 satisfy the two adjacent parity checks. A bit flip on the middle wire changes both parities. The syndrome locates a single bit flip without revealing which of the two codewords was encoded. A phase flip leaves these parities unchanged, and two flips can imitate a different single error. The teaching circuit inserts a known fault so that the prediction can be tested exactly.\n\nCorrecting arbitrary quantum noise requires complementary checks and repeated measurements. In 2023 Google Quantum AI reported comparing distance-three and distance-five surface-code memories on a superconducting processor. The measured change in logical performance was a scaling experiment conditional on the hardware and decoding procedure. An ideal three-wire majority circuit illustrates a mechanism; demonstrating improvement in a device requires its own data and a comparison against an appropriate baseline.",
+    "source": "Google Quantum AI, Suppressing quantum errors by scaling a surface code logical qubit, Nature 614, 676–681 (2023).",
+    "url": "https://doi.org/10.1038/s41586-022-05434-1",
+    "plate": 13,
+    "plate_caption": "Original parity-extraction circuit. Ancillas start in zero.",
+    "experiment": "study syndrome",
+    "related": [
+      103,
+      118,
+      120
+    ],
+    "confidence": "Documented scientific principles · original teaching diagrams"
+  },
+  {
+    "id": 122,
+    "division": 0,
+    "title": "What a pair of measurements can certify",
+    "label": "QUANTUM SCIENCE   /   QH-122",
+    "figure": "F(Φ⁺) ≥ (⟨XX⟩ + ⟨ZZ⟩)/2",
+    "body": "Both stabilizers XX and ZZ have eigenvalue +1 on the Bell state Φ⁺. Their projectors commute. The probability of satisfying both checks is at least the sum of their individual success probabilities minus one. Rearranging gives a lower bound on the overlap with Φ⁺. A separable two-qubit state has at most one-half overlap. The witness needs two measurement settings and comparable preparations, with trusted basis rotations and local readout.\n\nThe workstation reports a conservative joint finite-shot bound using a one-sided Hoeffding bound for each parity and a union bound. Drift and correlated readout errors violate assumptions behind that interpretation. A CHSH experiment uses different settings and assumptions. Distance between two observed classical distributions answers a different question from state overlap. The Bell and X-basis studies expose this distinction with the same preparation.",
+    "source": "Gühne and Tóth, Entanglement detection, Physics Reports 474, 1–75 (2009). Hoeffding, Journal of the American Statistical Association 58, 13–30 (1963).",
+    "url": "https://doi.org/10.1016/j.physrep.2009.02.004",
+    "plate": 13,
+    "plate_caption": "Two parity extractions in the repetition code. The linked Bell experiments measure two-qubit parity after local basis choices.",
+    "experiment": "study basis-x",
+    "related": [
+      100,
+      120,
+      121
+    ],
+    "confidence": "Documented scientific principles · original teaching diagrams"
+  },
+  {
+    "id": 123,
+    "division": 6,
+    "title": "Reading the Greek colonnade",
+    "label": "ARCHITECTURE   /   FORM STUDY",
+    "figure": "Shaft · capital · architrave · pediment",
+    "body": "Follow the load path from the roof to the horizontal architrave, through the capital and down the shaft into the platform. The spacing and proportions of the columns organize the elevation as well as the plan. A surviving capital, flute or molding can constrain an archaeological reconstruction. A complete elevation requires evidence about how these fragments originally fitted together.\n\nThe local model uses a fluted, tapering shaft and a simple capital. Compare the isolated column with the row of supports under the temple roof. The dimensions and number of bays are explicit teaching choices. Orbit below the architrave to inspect where successive parts meet, then compare the orthographic elevations.",
+    "source": "Colette Hemingway, Architecture in Ancient Greece, Metropolitan Museum of Art (October 2003).",
+    "url": "https://www.metmuseum.org/essays/architecture-in-ancient-greece",
+    "experiment": "visualize column",
+    "related": [
+      109
+    ],
+    "confidence": "Documented architecture · original educational reconstruction"
+  },
+  {
+    "id": 124,
+    "division": 3,
+    "title": "An ellipse measured from its focus",
+    "label": "ASTRONOMY   /   ORBITAL GEOMETRY",
+    "figure": "M = E − e sin E",
+    "body": "An ellipse has two foci. In the ideal two-body problem the attractive center occupies one focus, so equal intervals of time traverse unequal lengths of the orbital curve. Mean anomaly advances uniformly. Solving Kepler’s equation gives eccentric anomaly, from which position follows. Rotate the orbital plane about its line of nodes to introduce inclination.\n\nIn the local example the semi-major axis and gravitational parameter both equal one. At periapsis the radius is 1 − e. At apoapsis it is 1 + e. The velocity arrow is tangent to the orbit and grows as the body approaches the focus. Compare the measured speed with v² = 2/r − 1. The elements are idealized and the model omits perturbations.",
+    "source": "NASA/JPL Solar System Dynamics, Approximate Positions of the Planets, Keplerian elements and equations (accessed December 2026).",
+    "url": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+    "experiment": "visualize orbit",
+    "related": [
+      106,
+      110
+    ],
+    "confidence": "Established two-body mechanics · idealized example"
+  },
+  {
+    "id": 125,
+    "title": "Ephemerides and the moving sky",
+    "label": "SPACE & ASTRONOMY   /   POSITIONAL ASTRONOMY",
+    "division": 3,
+    "confidence": "Established scientific principles",
+    "related": [
+      106,
+      124
+    ],
+    "experiment": "astronomy solar",
+    "body": "A position requires a clock, an origin and a set of axes. A Horizons geometric vector answers where a body is at one coordinate time. An observer receiving light at that instant sees an earlier state. For the outer planets that difference can span hours.\n\nThe observatory stores geometric positions and velocities relative to the solar system barycenter in ICRF axes. Subtracting the Sun’s vector at the same TDB epoch gives a heliocentric displacement. Subtracting Earth’s gives a geocentric direction. Neither subtraction supplies a light-time correction.\n\nTwo neighboring samples constrain both ends of a cubic Hermite interpolant through their positions and velocities. Interpolation error depends on acceleration changes over the interval. A fast inner satellite can depart farther from the interpolant than a planet sampled at the same cadence.\n\nOpen the planetarium and change longitude. The stars’ catalog coordinates stay fixed while their altitudes and azimuths change with local sidereal time. Refraction, proper motion and polar motion require further information. The horizon chart here is for studying that geometry.",
+    "figure": "r_heliocentric(t) = r_body,SSB(t) − r_Sun,SSB(t)\nAltitude: sin h = sin φ sin δ + cos φ cos δ cos H",
+    "source": "NASA/JPL Solar System Dynamics, Horizons manual and geometric vector tables, retrieved December 2026. US Naval Observatory, Computing Approximate Sidereal Time.",
+    "url": "https://ssd.jpl.nasa.gov/horizons/manual.html"
+  },
+  {
+    "id": 126,
+    "title": "Apollo 11 and the lunar horizon",
+    "body": "Apollo 11 launched on 16 July 1969. The command and service module carried the crew to lunar orbit. On 20 July Eagle carried Neil Armstrong and Buzz Aldrin to the surface while Michael Collins remained in orbit. Eagle’s ascent stage later rendezvoused with Columbia. The crew splashed down on 24 July.\n\nFrame AS11-44-6550 places a partially lit Earth above the lunar limb. A spacecraft in orbit can see Earth rise because its viewing position changes as it moves around the Moon. The terminator on Earth separates the illuminated hemisphere from the night side. A single photograph gives angles and illumination; a trajectory reconstruction also needs a clock, camera geometry and a spacecraft state.\n\nInspect the Earth–Moon laboratory to compare the inertial barycenter with an observer moving around the Moon. The December 2026 initial conditions belong to that experiment, separate from this mission record.",
+    "url": "https://www.nasa.gov/mission/apollo-11/",
+    "experiment": "astronomy gravity",
+    "label": "SPACE EXPLORATION ARCHIVE   /   MISSION RECORD",
+    "confidence": "Documented",
+    "division": 3,
+    "related": [
+      106,
+      125
+    ],
+    "source": "NASA Science mission record, consulted December 2026.",
+    "plate": 14,
+    "plate_caption": "Earthrise from Apollo 11 before landing. NASA History Office and JSC, AS11-44-6550, July 1969."
+  },
+  {
+    "id": 127,
+    "title": "Cassini and the material above Enceladus",
+    "body": "Cassini entered Saturn orbit in 2004. During a sequence of close passes in 2005 its instruments detected activity near Enceladus’s south pole. Imaging located jets above fractures, while fields and particles instruments measured their surroundings. Later passes let the instruments sample plume material along the flight path.\n\nA plume gives access to material from below the surface, but interpreting a sample requires models of transport, condensation and instrument response. Position matters here: an instrument samples the portion of the plume that intersects its trajectory. Cassini ended its mission with a planned entry into Saturn’s atmosphere on 15 September 2017.\n\nSelect Enceladus and toggle its satellite system. The hour-spaced JPL samples faithfully show a short-period orbit, while their interpolation contributes more error than for a slowly moving planet.",
+    "url": "https://science.nasa.gov/mission/cassini/science/enceladus/",
+    "experiment": "astronomy solar body=Enceladus",
+    "label": "SPACE EXPLORATION ARCHIVE   /   MISSION RECORD",
+    "confidence": "Documented",
+    "division": 3,
+    "related": [
+      106,
+      125
+    ],
+    "source": "NASA Science mission record, consulted December 2026."
+  },
+  {
+    "id": 128,
+    "title": "New Horizons at Pluto",
+    "body": "New Horizons launched in January 2006, used a Jupiter encounter in 2007, and flew past Pluto on 14 July 2015. The LORRI camera resolved terrain. The Ralph instrument recorded colour and composition, and the Alice ultraviolet spectrograph examined the atmosphere. The spacecraft continued to Arrokoth, which it encountered on 1 January 2019.\n\nAn encounter compresses years of cruise into a brief interval for close observations. The instruments collected measurements into onboard storage and the spacecraft returned them over a much longer interval. A ground observer receives that record after a one-way light delay. The geometric positions in the observatory refer to the same coordinate time, so they serve a different purpose from received-signal predictions.",
+    "url": "https://science.nasa.gov/mission/new-horizons/",
+    "experiment": "astronomy solar body=Pluto",
+    "label": "SPACE EXPLORATION ARCHIVE   /   MISSION RECORD",
+    "confidence": "Documented",
+    "division": 3,
+    "related": [
+      106,
+      125
+    ],
+    "source": "NASA Science mission record, consulted December 2026."
+  },
+  {
+    "id": 140,
+    "title": "The insulated gate: from silicon surface to logic switch",
+    "division": 1,
+    "related": [
+      105,
+      141,
+      142
+    ],
+    "plate": 15,
+    "plate_caption": "ARCHIMEDES · N-channel inversion layer, conceptual cross-section. Vertical scale exaggerated.",
+    "experiment": "electrical semiconductor",
+    "label": "COMPUTING ARCHIVE   /   DEVICE PHYSICS",
+    "confidence": "Documented",
+    "body": "A conducting gate can change charge density at a semiconductor surface through an insulating film. At Bell Labs in 1959, Mohamed Atalla and Dawon Kahng realized a working silicon insulated-gate field-effect transistor. They reported it in 1960. The silicon–oxide interface was central to that achievement. Kahng filed his field-controlled device patent in May 1960.\n\nIn an enhancement nMOS device a sufficiently positive gate bias forms an electron channel in the p-type body between two n-type regions. Gate insulation permits electrostatic control with little steady gate current. A real device also stores charge at the gate. Its drain current depends on the biases, temperature and geometry.\n\nInspect the section with I. Press E to open the threshold-switch experiment. V1 drives the gate. R1 pulls the drain toward a positive supply. The conducting branch pulls the output low. Inspect both traces, change R1, then use Logic to compare an ideal Boolean inverter. The switch approximation omits channel saturation, body effect and gate capacitance.",
+    "source": "Computer History Museum, The Silicon Engine, 1960 milestone; MIT 6.012, Spring 2009, lecture 8.",
+    "url": "https://www.computerhistory.org/siliconengine/metal-oxide-semiconductor-mos-transistor-demonstrated/"
+  },
+  {
+    "id": 141,
+    "title": "Registers, instructions and the stored program",
+    "division": 1,
+    "related": [
+      105,
+      140,
+      142
+    ],
+    "plate": 6,
+    "plate_caption": "ENIAC photograph from the existing historical collection. The ARC16 teaching architecture is an independent design.",
+    "experiment": "electrical cpu sum",
+    "label": "COMPUTING ARCHIVE   /   COMPUTER STRUCTURE",
+    "confidence": "Documented",
+    "body": "A logic gate computes from its inputs. A clocked register adds a state that can persist between clock edges. Together these concepts support an arithmetic unit, program counter and instruction decoder. The architecture specifies what a program can observe. Many different arrangements of physical gates can implement the same instructions.\n\nThe stored-program Manchester Baby ran its first program on 21 June 1948. Its memory used a cathode-ray tube. ENIAC, shown in the plate, belongs to a different line of early electronic computing. Its original programming process depended on switches and interconnections.\n\nIn the local ARC16 workbench the sum program adds ten integers, writes word 32 and halts. Single-step across STORE to see the modeled data address and written word. The trace records each instruction after retirement. Here the program and data memories are separate.",
+    "source": "Science and Industry Museum, Manchester Baby; University of Pennsylvania, ENIAC history. ARC16 specification v1.",
+    "url": "https://blog.scienceandindustrymuseum.org.uk/free-your-mind/"
+  },
+  {
+    "id": 142,
+    "title": "From reversible Boolean functions to quantum gates",
+    "division": 1,
+    "related": [
+      140,
+      141,
+      100,
+      102
+    ],
+    "experiment": "grover",
+    "label": "COMPUTING ARCHIVE   /   COMPUTATIONAL MODELS",
+    "confidence": "Documented",
+    "body": "Classical NOT exchanges 0 and 1. Quantum X has the same action on the two computational basis states, but also acts linearly on superpositions. The Toffoli transformation changes its target exactly when both controls are one. Retaining the controls makes the transformation reversible on bit strings; its quantum version permutes basis amplitudes.\n\nAn n-bit register holds one bit string per execution. The classical state-vector simulator represents a pure n-qubit state with 2^n complex amplitudes. A probability distribution over strings lacks the relative phases that govern interference. Measurement outcomes depend on the chosen basis.\n\nOpen the linked Grover circuit to follow amplitude changes before measurement. The quadratic query improvement in unstructured search describes a specified oracle model. Hardware costs, data access and noise also matter when comparing implementations.",
+    "source": "Lov Grover, A fast quantum mechanical algorithm for database search (1996); Nielsen and Chuang, Quantum Computation and Quantum Information (2010).",
+    "url": "https://arxiv.org/abs/quant-ph/9605043"
+  },
+  {
+    "id": 150,
+    "title": "Marie Curie and the measurement of activity",
+    "label": "MATTER & PARTICLE LABORATORY   /   SCIENTIFIC ARCHIVE",
+    "division": 4,
+    "confidence": "Documented",
+    "body": "In 1898 Marie and Pierre Curie reported evidence for polonium and radium during their study of pitchblende. Activity supplied a way to follow a substance through chemical separation even when the sample contained a mixture of elements. Comparing ionization currents gave the researchers an observable quantity at each stage.\n\nAn individual decay time is unpredictable. For many independent nuclei with a constant decay probability per unit time, the expected population follows an exponential curve. Change the seed in the decay study to see how the number of survivors varies between samples at the same elapsed time. The archive photograph records a journey more than twenty years after the initial discoveries.",
+    "figure": "E[N(t)] = N₀ exp(−λt)    ·    t½ = ln(2)/λ",
+    "source": "Marie Curie, Nobel Lecture in Chemistry (1911); Library of Congress, Bain Collection.",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/lecture/",
+    "experiment": "matter nuclear",
+    "related": [
+      151
+    ],
+    "plate": 16,
+    "plate_caption": "Marie Curie with her daughters Ève and Irène aboard Olympic, 25 June 1921. Bain News Service, Library of Congress LC-DIG-ggbain-32661."
+  },
+  {
+    "id": 151,
+    "title": "From discrete energies to hydrogen wavefunctions",
+    "label": "MATTER & PARTICLE LABORATORY   /   SCIENTIFIC ARCHIVE",
+    "division": 0,
+    "confidence": "Documented",
+    "body": "Bohr’s 1913 model assigned discrete energies to hydrogen. Differences between these energies accounted for regularities in the emitted wavelengths. The model left the permitted orbits as a postulate, and its treatment of many-electron spectra was inadequate.\n\nIn wave mechanics a hydrogen state is a spatial amplitude. A 2s state changes sign across a spherical radial node. The 2p state aligned along z changes sign across the xy plane. Both signs contribute positive probability density, and the nodal set has zero density. Rotate each surface and distinguish a gap due to the display threshold from a node of the mathematical function.",
+    "figure": "Eₙ = −1/(2n²) hartree    ·    ρ = |ψ|²",
+    "source": "Niels Bohr, Nobel Lecture in Physics (1922); Erwin Schrödinger, Nobel Lecture in Physics (1933).",
+    "url": "https://www.nobelprize.org/prizes/physics/1922/bohr/lecture/",
+    "experiment": "matter orbitals 2pz",
+    "related": [
+      100,
+      150
+    ]
+  },
+  {
+    "id": 152,
+    "title": "Dorothy Hodgkin and the inversion of diffraction data",
+    "label": "MATTER & PARTICLE LABORATORY   /   SCIENTIFIC ARCHIVE",
+    "division": 6,
+    "confidence": "Documented",
+    "body": "The positions of diffraction spots constrain the crystal lattice. Their intensities carry information about the contents of the cell. A detector measures intensities while a reconstruction of electron density also requires phases. This distinction made the interpretation of complex organic crystals a much harder problem than measuring a lattice spacing.\n\nDorothy Hodgkin used X-ray crystallography to determine structures including penicillin and vitamin B12. Inspect the stored crambin model to see a later example of the product of structure determination. Each point on the backbone marks a fitted alpha-carbon position. The line connecting consecutive residues is a viewing convention. Crambin was studied by Hendrickson and Teeter.",
+    "figure": "2d sin θ = nλ    ·    I(hkl) ∝ |F(hkl)|²",
+    "source": "Dorothy Crowfoot Hodgkin, Nobel Lecture (1964); Hendrickson and Teeter, PDB 1CRN.",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1964/hodgkin/lecture/",
+    "experiment": "matter molecules 1CRN",
+    "related": [
+      153,
+      140
+    ]
+  },
+  {
+    "id": 153,
+    "title": "Following two muons through a recorded event",
+    "label": "MATTER & PARTICLE LABORATORY   /   SCIENTIFIC ARCHIVE",
+    "division": 8,
+    "confidence": "Documented",
+    "body": "A proton collision can produce many charged particles. CMS combines tracker and muon-system measurements to reconstruct muons. A released pair of four-vectors lets a reader compute invariant mass even when the educational file omits individual hits. The CSV edition includes event identifiers, charges and a reference mass for each pair.\n\nThe mass window used to select the educational sample shapes the resulting distribution. Charge signs and the measured pair mass are worth checking before assigning an interpretation. For the selected three-dimensional diphoton candidate, track segments and calorimeter deposits belong to a different recorded event. Opening that display illustrates the additional information carried in an event-display file.",
+    "figure": "M² = (E₁ + E₂)² − |p₁ + p₂|²    ·    c = 1",
+    "source": "Thomas McCauley, CERN Open Data records 300 and 301 (2014); CMS education guide.",
+    "url": "https://opendata.cern.ch/record/301",
+    "experiment": "matter collisions 2",
+    "related": [
+      152
+    ]
+  }
+]

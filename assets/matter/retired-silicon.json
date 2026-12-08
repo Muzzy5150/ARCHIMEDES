@@ -1,0 +1,17 @@
+{
+  "id": "COD-9008565",
+  "name": "Silicon at 300 K",
+  "url": "https://www.crystallography.net/cod/9008565.cif",
+  "organization": "Crystallography Open Database / AMCSD",
+  "edition": "Revision 291735 / 2024-05-06",
+  "license": "Scientific community use with attribution (file header)",
+  "terms": "https://www.crystallography.net/cod/9008565.cif",
+  "attribution": "R. W. G. Wyckoff, Crystal Structures, 2nd ed. (1963), vol. 1, pp. 7–83; AMCSD 0011243",
+  "classification": "EXPERIMENTALLY DETERMINED",
+  "units": "Å, K, fractional coordinates",
+  "uncertainty": "Not supplied unless listed in records",
+  "retrieved": "2026-12-05",
+  "bytes": 5086,
+  "sha256": "b741bdd082aa5b23b8b40578d7016cf3c12a012c22026815b217159418aca653",
+  "availability": "Retired from bundle. Original bytes supplied by notebook or local CIF."
+}

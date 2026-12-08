@@ -1,0 +1,30 @@
+[
+  {
+    "file": "lever-v1.arc",
+    "checkpoint": "phase-1-accepted",
+    "commit": "5633c48a5550d2c6b8beb524e591d1992e9ec1c7",
+    "path": "examples/cad/lever.arc",
+    "sha256": "cde0e4d2ccb2bae2ae67af98a1037822b45cb26d17b7d0e99f2af60fdba4abb9"
+  },
+  {
+    "file": "screw-v03.arc",
+    "checkpoint": "v0.3.0",
+    "commit": "8bc4bbdccb604f42699ff7d5b9b0daab3ba84d2a",
+    "path": "examples/cad/01-screw.arc",
+    "sha256": "cef2bbee87020dbb618ebc47a93a1aa49b9f6cbd8fdcd156498b70df8430c2e2"
+  },
+  {
+    "file": "bell-v03.qasm",
+    "checkpoint": "v0.3.0",
+    "commit": "8bc4bbdccb604f42699ff7d5b9b0daab3ba84d2a",
+    "path": "examples/quantum/bell.qasm",
+    "sha256": "6648fba6510dca0e4a025b7e69f2ca50d4c7aec70c27f1f7659d201b0a515068"
+  },
+  {
+    "file": "icosphere-v06.obj",
+    "checkpoint": "v0.6.0",
+    "commit": "990dcca8d07403175e52854f5a5d2d30bdb962a8",
+    "path": "examples/meshes/icosphere.obj",
+    "sha256": "92f04e3737918e09983fa6fe8331381af23d2d921c012e23f2b0d9a009187d2a"
+  }
+]

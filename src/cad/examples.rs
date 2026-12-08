@@ -1,0 +1,52 @@
+pub const PLATES: [(&str, &[u8]); 10] = [
+    (
+        "01-screw",
+        include_bytes!("../../examples/cad/01-screw.arc"),
+    ),
+    (
+        "02-pulley",
+        include_bytes!("../../examples/cad/02-pulley.arc"),
+    ),
+    (
+        "03-lever",
+        include_bytes!("../../examples/cad/03-lever.arc"),
+    ),
+    ("04-gear", include_bytes!("../../examples/cad/04-gear.arc")),
+    (
+        "05-column",
+        include_bytes!("../../examples/cad/05-column.arc"),
+    ),
+    (
+        "06-temple",
+        include_bytes!("../../examples/cad/06-temple.arc"),
+    ),
+    (
+        "07-hydraulic",
+        include_bytes!("../../examples/cad/07-hydraulic.arc"),
+    ),
+    (
+        "08-spiral",
+        include_bytes!("../../examples/cad/08-spiral.arc"),
+    ),
+    (
+        "09-linkage",
+        include_bytes!("../../examples/cad/09-linkage.arc"),
+    ),
+    (
+        "10-construction",
+        include_bytes!("../../examples/cad/10-construction.arc"),
+    ),
+];
+
+pub const PREVIEWS: [&[u8]; 10] = [
+    include_bytes!("../../assets/engineering/01-screw.png"),
+    include_bytes!("../../assets/engineering/02-pulley.png"),
+    include_bytes!("../../assets/engineering/03-lever.png"),
+    include_bytes!("../../assets/engineering/04-gear.png"),
+    include_bytes!("../../assets/engineering/05-column.png"),
+    include_bytes!("../../assets/engineering/06-temple.png"),
+    include_bytes!("../../assets/engineering/07-hydraulic.png"),
+    include_bytes!("../../assets/engineering/08-spiral.png"),
+    include_bytes!("../../assets/engineering/09-linkage.png"),
+    include_bytes!("../../assets/engineering/10-construction.png"),
+];
