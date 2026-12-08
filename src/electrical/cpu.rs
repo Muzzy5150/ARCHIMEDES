@@ -58,9 +58,10 @@ fn literal(s: &str) -> Result<u16> {
 fn encode(line: &str, symbols: &BTreeMap<String, u16>) -> Result<[u16; 2]> {
     let normalized = line.to_ascii_uppercase().replace(',', " ");
     let fields: Vec<_> = normalized.split_whitespace().collect();
+    let opcode = fields.first().copied().context("Missing opcode")?;
     let op = OPS
         .iter()
-        .position(|s| *s == fields[0])
+        .position(|s| *s == opcode)
         .context("Unknown opcode")?;
     let mut dst = 0;
     let mut mode = 0;
@@ -306,6 +307,15 @@ pub fn source(name: &str) -> Result<String> {
 #[cfg(test)]
 mod tests {
     use super::*;
+    #[test]
+    fn rejects_separator_only_instructions() {
+        for source in [",", ", ,", "start: , # comment", "MOV R0, 1\n,\nHALT"] {
+            let err = assemble(source).err().expect("Malformed assembly accepted");
+            assert!(format!("{err:#}").contains("Missing opcode"));
+        }
+        assert_eq!(assemble("ADD R2,R1").unwrap().words[0], [0x2280, 1]);
+    }
+
     #[test]
     fn results() {
         for ((_, s), (r, n)) in PROGRAMS.iter().zip([
