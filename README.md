@@ -23,6 +23,55 @@ printf '%s  %s\n' c6738ecdce80a0d8ab5f04bd0b6138353bddf0cf66dd4df9b62cf3007ad6d0
 
 The core works offline after extraction. Keep the extracted directory together for optional adapters. Apple Silicon macOS with Ghostty is the release-tested platform. [Command-line download, PATH setup, upgrades, source builds and uninstall](docs/PUBLIC_INSTALL.md)
 
+## Neuroscience & Connectome Laboratory
+
+Explore biological nervous systems inside your terminal: rotate reconstructed neurons, inspect synaptic connectivity, stimulate or silence cells, compare neural activity, and run a virtual fruit fly with synchronized brain and body physics.
+
+**127,400 modeled neurons · 14,687,178 directed connections · 166 detailed fly neuron reconstructions**
+
+The following independently published reference images introduce the biological anatomy and the upstream simulation technology. **They are not screenshots of ARCHIMEDES.**
+
+| Fruit fly (*Drosophila melanogaster*) | NeuroMechFly body model |
+|---|---|
+| [![Macro photograph of an adult fruit fly](https://upload.wikimedia.org/wikipedia/commons/7/7a/Drosophila_melanogaster_53362116.jpg)](https://commons.wikimedia.org/wiki/File:Drosophila_melanogaster_53362116.jpg) | [![EPFL's articulated NeuroMechFly model of an adult fruit fly](https://actu.epfl.ch/image/118987/1108x622.jpg)](https://actu.epfl.ch/news/neuromechfly-a-digital-twin-of-drosophila/) |
+| Alexis, iNaturalist / Wikimedia Commons, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). | EPFL / Pavan Ramdya (2022), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Upstream model reference, not an ARCHIMEDES simulation capture. |
+
+| Fruit fly brain microscopy | Adult male fly central nervous system |
+|---|---|
+| [![Confocal microscopy showing overlapping expression patterns in a Drosophila brain](https://upload.wikimedia.org/wikipedia/commons/d/dd/Drosophila_melanogaster_brain_expression_patterns.jpg)](https://commons.wikimedia.org/wiki/File:Drosophila_melanogaster_brain_expression_patterns.jpg) | [![Three views of neuron positions in the adult male fly brain and ventral nerve cord](https://upload.wikimedia.org/wikipedia/commons/2/2a/MaleCNS_v1.0_Drosophila_male_central_nervous_system%2C_neuron_positions_in_three_views.png)](https://commons.wikimedia.org/wiki/File:MaleCNS_v1.0_Drosophila_male_central_nervous_system,_neuron_positions_in_three_views.png) |
+| Jenett, Schindelin & Heisenberg (2006), [original study](https://doi.org/10.1186/1471-2105-7-544), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). | Jason Alan Snyder, SuperTruth; data: MaleCNS v1.0 (HHMI Janelia, Cambridge, MRC LMB, Google Research), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Separate reference dataset, not the female FlyWire v630 simulation. |
+
+All four linked images are reproduced as published, without edits; their individual licenses remain separate from the MIT-licensed application. See the linked source pages for full credits.
+
+### Embodied fruit fly
+
+The optional fly experiment couples the published Shiu connectome-constrained neural model (FlyWire v630) to NeuroMechFly body physics and a locomotion controller. Explore a 3D neural atlas, isolate individual neurons, inspect incoming and outgoing connections, observe spike rasters and membrane voltage traces, edit a virtual habitat, and schedule reversible neural interventions. Save checkpoints and compare matched experiments or replay a recorded brain–body trajectory.
+
+| Other biological systems | Available experiment or viewer |
+|---|---|
+| *C. elegans* | A reconstructed 24-neuron circuit with 682 directed contacts, an adult anatomy explorer, and educational stimulation and silencing experiments. |
+| Adult male fruit fly | Selected sourced brain and ventral nerve cord reconstructions. |
+| Larval fruit fly and zebrafish | Selected reconstructed neuronal morphologies. |
+| Mouse and human | Selected cortical neuron reconstructions, recorded electrophysiology and matched single-cell GLIF computational models. |
+
+The locally verified 10-second fly experiment advances the full modeled network; the laboratory also supports controlled sensory deprivation, motor-command replay and controller-only comparisons. Brian2 reference spike trains and ten AllenSDK GLIF sweeps were reproduced in the tested protocols. [Scientific validation](docs/VALIDATION_1_1.md)
+
+The sensory and motor mappings are engineered, and the locomotion controller can produce movement with zero neural spikes. These experiments do not establish natural fly behavior, consciousness or complete human brain emulation.
+
+### Run the neuroscience laboratory
+
+After installing the required optional scientific packs and dependencies:
+
+```sh
+bin/archimedes neuro
+bin/archimedes neuro fly
+bin/archimedes neuro fly organism workbench 1000
+bin/archimedes neuro morphology human
+bin/archimedes neuro recording mouse
+```
+
+The public core contains the simulation code and pack manager, but not the withheld scientific packs or their private screenshots and recordings. Obtain the pinned datasets from their official sources as permitted; once installed, experiments run locally. [Install optional packs](docs/NEUROSCIENCE.md#install-optional-packs) · [Behavioral experiments](docs/NEUROSCIENCE_DEV3.md) · [Shiu reference model](https://github.com/philshiu/Drosophila_brain_model) · [FlyWire Codex](https://codex.flywire.ai/) · [NeuroMechFly](https://neuromechfly.org/) · [MaleCNS](https://male-cns.janelia.org/)
+
 ## Inside the workstation
 
 | Precision engineering | Quantum computing |
@@ -65,12 +114,6 @@ In the molecular studio, enter `:matter measure 1 2`, then `:capture Caffeine | 
 | Electrical Laboratory and ARC16 | Inspect 18 analog experiments, DC/AC and transient results, oscilloscope traces, FFT bins and digital logic. Assemble an ARC16 program and step through registers, memory and execution traces. [Workbench](docs/ELECTRICAL.md) · [Processor](docs/ARC16.md) |
 | Matter and particles | Explore all 118 elements, ideal and experimental structures, orbitals, crystal geometry, thermodynamics and sourced CMS events. [Matter guide](docs/MATTER.md) · [Collision data](docs/COLLISION_DATA.md) |
 | History and research | The Library of Syracuse and Intelligence Archive connect historical sources to experiments. Personal projects collect drawings, measurements, scientific references and reproducible records. [Sources](docs/HISTORICAL_SOURCES.md) |
-
-## Computational neuroscience
-
-With separately installed scientific packs and dependencies, the locally tested adult fly experiment models **127,400 neurons and 14,687,178 directed connections** using FlyWire v630 connectivity and published Shiu dynamics. Select sourced neuronal reconstructions, stimulate cells, silence outgoing synapses, compare matched trials, or replay a recorded intervention. The optional embodied experiment uses NeuroMechFly body physics and a locomotion controller. Sensory and motor mappings are engineered. The controller can produce movement even with zero neural spikes.
-
-The core download contains the simulation code and pack manager. Fly, worm and mammalian scientific packs and their derived imagery are withheld. The setup guide gives official source URLs, pinned editions, disk requirements and local verification commands. [Setup and local imports](docs/NEUROSCIENCE.md#install-optional-packs) · [Behavioral experiments](docs/NEUROSCIENCE_DEV3.md) · [Shiu reference model](https://github.com/philshiu/Drosophila_brain_model) · [FlyWire Codex](https://codex.flywire.ai/)
 
 ## Evidence and provenance
 
