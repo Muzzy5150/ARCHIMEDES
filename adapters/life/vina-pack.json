@@ -1,0 +1,62 @@
+{
+  "edition": 1,
+  "core_distribution": "excluded",
+  "platform": "macOS ARM64",
+  "files": [
+    {
+      "file": "vina",
+      "source": "https://github.com/ccsb-scripps/AutoDock-Vina/releases/download/v1.2.7/vina_1.2.7_mac_aarch64",
+      "edition": "Vina v1.2.7",
+      "retrieved": "2026-12-08",
+      "bytes": 1171704,
+      "sha256": "823c2bbacf26d72183861322345f0a89736aca66c8e81054c66f93af5ad623f1",
+      "terms": "AutoDock Vina project, Apache-2.0. This upstream executable is acquired separately.",
+      "attribution": "AutoDock Vina tutorial contributors; Forli et al. (2016), doi:10.1038/nprot.2016.051",
+      "classification": "REFERENCE SOFTWARE"
+    },
+    {
+      "file": "1iep_receptor.pdbqt",
+      "source": "https://raw.githubusercontent.com/ccsb-scripps/AutoDock-Vina/v1.2.7/example/basic_docking/solution/1iep_receptor.pdbqt",
+      "edition": "Vina v1.2.7",
+      "retrieved": "2026-12-08",
+      "bytes": 216160,
+      "sha256": "f13cf3b36f61d87c3b58983e0b8ecf1c3456a685eb86dfe9ccfb139c7bdc2586",
+      "terms": "Prepared upstream example. Exact-file redistribution clearance pending; local acquisition only.",
+      "attribution": "AutoDock Vina tutorial contributors; Forli et al. (2016), doi:10.1038/nprot.2016.051",
+      "classification": "COMPUTATIONAL PREPARATION"
+    },
+    {
+      "file": "1iep_ligand.pdbqt",
+      "source": "https://raw.githubusercontent.com/ccsb-scripps/AutoDock-Vina/v1.2.7/example/basic_docking/solution/1iep_ligand.pdbqt",
+      "edition": "Vina v1.2.7",
+      "retrieved": "2026-12-08",
+      "bytes": 3841,
+      "sha256": "15fb35648d8c18c70317842f3a0631b73a19429c710a037ab07310084d579bb8",
+      "terms": "Prepared upstream example. Exact-file redistribution clearance pending; local acquisition only.",
+      "attribution": "AutoDock Vina tutorial contributors; Forli et al. (2016), doi:10.1038/nprot.2016.051",
+      "classification": "COMPUTATIONAL PREPARATION"
+    },
+    {
+      "file": "1iep_receptor.box.txt",
+      "source": "https://raw.githubusercontent.com/ccsb-scripps/AutoDock-Vina/v1.2.7/example/basic_docking/solution/1iep_receptor.box.txt",
+      "edition": "Vina v1.2.7",
+      "retrieved": "2026-12-08",
+      "bytes": 101,
+      "sha256": "3dff08200b5b9c2ca0932c832c9dffc5823b39caec6c92f76be5f7c5ea49d8de",
+      "terms": "Prepared upstream example. Exact-file redistribution clearance pending; local acquisition only.",
+      "attribution": "AutoDock Vina tutorial contributors; Forli et al. (2016), doi:10.1038/nprot.2016.051",
+      "classification": "COMPUTATIONAL PREPARATION"
+    },
+    {
+      "file": "1IEP.pdb",
+      "source": "https://files.rcsb.org/download/1IEP.pdb",
+      "edition": "1IEP deposition, exact SHA-256 edition",
+      "retrieved": "2026-12-08",
+      "bytes": 434565,
+      "sha256": "577386b4b8bc58a570facba0c8a843386842caef5ed7b60106c685d0f68d4218",
+      "terms": "wwPDB coordinate data CC0-1.0, retain deposition attribution.",
+      "attribution": "Nagar et al., PDB 1IEP, doi:10.2210/pdb1iep/pdb",
+      "classification": "EXPERIMENTALLY DETERMINED STRUCTURE"
+    }
+  ]
+}
