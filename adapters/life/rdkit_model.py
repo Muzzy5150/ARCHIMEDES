@@ -56,7 +56,8 @@ def properties(mol):
         "unspecified_stereocenters": [
             int(c.centeredOn)
             for c in Chem.FindPotentialStereo(mol)
-            if str(c.specified) == "Unspecified"
+            if c.type == Chem.StereoType.Atom_Tetrahedral
+            and c.specified == Chem.StereoSpecified.Unspecified
         ],
         "morgan_radius2_2048": list(fp.GetOnBits()),
     }
@@ -104,6 +105,7 @@ def evaluate(req):
             "engine": rdBase.rdkitVersion,
         }
     if req["operation"] == "standardize":
+        mol = Chem.RemoveHs(mol)
         result = properties(mol)
         result.update(
             original=source,
@@ -115,6 +117,7 @@ def evaluate(req):
             stereo=Chem.FindMolChiralCenters(mol, includeUnassigned=True),
             transformations=[
                 "RDKit parse and sanitize",
+                "remove ordinary explicit hydrogens",
                 "canonical isomeric SMILES serialization",
             ],
             assumption="All fragments retained. No neutralization, salt stripping or tautomer enumeration. Standard InChI is a separate derived identifier.",
