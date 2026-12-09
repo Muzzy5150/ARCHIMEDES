@@ -16,7 +16,7 @@ The local 1.2.0-rc.2 candidate adds a pharmaceutical workbench for constructing 
 
 These headless RC.2 views document a local research candidate. Native Ghostty acceptance is deferred. Independent measured biological replication remains unvalidated. The single physical phantom measurement was 6.678% below its reference volume. Vina 1.2.7 executed its benchmark, but its best-scoring pose missed the deposited ligand by 12.323 Å. The workstation supports research and education and has no approval for diagnosis or prescribing.
 
-**[Browse 22 Life Sciences captures](docs/showcase/life-sciences/README.md) · [Explore the 1.1.0 native showcase](docs/showcase/README.md) · [Watch the 73-second demonstration](docs/showcase/demonstrations/workstation.mp4) · [Download stable 1.1.0](https://github.com/Muzzy5150/ARCHIMEDES/releases/tag/v1.1.0)**
+**[Watch the flexible-water trajectory](docs/showcase/life-sciences/flexible-water.webp) · [Browse 22 Life Sciences captures](docs/showcase/life-sciences/README.md) · [Explore the 1.1.0 native showcase](docs/showcase/README.md) · [Watch the 73-second demonstration](docs/showcase/demonstrations/workstation.mp4) · [Download stable 1.1.0](https://github.com/Muzzy5150/ARCHIMEDES/releases/tag/v1.1.0)**
 
 [![The running Scientific Discovery Atlas with the laboratory directory and navigable knowledge graph](docs/showcase/screenshots/atlas.png)](docs/showcase/screenshots/atlas.png)
 

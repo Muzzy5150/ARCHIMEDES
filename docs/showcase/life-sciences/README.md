@@ -60,6 +60,10 @@ These 22 views were captured from the local 1.2.0-rc.2 candidate using the Ratat
 
 ## Molecular dynamics
 
+[![Headless playback of 41 recorded OpenMM frames](flexible-water.webp)](flexible-water.webp)
+
+One flexible water molecule over 0.02 ps. The renderer advances through all 41 sampled states of the Reference trajectory. Playback is slowed for inspection.
+
 | OpenMM computational trajectory | OpenMM calculation |
 | --- | --- |
 | [![Recorded coordinates and energies of a flexible water molecule](44-water-trajectory.png)](44-water-trajectory.png) | [![Minimized water geometry and energy trace](48-minimized-water.png)](48-minimized-water.png) |
