@@ -19,9 +19,9 @@ pub use plate::Plate;
 pub use screen::{Desk, draw, mouse};
 use serde_json::{Value, json};
 use std::{fs::File, io::Read, path::Path};
-const MOLECULES: [&str; 14] = [
+const MOLECULES: [&str; 18] = [
     "CFF", "HOH", "EOH", "BNZ", "CO2", "OXY", "NH3", "BGC", "GLY", "ALA", "URA", "ADN", "1CRN",
-    "1BNA",
+    "1BNA", "AIN", "TYL", "ASC", "IBP",
 ];
 pub const TOPICS: [(&str, &str); 14] = [
     ("elements", "01   Periodic table"),

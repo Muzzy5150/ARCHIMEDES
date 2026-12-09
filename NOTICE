@@ -34,3 +34,17 @@ For the workstation candidate, content/rights.json indexes bundled
 scientific and visual assets. The package includes a target-specific
 CycloneDX inventory, dependency license texts and the source of the
 MPL-licensed component. The terminal uses the operator's terminal font.
+
+
+Life Sciences development collection
+The chemical component structures and coordinates from PDB 3RFM are wwPDB data (CC0 1.0). The receptor structure was reported by Doré et al., Structure (2011), doi:10.1016/j.str.2011.06.014. PubChem compound identifiers are cross-references. The selected ChEMBL_37 assay fields are derived from EMBL-EBI ChEMBL under CC BY-SA 3.0. The terms apply to the derived table; publications and assay IDs are listed per row.
+
+The MIT-BIH Arrhythmia Database v1.0.0 excerpt is licensed under the Open Data Commons Attribution License v1.0. Credit George Moody and Roger Mark, PhysioNet, doi:10.13026/C2F305; Moody and Mark, IEEE Engineering in Medicine and Biology Magazine 20(3), 2001; Goldberger et al., Circulation 101(23), 2000, doi:10.1161/01.CIR.101.23.e215. Transformations, digests and license links are in assets/matter/manifest.json. Original development schematics are covered by the project license.
+
+Life Sciences imaging and research derivatives
+Retain the credits, source identifiers, transformations and licenses in
+assets/matter/manifest.json for each distributed derivative. The Credence
+Cartridge CT, RIDER phantom MR and QIBA CT-1C grid and segmentation use
+TCIA data under CC BY 3.0. BodyParts3D © The Database Center for Life Science
+uses CC BY 4.0. The MCF7 response table derives from the cited eLife
+supplement under CC BY 4.0. Registry fields credit ClinicalTrials.gov.
