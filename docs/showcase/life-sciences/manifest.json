@@ -1,0 +1,646 @@
+{
+  "origin": "Headless ARCHIMEDES Ratatui TestBackend. 128 \u00d7 40 cells.",
+  "raster_font": "IBM Plex Mono, IBM Corp., SIL OFL 1.1",
+  "font_source_revision": "1179807583d55291a13604e30b6affd988d08bb4",
+  "font_sha256": "6a3412f058c7d8dfd9170c41e85ade48e5156ecb89356110ca57a0a27734af46",
+  "contact_sheet_sha256": "5c0d7905555bf6e95d31ed9591b95c7d4f5b97b9e0791056aa8fc35ace000a4d",
+  "captures": [
+    {
+      "file": "01-compound-discovery.png",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "command": "pharma",
+      "origin": "Headless Ratatui TestBackend cells",
+      "sha256": "95b858df5c58be3201235b7f577b5587c78d8c3b8c02b06a6310535d9c004413",
+      "title": "Compound Discovery opens the curated caffeine graph",
+      "classification": "Calculated properties",
+      "version": "1.2.0-rc.2",
+      "source_test_sha256": "3028047e8825708be8a16484d70bae11035988e81cb6addc41bf2e5ac8994e46",
+      "cell_buffer_sha256": "60a90765f8f0cfccf06b83050dc17474bf5a1abfc8bf2ab7795681e08a8b0767",
+      "captured_utc": "2026-12-09T08:42:33.373919+00:00",
+      "reproduce": "life::tests::life_workflow_and_renderer_buffers, capture 01-compound-discovery",
+      "sources": [
+        {
+          "id": "life-compounds",
+          "url": "https://www.rcsb.org/pages/usage-policy",
+          "license": "CC0-1.0 (CCD); MIT (project calculations)",
+          "attribution": "wwPDB CCD, RDKit, PubChem identifier cross-references",
+          "sha256": "799724deebbd38faeea77667238ee8ea56816ee3f0d683804961acac4baa7866"
+        },
+        {
+          "id": "CFF",
+          "url": "https://files.rcsb.org/ligands/download/CFF_ideal.sdf",
+          "license": "CC0-1.0",
+          "attribution": "wwPDB Chemical Component Dictionary",
+          "sha256": "7efc60af4a10b6ce723e0dd2a5516e91e3995be879059a1fcc18dab36d17d18c"
+        }
+      ],
+      "distribution": "Cleared with listed notices",
+      "laboratory": "Pharmaceutical Laboratory",
+      "source_commit": "85143f91533c08876ebe5ad1be461e9039541fce",
+      "license": "MIT for project output; retain the applicable dataset terms listed in sources.",
+      "attribution": "ARCHIMEDES contributors; IBM Plex Mono by IBM; dataset contributors listed in sources."
+    },
+    {
+      "file": "52-custom-water.png",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "command": "pharma build new O",
+      "origin": "Headless Ratatui TestBackend cells",
+      "sha256": "0748b8f2279d175ffe01dcc46adc0aa3e7d5bf68c21c52d0b917e13a92b26e5f",
+      "title": "Custom water graph with two explicitly placed hydrogen atoms",
+      "classification": "Editor construction",
+      "version": "1.2.0-rc.2",
+      "source_test_sha256": "3028047e8825708be8a16484d70bae11035988e81cb6addc41bf2e5ac8994e46",
+      "cell_buffer_sha256": "a421bd6775241ba1a9241d5b3856fa0593a2c96243084a92fe641fcebd673753",
+      "captured_utc": "2026-12-09T08:42:38.055753+00:00",
+      "reproduce": "life::tests::life_workflow_and_renderer_buffers, capture 52-custom-water",
+      "sources": [],
+      "distribution": "Cleared with listed notices",
+      "laboratory": "Pharmaceutical Laboratory",
+      "source_commit": "85143f91533c08876ebe5ad1be461e9039541fce",
+      "license": "MIT for project output; retain the applicable dataset terms listed in sources.",
+      "attribution": "ARCHIMEDES contributors; IBM Plex Mono by IBM; dataset contributors listed in sources."
+    },
+    {
+      "file": "04-compound-comparison.png",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "command": "pharma compare CFF AIN",
+      "origin": "Headless Ratatui TestBackend cells",
+      "sha256": "52a1c0568786c574ce0fc87bf1094fffac086755aa859fa6360dd37494d7b919",
+      "title": "Caffeine and aspirin descriptor comparison",
+      "classification": "Calculated properties",
+      "version": "1.2.0-rc.2",
+      "source_test_sha256": "3028047e8825708be8a16484d70bae11035988e81cb6addc41bf2e5ac8994e46",
+      "cell_buffer_sha256": "8e9fc5d5389e492d7311334a089be54a2185659949378211c6352793b54d7464",
+      "captured_utc": "2026-12-09T08:42:33.790907+00:00",
+      "reproduce": "life::tests::life_workflow_and_renderer_buffers, capture 04-compound-comparison",
+      "sources": [
+        {
+          "id": "life-compounds",
+          "url": "https://www.rcsb.org/pages/usage-policy",
+          "license": "CC0-1.0 (CCD); MIT (project calculations)",
+          "attribution": "wwPDB CCD, RDKit, PubChem identifier cross-references",
+          "sha256": "799724deebbd38faeea77667238ee8ea56816ee3f0d683804961acac4baa7866"
+        },
+        {
+          "id": "CFF",
+          "url": "https://files.rcsb.org/ligands/download/CFF_ideal.sdf",
+          "license": "CC0-1.0",
+          "attribution": "wwPDB Chemical Component Dictionary",
+          "sha256": "7efc60af4a10b6ce723e0dd2a5516e91e3995be879059a1fcc18dab36d17d18c"
+        },
+        {
+          "id": "AIN",
+          "url": "https://files.rcsb.org/ligands/download/AIN_ideal.sdf",
+          "license": "CC0-1.0",
+          "attribution": "wwPDB Chemical Component Dictionary",
+          "sha256": "ee52997413966ecfb530b783a643b4b88e1d2b2312cb2a8358a39fd31ff0686b"
+        }
+      ],
+      "distribution": "Cleared with listed notices",
+      "laboratory": "Pharmaceutical Laboratory",
+      "source_commit": "85143f91533c08876ebe5ad1be461e9039541fce",
+      "license": "MIT for project output; retain the applicable dataset terms listed in sources.",
+      "attribution": "ARCHIMEDES contributors; IBM Plex Mono by IBM; dataset contributors listed in sources."
+    },
+    {
+      "file": "20-receptor.png",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "command": "pharma protein",
+      "origin": "Headless Ratatui TestBackend cells",
+      "sha256": "111c208a2d8b9e18107a3768183b87d3ecbba2d19fd44c135461e7edf23d929c",
+      "title": "Deposited A2A receptor and bound caffeine",
+      "classification": "Experimental structure",
+      "version": "1.2.0-rc.2",
+      "source_test_sha256": "3028047e8825708be8a16484d70bae11035988e81cb6addc41bf2e5ac8994e46",
+      "cell_buffer_sha256": "62adff5f90a9d9502258f386dbac3ca6223d5e4d1c2c9784b7bb261899821b50",
+      "captured_utc": "2026-12-09T08:42:34.803452+00:00",
+      "reproduce": "life::tests::life_workflow_and_renderer_buffers, capture 20-receptor",
+      "sources": [
+        {
+          "id": "3RFM-coordinates",
+          "url": "https://files.rcsb.org/download/3RFM.pdb",
+          "license": "CC0-1.0",
+          "attribution": "Dor\u00e9 et al. (2011), doi:10.1016/j.str.2011.06.014",
+          "sha256": "61f9be935bd7e3addde81b2501301b98e4c70521c0cf886b037199ff53974f14"
+        }
+      ],
+      "distribution": "Cleared with listed notices",
+      "laboratory": "Pharmaceutical Laboratory",
+      "source_commit": "85143f91533c08876ebe5ad1be461e9039541fce",
+      "license": "MIT for project output; retain the applicable dataset terms listed in sources.",
+      "attribution": "ARCHIMEDES contributors; IBM Plex Mono by IBM; dataset contributors listed in sources."
+    },
+    {
+      "file": "15-measured-mcf7.png",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "command": "pharma measured",
+      "origin": "Headless Ratatui TestBackend cells",
+      "sha256": "c019132deac584e44c233676ac8aef652dc11404aca5fe7850a85d971ad0f70b",
+      "title": "MCF7 responses at the published combinations",
+      "classification": "Published aggregate measurements",
+      "version": "1.2.0-rc.2",
+      "source_test_sha256": "3028047e8825708be8a16484d70bae11035988e81cb6addc41bf2e5ac8994e46",
+      "cell_buffer_sha256": "d020c2cbd78364bb71ef93dc7839b095a17e375d40b3dd30b9734e0a7830d375",
+      "captured_utc": "2026-12-09T08:42:34.722394+00:00",
+      "reproduce": "life::tests::life_workflow_and_renderer_buffers, capture 15-measured-mcf7",
+      "sources": [
+        {
+          "id": "MCF7-TM-48h",
+          "url": "https://cdn.elifesciences.org/articles/52707/elife-52707-supp1-v2.xlsx",
+          "license": "CC-BY-4.0",
+          "attribution": "Diaz et al. (2020), doi:10.7554/eLife.52707, Supplementary Files 1 and 6.",
+          "sha256": "b1a9b03279d2a71749d058301692b49893b0cded21630fa1d2ddab61a6be8a92"
+        }
+      ],
+      "distribution": "Cleared with listed notices",
+      "laboratory": "Pharmaceutical Laboratory",
+      "source_commit": "85143f91533c08876ebe5ad1be461e9039541fce",
+      "license": "MIT for project output; retain the applicable dataset terms listed in sources.",
+      "attribution": "ARCHIMEDES contributors; IBM Plex Mono by IBM; dataset contributors listed in sources."
+    },
+    {
+      "file": "16-bliss-expectation.png",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "command": "pharma measured",
+      "origin": "Headless Ratatui TestBackend cells",
+      "sha256": "fc5ab7624c2ee9b34a842047980a0a026fb968f11d2b5dc0e8ceb6e30502116d",
+      "title": "Bliss expectations at matched concentrations",
+      "classification": "Calculated expectations",
+      "version": "1.2.0-rc.2",
+      "source_test_sha256": "3028047e8825708be8a16484d70bae11035988e81cb6addc41bf2e5ac8994e46",
+      "cell_buffer_sha256": "9febe5cbc24786f083bcf25f4f230880d55795296681f1419a47afe3d9e7cfda",
+      "captured_utc": "2026-12-09T08:42:34.731151+00:00",
+      "reproduce": "life::tests::life_workflow_and_renderer_buffers, capture 16-bliss-expectation",
+      "sources": [
+        {
+          "id": "MCF7-TM-48h",
+          "url": "https://cdn.elifesciences.org/articles/52707/elife-52707-supp1-v2.xlsx",
+          "license": "CC-BY-4.0",
+          "attribution": "Diaz et al. (2020), doi:10.7554/eLife.52707, Supplementary Files 1 and 6.",
+          "sha256": "b1a9b03279d2a71749d058301692b49893b0cded21630fa1d2ddab61a6be8a92"
+        }
+      ],
+      "distribution": "Cleared with listed notices",
+      "laboratory": "Pharmaceutical Laboratory",
+      "source_commit": "85143f91533c08876ebe5ad1be461e9039541fce",
+      "license": "MIT for project output; retain the applicable dataset terms listed in sources.",
+      "attribution": "ARCHIMEDES contributors; IBM Plex Mono by IBM; dataset contributors listed in sources."
+    },
+    {
+      "file": "18-two-compartment.png",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "command": "pharma exchange",
+      "origin": "Headless Ratatui TestBackend cells",
+      "sha256": "a05ac3df9cd59d272182413acb85d8a5d8845723fe7611953d33776d48184b88",
+      "title": "Exchange between two model compartments",
+      "classification": "Educational model",
+      "version": "1.2.0-rc.2",
+      "source_test_sha256": "3028047e8825708be8a16484d70bae11035988e81cb6addc41bf2e5ac8994e46",
+      "cell_buffer_sha256": "59faf4e0822d48e21c847e8296b6d0e61815dd1b980050969a7a4fec7225b74b",
+      "captured_utc": "2026-12-09T08:42:34.764827+00:00",
+      "reproduce": "life::tests::life_workflow_and_renderer_buffers, capture 18-two-compartment",
+      "sources": [],
+      "distribution": "Cleared with listed notices",
+      "laboratory": "Pharmaceutical Laboratory",
+      "source_commit": "85143f91533c08876ebe5ad1be461e9039541fce",
+      "license": "MIT for project output; retain the applicable dataset terms listed in sources.",
+      "attribution": "ARCHIMEDES contributors; IBM Plex Mono by IBM; dataset contributors listed in sources."
+    },
+    {
+      "file": "19-occupancy.png",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "command": "pharma occupancy",
+      "origin": "Headless Ratatui TestBackend cells",
+      "sha256": "95f9954ded74e9dcecc74d32ac24029ad1529da3b4c00008b2e3cb225b76304a",
+      "title": "Occupancy and response in a fictional system",
+      "classification": "Educational model",
+      "version": "1.2.0-rc.2",
+      "source_test_sha256": "3028047e8825708be8a16484d70bae11035988e81cb6addc41bf2e5ac8994e46",
+      "cell_buffer_sha256": "5bd69c80c305a637c10091a2a42a3478cb1e99a5571088f9bd8a4c412c5c6d75",
+      "captured_utc": "2026-12-09T08:42:34.780088+00:00",
+      "reproduce": "life::tests::life_workflow_and_renderer_buffers, capture 19-occupancy",
+      "sources": [],
+      "distribution": "Cleared with listed notices",
+      "laboratory": "Pharmaceutical Laboratory",
+      "source_commit": "85143f91533c08876ebe5ad1be461e9039541fce",
+      "license": "MIT for project output; retain the applicable dataset terms listed in sources.",
+      "attribution": "ARCHIMEDES contributors; IBM Plex Mono by IBM; dataset contributors listed in sources."
+    },
+    {
+      "file": "26-ct-phantom.png",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "command": "biomedical ct",
+      "origin": "Headless Ratatui TestBackend cells",
+      "sha256": "9cfbe2561f745771a971406694a835d910a386b367a023e41d4ddb20896c23c3",
+      "title": "CT phantom slice and sampled intensities",
+      "classification": "Recorded research image",
+      "version": "1.2.0-rc.2",
+      "source_test_sha256": "3028047e8825708be8a16484d70bae11035988e81cb6addc41bf2e5ac8994e46",
+      "cell_buffer_sha256": "193faee81603837951d25a798b034af16e1f95504c542b11638992e8786f34a7",
+      "captured_utc": "2026-12-09T08:42:35.510691+00:00",
+      "reproduce": "life::tests::life_workflow_and_renderer_buffers, capture 26-ct-phantom",
+      "sources": [
+        {
+          "id": "CCR-S1-grid",
+          "url": "https://doi.org/10.7937/K9/TCIA.2017.zuzrml5b",
+          "license": "CC BY 3.0",
+          "attribution": "Mackin, D., Ray, X., Zhang, L., Fried, D., Yang, J., Taylor, B., Rodriguez-Rivera, E., Dodge, C., Jones, A., and Court, L. (2017). Data From Credence Cartridge Radiomics Phantom CT Scans. The Cancer Imaging Archive. doi:10.7937/K9/TCIA.2017.zuzrml5b",
+          "sha256": "8a760e49b8238059bb74ed6424db8c37f580af6be2bdae424482cec8f7746ff3"
+        }
+      ],
+      "distribution": "Cleared with listed notices",
+      "laboratory": "Medical imaging",
+      "source_commit": "85143f91533c08876ebe5ad1be461e9039541fce",
+      "license": "MIT for project output; retain the applicable dataset terms listed in sources.",
+      "attribution": "ARCHIMEDES contributors; IBM Plex Mono by IBM; dataset contributors listed in sources."
+    },
+    {
+      "file": "28-mr-phantom.png",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "command": "biomedical mri",
+      "origin": "Headless Ratatui TestBackend cells",
+      "sha256": "cb4bfc4131a3b547d7993a215d7171afc4b7212ecdf74e9be0c60606e51e0ac9",
+      "title": "MRI phantom on its native intensity scale",
+      "classification": "Recorded research image",
+      "version": "1.2.0-rc.2",
+      "source_test_sha256": "3028047e8825708be8a16484d70bae11035988e81cb6addc41bf2e5ac8994e46",
+      "cell_buffer_sha256": "b70588a5bdefdb1ea385f308d9251fb7090779a8d5b5c5afc318e95f03930671",
+      "captured_utc": "2026-12-09T08:42:35.653841+00:00",
+      "reproduce": "life::tests::life_workflow_and_renderer_buffers, capture 28-mr-phantom",
+      "sources": [
+        {
+          "id": "RIDER-MR-grid",
+          "url": "https://doi.org/10.7937/k9/tcia.2015.mi4qddhu",
+          "license": "CC BY 3.0",
+          "attribution": "Jackson, Edward F. (2015). RIDER PHANTOM MRI [Data set]. The Cancer Imaging Archive.",
+          "sha256": "f11f2199eab8bf8692e080dc852ef7243984a0acaf1b77ddf5c05219866a6194"
+        }
+      ],
+      "distribution": "Cleared with listed notices",
+      "laboratory": "Medical imaging",
+      "source_commit": "85143f91533c08876ebe5ad1be461e9039541fce",
+      "license": "MIT for project output; retain the applicable dataset terms listed in sources.",
+      "attribution": "ARCHIMEDES contributors; IBM Plex Mono by IBM; dataset contributors listed in sources."
+    },
+    {
+      "file": "27-orthogonal-planes.png",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "command": "biomedical ct multi-axial",
+      "origin": "Headless Ratatui TestBackend cells",
+      "sha256": "06b22df9ab6c90d082eeb82cfcfe2af94701d718b4bb39e724ad9f6474b93b85",
+      "title": "Three planes through the same CT sampling grid",
+      "classification": "Recorded research image",
+      "version": "1.2.0-rc.2",
+      "source_test_sha256": "3028047e8825708be8a16484d70bae11035988e81cb6addc41bf2e5ac8994e46",
+      "cell_buffer_sha256": "173994f2038a00b11ac064d4be0aded40a3045cc84aebf507b3e0194b780e8cc",
+      "captured_utc": "2026-12-09T08:42:35.590963+00:00",
+      "reproduce": "life::tests::life_workflow_and_renderer_buffers, capture 27-orthogonal-planes",
+      "sources": [
+        {
+          "id": "CCR-S1-grid",
+          "url": "https://doi.org/10.7937/K9/TCIA.2017.zuzrml5b",
+          "license": "CC BY 3.0",
+          "attribution": "Mackin, D., Ray, X., Zhang, L., Fried, D., Yang, J., Taylor, B., Rodriguez-Rivera, E., Dodge, C., Jones, A., and Court, L. (2017). Data From Credence Cartridge Radiomics Phantom CT Scans. The Cancer Imaging Archive. doi:10.7937/K9/TCIA.2017.zuzrml5b",
+          "sha256": "8a760e49b8238059bb74ed6424db8c37f580af6be2bdae424482cec8f7746ff3"
+        }
+      ],
+      "distribution": "Cleared with listed notices",
+      "laboratory": "Medical imaging",
+      "source_commit": "85143f91533c08876ebe5ad1be461e9039541fce",
+      "license": "MIT for project output; retain the applicable dataset terms listed in sources.",
+      "attribution": "ARCHIMEDES contributors; IBM Plex Mono by IBM; dataset contributors listed in sources."
+    },
+    {
+      "file": "40-registered-segment.png",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "command": "biomedical segment multi-axial",
+      "origin": "Headless Ratatui TestBackend cells",
+      "sha256": "2308536cb560daeeb80987b95c232e395e88057fa846d021dc6209edb63dbe0b",
+      "title": "Registered QIBA segmentation over three planes",
+      "classification": "Recorded image and reader segmentation",
+      "version": "1.2.0-rc.2",
+      "source_test_sha256": "3028047e8825708be8a16484d70bae11035988e81cb6addc41bf2e5ac8994e46",
+      "cell_buffer_sha256": "644df7906da4563f9f1841fcadcb8f52dcfd6ba323d3304e6cad7a887f702b73",
+      "captured_utc": "2026-12-09T08:42:36.454467+00:00",
+      "reproduce": "life::tests::life_workflow_and_renderer_buffers, capture 40-registered-segment",
+      "sources": [
+        {
+          "id": "QIBA-1C-grid",
+          "url": "https://doi.org/10.7937/K9/TCIA.2016.YXGR4BLU",
+          "license": "CC BY 3.0",
+          "attribution": "Fenimore, C., McNitt-Gray, M. F., Clunie, D., Gavrielides, M. A., Petrick, N., Samei, E., Chen, B., Saiprasad, G., Jen-Sho Chen, J., Boedeker, K., Chen-Mayer, H., Barudin, J., Beute, B., Byrne, K., Edeburn, G., Kaplan, S., Sherman, J., & Slazak, K. (2016). Data from QIBA CT-1C (Version 1). The Cancer Imaging Archive. DOI 10.7937/k9/tcia.2016.yxgr4blu.",
+          "sha256": "bfc5befb1966c9d355798072bf89f05f318f0d38cf3a3e4be7a2f69d18d9161c"
+        },
+        {
+          "id": "QIBA-1C-mask",
+          "url": "https://doi.org/10.7937/K9/TCIA.2016.YXGR4BLU",
+          "license": "CC BY 3.0",
+          "attribution": "Fenimore, C., McNitt-Gray, M. F., Clunie, D., Gavrielides, M. A., Petrick, N., Samei, E., Chen, B., Saiprasad, G., Jen-Sho Chen, J., Boedeker, K., Chen-Mayer, H., Barudin, J., Beute, B., Byrne, K., Edeburn, G., Kaplan, S., Sherman, J., & Slazak, K. (2016). Data from QIBA CT-1C (Version 1). The Cancer Imaging Archive. DOI 10.7937/k9/tcia.2016.yxgr4blu.",
+          "sha256": "b04ab3ec57dc4da4aac2e2bf5cf50cf4c7586222ce5109e37cd54814a3457974"
+        }
+      ],
+      "distribution": "Cleared with listed notices",
+      "laboratory": "Medical imaging",
+      "source_commit": "85143f91533c08876ebe5ad1be461e9039541fce",
+      "license": "MIT for project output; retain the applicable dataset terms listed in sources.",
+      "attribution": "ARCHIMEDES contributors; IBM Plex Mono by IBM; dataset contributors listed in sources."
+    },
+    {
+      "file": "41-segmented-surface.png",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "command": "biomedical surface",
+      "origin": "Headless Ratatui TestBackend cells",
+      "sha256": "a3e22190ee6d4233ddbb5376e45aee0aacd45c65d2a2203747647a18e89ce989",
+      "title": "Voxel surface from the registered QIBA segment",
+      "classification": "Computed boundary",
+      "version": "1.2.0-rc.2",
+      "source_test_sha256": "3028047e8825708be8a16484d70bae11035988e81cb6addc41bf2e5ac8994e46",
+      "cell_buffer_sha256": "f77b3693fca22670de1e632910298e6b7045609bd0d946d318110994e64216e0",
+      "captured_utc": "2026-12-09T08:42:36.468608+00:00",
+      "reproduce": "life::tests::life_workflow_and_renderer_buffers, capture 41-segmented-surface",
+      "sources": [
+        {
+          "id": "QIBA-1C-grid",
+          "url": "https://doi.org/10.7937/K9/TCIA.2016.YXGR4BLU",
+          "license": "CC BY 3.0",
+          "attribution": "Fenimore, C., McNitt-Gray, M. F., Clunie, D., Gavrielides, M. A., Petrick, N., Samei, E., Chen, B., Saiprasad, G., Jen-Sho Chen, J., Boedeker, K., Chen-Mayer, H., Barudin, J., Beute, B., Byrne, K., Edeburn, G., Kaplan, S., Sherman, J., & Slazak, K. (2016). Data from QIBA CT-1C (Version 1). The Cancer Imaging Archive. DOI 10.7937/k9/tcia.2016.yxgr4blu.",
+          "sha256": "bfc5befb1966c9d355798072bf89f05f318f0d38cf3a3e4be7a2f69d18d9161c"
+        },
+        {
+          "id": "QIBA-1C-mask",
+          "url": "https://doi.org/10.7937/K9/TCIA.2016.YXGR4BLU",
+          "license": "CC BY 3.0",
+          "attribution": "Fenimore, C., McNitt-Gray, M. F., Clunie, D., Gavrielides, M. A., Petrick, N., Samei, E., Chen, B., Saiprasad, G., Jen-Sho Chen, J., Boedeker, K., Chen-Mayer, H., Barudin, J., Beute, B., Byrne, K., Edeburn, G., Kaplan, S., Sherman, J., & Slazak, K. (2016). Data from QIBA CT-1C (Version 1). The Cancer Imaging Archive. DOI 10.7937/k9/tcia.2016.yxgr4blu.",
+          "sha256": "b04ab3ec57dc4da4aac2e2bf5cf50cf4c7586222ce5109e37cd54814a3457974"
+        }
+      ],
+      "distribution": "Cleared with listed notices",
+      "laboratory": "Medical imaging",
+      "source_commit": "85143f91533c08876ebe5ad1be461e9039541fce",
+      "license": "MIT for project output; retain the applicable dataset terms listed in sources.",
+      "attribution": "ARCHIMEDES contributors; IBM Plex Mono by IBM; dataset contributors listed in sources."
+    },
+    {
+      "file": "29-ventricular-surface.png",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "command": "biomedical anatomy ventricles",
+      "origin": "Headless Ratatui TestBackend cells",
+      "sha256": "beed7563bfc8848ca22b924254f6d741ae928f6992eba57c93d46a2b4001e633",
+      "title": "Ventricular surfaces from BodyParts3D",
+      "classification": "Sourced anatomical reconstruction",
+      "version": "1.2.0-rc.2",
+      "source_test_sha256": "3028047e8825708be8a16484d70bae11035988e81cb6addc41bf2e5ac8994e46",
+      "cell_buffer_sha256": "15d7da8cb704e5914f725a156a1fa8a8f21ecc9f89efbcf00eb8845a8c2ebcd1",
+      "captured_utc": "2026-12-09T08:42:35.732019+00:00",
+      "reproduce": "life::tests::life_workflow_and_renderer_buffers, capture 29-ventricular-surface",
+      "sources": [
+        {
+          "id": "BodyParts-4",
+          "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+          "license": "CC BY 4.0",
+          "attribution": "BodyParts3D, \u00a9 The Database Center for Life Science licensed under CC Attribution 4.0 International.",
+          "sha256": "c6232d1ee45a3e2aefc97152fe70bc12e7b469b863250f0a92789dbc591130d6"
+        }
+      ],
+      "distribution": "Cleared with listed notices",
+      "laboratory": "Biomedical Laboratory",
+      "source_commit": "85143f91533c08876ebe5ad1be461e9039541fce",
+      "license": "MIT for project output; retain the applicable dataset terms listed in sources.",
+      "attribution": "ARCHIMEDES contributors; IBM Plex Mono by IBM; dataset contributors listed in sources."
+    },
+    {
+      "file": "10-cardiovascular.png",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "command": "biomedical heart",
+      "origin": "Headless Ratatui TestBackend cells",
+      "sha256": "ee7d5f51a67edcf8708506ed54998551fcc930df9d407fdd7b194b84656015e1",
+      "title": "Pressure during a modeled cardiac cycle",
+      "classification": "Educational model",
+      "version": "1.2.0-rc.2",
+      "source_test_sha256": "3028047e8825708be8a16484d70bae11035988e81cb6addc41bf2e5ac8994e46",
+      "cell_buffer_sha256": "4529c8be783ce23eddaa82906de360d5739d8d8806b5fc560e632b02ee939ffd",
+      "captured_utc": "2026-12-09T08:42:34.648779+00:00",
+      "reproduce": "life::tests::life_workflow_and_renderer_buffers, capture 10-cardiovascular",
+      "sources": [],
+      "distribution": "Cleared with listed notices",
+      "laboratory": "Biomedical Laboratory",
+      "source_commit": "85143f91533c08876ebe5ad1be461e9039541fce",
+      "license": "MIT for project output; retain the applicable dataset terms listed in sources.",
+      "attribution": "ARCHIMEDES contributors; IBM Plex Mono by IBM; dataset contributors listed in sources."
+    },
+    {
+      "file": "11-recorded-ecg.png",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "command": "biomedical ecg",
+      "origin": "Headless Ratatui TestBackend cells",
+      "sha256": "77039ff0c6a2df82394267c57daa1e625c1ddbdc6f0b8d8cc7f7b5f01ac7814f",
+      "title": "MIT-BIH record 100 with reference beat annotations",
+      "classification": "Recorded research ECG",
+      "version": "1.2.0-rc.2",
+      "source_test_sha256": "3028047e8825708be8a16484d70bae11035988e81cb6addc41bf2e5ac8994e46",
+      "cell_buffer_sha256": "b4dc544d64b18245e85cb9c1dfd45e2cfc06ef4e199c5b18883653272297f0e4",
+      "captured_utc": "2026-12-09T08:42:34.666147+00:00",
+      "reproduce": "life::tests::life_workflow_and_renderer_buffers, capture 11-recorded-ecg",
+      "sources": [
+        {
+          "id": "life-ecg",
+          "url": "https://physionet.org/content/mitdb/1.0.0/",
+          "license": "ODC-By-1.0",
+          "attribution": "Moody GB, Mark RG; MIT-BIH Arrhythmia Database, doi:10.13026/C2F305",
+          "sha256": "55aa6374e320fd370fb4542e0eee08945fc3a3d1475f8d2248ccc32dbb559d8d"
+        }
+      ],
+      "distribution": "Cleared with listed notices",
+      "laboratory": "Biomedical Laboratory",
+      "source_commit": "85143f91533c08876ebe5ad1be461e9039541fce",
+      "license": "MIT for project output; retain the applicable dataset terms listed in sources.",
+      "attribution": "ARCHIMEDES contributors; IBM Plex Mono by IBM; dataset contributors listed in sources."
+    },
+    {
+      "file": "31-lung-loop.png",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "command": "biomedical lungs loop",
+      "origin": "Headless Ratatui TestBackend cells",
+      "sha256": "ec5ae81f906c26419e76d9077a860aa43e1eba980e0f787c47cd0921f4569bc5",
+      "title": "Pressure and volume in the respiratory model",
+      "classification": "Educational model",
+      "version": "1.2.0-rc.2",
+      "source_test_sha256": "3028047e8825708be8a16484d70bae11035988e81cb6addc41bf2e5ac8994e46",
+      "cell_buffer_sha256": "9a46019dffe10a319e082f4f36b7a8e7f139191e3bfab55eb29a64e92452c26f",
+      "captured_utc": "2026-12-09T08:42:36.342325+00:00",
+      "reproduce": "life::tests::life_workflow_and_renderer_buffers, capture 31-lung-loop",
+      "sources": [],
+      "distribution": "Cleared with listed notices",
+      "laboratory": "Biomedical Laboratory",
+      "source_commit": "85143f91533c08876ebe5ad1be461e9039541fce",
+      "license": "MIT for project output; retain the applicable dataset terms listed in sources.",
+      "attribution": "ARCHIMEDES contributors; IBM Plex Mono by IBM; dataset contributors listed in sources."
+    },
+    {
+      "file": "32-physiology-monitor.png",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "command": "biomedical monitor",
+      "origin": "Headless Ratatui TestBackend cells",
+      "sha256": "bb3645c5188514fba00c08835fe38dd2534ddb9016502d598ee76f6620a1dd32",
+      "title": "Fictional subject with cardiac and respiratory measurements",
+      "classification": "Educational model",
+      "version": "1.2.0-rc.2",
+      "source_test_sha256": "3028047e8825708be8a16484d70bae11035988e81cb6addc41bf2e5ac8994e46",
+      "cell_buffer_sha256": "71c521b5c3b1e5af2e0e234a5f4b97dcb30141489ef56ceb8bd97ef2de400eea",
+      "captured_utc": "2026-12-09T08:42:36.360906+00:00",
+      "reproduce": "life::tests::life_workflow_and_renderer_buffers, capture 32-physiology-monitor",
+      "sources": [],
+      "distribution": "Cleared with listed notices",
+      "laboratory": "Biomedical Laboratory",
+      "source_commit": "85143f91533c08876ebe5ad1be461e9039541fce",
+      "license": "MIT for project output; retain the applicable dataset terms listed in sources.",
+      "attribution": "ARCHIMEDES contributors; IBM Plex Mono by IBM; dataset contributors listed in sources."
+    },
+    {
+      "file": "44-water-trajectory.png",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "command": "pharma dynamics Reference 200",
+      "origin": "Headless Ratatui TestBackend cells",
+      "sha256": "c24edb1b15e98d6ccd727769892b1a95692b20851af4acf12d36157aa3c0e136",
+      "title": "Recorded coordinates and energies of a flexible water molecule",
+      "classification": "OpenMM computational trajectory",
+      "version": "1.2.0-rc.2",
+      "source_test_sha256": "3028047e8825708be8a16484d70bae11035988e81cb6addc41bf2e5ac8994e46",
+      "cell_buffer_sha256": "fb9a3eebd5cb2487808d0676659ac2362de67526918c02f4a470afedc4f73015",
+      "captured_utc": "2026-12-09T08:42:37.351084+00:00",
+      "reproduce": "life::tests::life_workflow_and_renderer_buffers, capture 44-water-trajectory",
+      "sources": [],
+      "distribution": "Cleared with listed notices",
+      "laboratory": "Molecular dynamics",
+      "source_commit": "85143f91533c08876ebe5ad1be461e9039541fce",
+      "license": "MIT for project output; retain the applicable dataset terms listed in sources.",
+      "attribution": "ARCHIMEDES contributors; IBM Plex Mono by IBM; dataset contributors listed in sources."
+    },
+    {
+      "file": "48-minimized-water.png",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "command": "pharma dynamics Reference 200",
+      "origin": "Headless Ratatui TestBackend cells",
+      "sha256": "ca4c0f08fabc8d63d79ff40b6f342ffbf9a385d4dca3c2f849bc926581499062",
+      "title": "Minimized water geometry and energy trace",
+      "classification": "OpenMM calculation",
+      "version": "1.2.0-rc.2",
+      "source_test_sha256": "3028047e8825708be8a16484d70bae11035988e81cb6addc41bf2e5ac8994e46",
+      "cell_buffer_sha256": "7bf2ee5e131b8a6a311b74991e00dd79eb81ba2d21d6f52f333d42b11441fb36",
+      "captured_utc": "2026-12-09T08:42:37.952305+00:00",
+      "reproduce": "life::tests::life_workflow_and_renderer_buffers, capture 48-minimized-water",
+      "sources": [],
+      "distribution": "Cleared with listed notices",
+      "laboratory": "Molecular dynamics",
+      "source_commit": "85143f91533c08876ebe5ad1be461e9039541fce",
+      "license": "MIT for project output; retain the applicable dataset terms listed in sources.",
+      "attribution": "ARCHIMEDES contributors; IBM Plex Mono by IBM; dataset contributors listed in sources."
+    },
+    {
+      "file": "42-trial-allocation.png",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "command": "biomedical trial",
+      "origin": "Headless Ratatui TestBackend cells",
+      "sha256": "2805d30e5cb729643de6f25b3a9cb1ac3a7af859287496fca509fcd1176b66be",
+      "title": "Seeded participant allocation and synthetic outcomes",
+      "classification": "Synthetic clinical experiment",
+      "version": "1.2.0-rc.2",
+      "source_test_sha256": "3028047e8825708be8a16484d70bae11035988e81cb6addc41bf2e5ac8994e46",
+      "cell_buffer_sha256": "681f4216b03c578fa567a74eed6921dd1270626c113b1d0ec5d201631662e841",
+      "captured_utc": "2026-12-09T08:42:36.823982+00:00",
+      "reproduce": "life::tests::life_workflow_and_renderer_buffers, capture 42-trial-allocation",
+      "sources": [],
+      "distribution": "Cleared with listed notices",
+      "laboratory": "Synthetic clinical research",
+      "source_commit": "85143f91533c08876ebe5ad1be461e9039541fce",
+      "license": "MIT for project output; retain the applicable dataset terms listed in sources.",
+      "attribution": "ARCHIMEDES contributors; IBM Plex Mono by IBM; dataset contributors listed in sources."
+    },
+    {
+      "file": "13-research-notebook.png",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "command": "notebook",
+      "origin": "Headless Ratatui TestBackend cells",
+      "sha256": "f3d94c5293a2bbf7fb6bcf29f1ecbdc507c6b87d623e57ac8590022012d43de9",
+      "title": "Notebook index of the preceding laboratory captures",
+      "classification": "Research notebook, isolated test profile",
+      "version": "1.2.0-rc.2",
+      "source_test_sha256": "3028047e8825708be8a16484d70bae11035988e81cb6addc41bf2e5ac8994e46",
+      "cell_buffer_sha256": "fe075260ff657c8a0e5fe494744389b86eeaebf0e90e42cd08e17d3894c0ac31",
+      "captured_utc": "2026-12-09T08:42:34.703877+00:00",
+      "reproduce": "life::tests::life_workflow_and_renderer_buffers, capture 13-research-notebook",
+      "sources": [],
+      "distribution": "Cleared with listed notices",
+      "laboratory": "Research notebook",
+      "source_commit": "85143f91533c08876ebe5ad1be461e9039541fce",
+      "license": "MIT for project output; retain the applicable dataset terms listed in sources.",
+      "attribution": "ARCHIMEDES contributors; IBM Plex Mono by IBM; dataset contributors listed in sources."
+    }
+  ]
+}
