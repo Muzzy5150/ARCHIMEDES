@@ -1,10 +1,22 @@
 # ARCHIMEDES
 
-[![ARCHIMEDES — From ancient geometry to modern quantum science. Three Ghostty viewport details show a compound gear train, Saturn’s rings and an analytical hydrogen orbital.](docs/showcase/hero/workstation-montage.jpg)](docs/showcase/README.md)
+[![ARCHIMEDES Life Sciences editorial montage of RC.2 headless views and native 1.1.0 CAD and astronomy views](docs/showcase/hero/life-sciences-preview.jpg)](docs/showcase/life-sciences/README.md)
 
-**[Watch the 73-second Ghostty demonstration](docs/showcase/demonstrations/workstation.mp4) · [Explore the full gallery](docs/showcase/README.md) · [Download 1.1.0 for Apple Silicon](https://github.com/Muzzy5150/ARCHIMEDES/releases/tag/v1.1.0)**
+*From ancient geometry to modern quantum science.*
 
-An offline-first, terminal-native scientific workstation for engineering, mathematics, quantum computing, astronomy, electronics, particle physics and computational neuroscience. Follow a relationship in the Discovery Atlas, open an experiment, measure the result and keep it in a local research notebook.
+ARCHIMEDES is an offline-first, terminal-native scientific workstation. Explore a subject in the Discovery Atlas, open a laboratory, and preserve the measurements, inputs and assumptions in a local research notebook.
+
+## Life Sciences preview
+
+The local 1.2.0-rc.2 candidate adds a pharmaceutical workbench for constructing molecules, inspecting deposited protein–ligand coordinates, and comparing published MCF7 measurements with HSA and Bliss expectations. The Biomedical Laboratory brings recorded ECG, anatomical surfaces and registered CT and MRI phantom measurements into the same notebook.
+
+| Deposited caffeine receptor | Registered CT segmentation | Flexible-water trajectory |
+| --- | --- | --- |
+| [![3RFM receptor](docs/showcase/life-sciences/20-receptor.png)](docs/showcase/life-sciences/20-receptor.png) | [![QIBA CT segmentation](docs/showcase/life-sciences/40-registered-segment.png)](docs/showcase/life-sciences/40-registered-segment.png) | [![OpenMM trajectory](docs/showcase/life-sciences/44-water-trajectory.png)](docs/showcase/life-sciences/44-water-trajectory.png) |
+
+These headless RC.2 views document a local research candidate. Native Ghostty acceptance is deferred. Independent measured biological replication remains unvalidated. The single physical phantom measurement was 6.678% below its reference volume. Vina 1.2.7 executed its benchmark, but its best-scoring pose missed the deposited ligand by 12.323 Å. The workstation supports research and education and has no approval for diagnosis or prescribing.
+
+**[Browse 22 Life Sciences captures](docs/showcase/life-sciences/README.md) · [Explore the 1.1.0 native showcase](docs/showcase/README.md) · [Watch the 73-second demonstration](docs/showcase/demonstrations/workstation.mp4) · [Download stable 1.1.0](https://github.com/Muzzy5150/ARCHIMEDES/releases/tag/v1.1.0)**
 
 [![The running Scientific Discovery Atlas with the laboratory directory and navigable knowledge graph](docs/showcase/screenshots/atlas.png)](docs/showcase/screenshots/atlas.png)
 
