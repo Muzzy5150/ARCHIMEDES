@@ -1,4 +1,4 @@
-"""Offline converter for research images. Produces a bounded, geometry-only JSON volume."""
+"""Offline converter for research images. Produces a bounded, JSON volume with voxel intensities and spatial geometry."""
 
 import argparse
 import base64
@@ -111,7 +111,7 @@ def dicom(files, step, zstep, modality="CT"):
         )
         if modality == "CT":
             require(
-                ds.ImageType[2] == "AXIAL"
+                ds.ImageType[2:3] == ["AXIAL"]
                 and getattr(ds, "RescaleType", "HU") == "HU"
                 and getattr(ds, "MultienergyCTAcquisition", "NO") == "NO",
                 "Only conventional axial CT in HU",
@@ -160,15 +160,11 @@ def dicom(files, step, zstep, modality="CT"):
             "Unsupported pixel encoding",
         )
         # Enforce a memory bound before accumulating subsampled slices.
+        plane_size = ((ds.Rows + step - 1) // step) * ((ds.Columns + step - 1) // step)
+        selected_slices = (len(files) + zstep - 1) // zstep
         require(
-            len(files)
-            * ((ds.Rows + step - 1) // step)
-            * ((ds.Columns + step - 1) // step)
-            <= MAX_VOXELS * zstep
-            and len(files)
-            * ((ds.Rows + step - 1) // step)
-            * ((ds.Columns + step - 1) // step)
-            <= 8_388_608,
+            selected_slices * plane_size <= MAX_VOXELS
+            and len(files) * plane_size <= 8_388_608,
             "Increase sampling stride for this series",
         )
         samples = ds.pixel_array[::step, ::step].astype(float)
