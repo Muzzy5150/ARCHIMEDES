@@ -1,7 +1,7 @@
 use anyhow::{Context, Result, ensure};
 use serde::{Deserialize, Serialize};
 use std::{
-    fs::File,
+    fs::OpenOptions,
     io::{Read, Write},
     path::Path,
 };
@@ -25,11 +25,18 @@ impl Point {
     }
 }
 pub fn read_limited(p: &Path, max: usize) -> Result<Vec<u8>> {
-    ensure!(std::fs::metadata(p)?.is_file(), "Expected a regular file");
-    let f = File::open(p)?;
+    let mut options = OpenOptions::new();
+    options.read(true);
+    #[cfg(unix)]
+    {
+        use std::os::unix::fs::OpenOptionsExt;
+        options.custom_flags(libc::O_NONBLOCK);
+    }
+    let f = options.open(p)?;
     ensure!(f.metadata()?.is_file(), "Expected a regular file");
     let mut bytes = Vec::new();
-    f.take(max as u64 + 1).read_to_end(&mut bytes)?;
+    f.take((max as u64).saturating_add(1))
+        .read_to_end(&mut bytes)?;
     ensure!(bytes.len() <= max, "File exceeds size limit");
     Ok(bytes)
 }
@@ -114,5 +121,24 @@ mod interruption {
             Store::at(tmp.path(), tmp.path())?;
         }
         Ok(())
+    }
+}
+
+#[cfg(all(test, unix))]
+mod bounded_input_tests {
+    use super::*;
+    use std::os::unix::fs::symlink;
+
+    #[test]
+    fn import_checks_opened_file_and_exact_byte_limit() {
+        let dir = tempfile::tempdir().unwrap();
+        let regular = dir.path().join("model");
+        let link = dir.path().join("selected");
+        std::fs::write(&regular, b"1234").unwrap();
+        symlink(&regular, &link).unwrap();
+        assert_eq!(read_limited(&link, 4).unwrap(), b"1234");
+        assert!(read_limited(&link, 3).is_err());
+        assert!(read_limited(Path::new("/dev/null"), 4).is_err());
+        assert!(read_limited(dir.path(), 4).is_err());
     }
 }
