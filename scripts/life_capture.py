@@ -39,11 +39,20 @@ def convert(root, font_file):
     for file in sorted(root.glob("*.cells.json")):
         info = json.loads(file.read_bytes())
         w, h = info["width"], info["height"]
-        assert w <= 240 and h <= 80 and len(info["cells"]) == w * h
+        if (
+            type(w) is not int
+            or type(h) is not int
+            or not 1 <= w <= 240
+            or not 1 <= h <= 80
+            or len(info["cells"]) != w * h
+        ):
+            raise ValueError("Invalid capture grid")
         image = Image.new("RGB", (w * cell_w, h * cell_h), default_bg)
         for i, cell in enumerate(info["cells"]):
             image.paste(tile(*cell), ((i % w) * cell_w, (i // w) * cell_h))
-        assert len(image.getcolors(w * h * cell_w * cell_h)) >= 4
+        # getcolors returns None as soon as the requested color limit is exceeded.
+        if image.getcolors(3) is not None:
+            raise ValueError("Capture must contain at least four colors")
         out = file.with_suffix("").with_suffix(".png")
         image.save(out)
         index.append(
