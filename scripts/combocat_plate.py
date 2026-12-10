@@ -7,6 +7,7 @@ import io
 import json
 import os
 import stat
+import tempfile
 from statistics import mean, stdev
 from pathlib import Path
 
@@ -87,6 +88,17 @@ def convert(raw, meta, published_controls=False):
     )
 
 
+def write_result(path, result):
+    # Serialize in a private sibling file; publish only the completed document.
+    with tempfile.NamedTemporaryFile(
+        mode="w", encoding="utf-8", dir=path.parent, prefix=".plate-"
+    ) as out:
+        json.dump(result, out, allow_nan=False)
+        out.flush()
+        os.fsync(out.fileno())
+        os.link(out.name, path)
+
+
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     for field in ("raw", "metadata", "output"):
@@ -98,5 +110,4 @@ if __name__ == "__main__":
     )
     args = p.parse_args()
     result = convert(args.raw, args.metadata, args.published_controls)
-    with args.output.open("x") as f:
-        json.dump(result, f, allow_nan=False)
+    write_result(args.output, result)
