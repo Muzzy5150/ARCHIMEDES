@@ -1,6 +1,7 @@
 """Inspect and manage pinned, operator-acquired neuroscience editions offline."""
 
 import argparse
+from contextlib import nullcontext
 import hashlib
 import json
 import os
@@ -26,12 +27,28 @@ def verify(directory, rows, destination=None):
                 info = os.fstat(src.fileno())
                 if not stat.S_ISREG(info.st_mode) or info.st_size != size:
                     raise ValueError(f"Expected regular file of {size} bytes: {name}")
-                raw = src.read(size + 1)
-            if len(raw) != size or hashlib.sha256(raw).hexdigest() != row["sha256"]:
-                raise ValueError(f"Edition digest differs: {name}")
-            if destination:
-                with (destination / name).open("xb") as out:
-                    out.write(raw)
+                digest = hashlib.sha256()
+                remaining = size
+                staged = (
+                    tempfile.NamedTemporaryFile(dir=destination, prefix=".member-")
+                    if destination is not None
+                    else nullcontext(None)
+                )
+                with staged as out:
+                    while remaining:
+                        chunk = src.read(min(remaining, 1024**2))
+                        if not chunk:
+                            break
+                        digest.update(chunk)
+                        if out is not None:
+                            out.write(chunk)
+                        remaining -= len(chunk)
+                    if remaining or src.read(1) or digest.hexdigest() != row["sha256"]:
+                        raise ValueError(f"Edition digest differs: {name}")
+                    if out is not None:
+                        out.flush()
+                        # Publish only a verified member, without replacing an existing file.
+                        os.link(out.name, destination / name)
     finally:
         os.close(fd)
 
