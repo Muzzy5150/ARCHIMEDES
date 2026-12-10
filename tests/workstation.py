@@ -34,7 +34,14 @@ class Workstation(unittest.TestCase):
         self.assertEqual(self.query("search","Notebook:sili")[0]["action"],{"Note":9})
     def test_verified_inventory(self):
         all_items=self.query("datasets")
-        self.assertEqual(len(all_items["records"]),54)
+        self.assertEqual(len(all_items["records"]),72)
+        expected = {"CCR-S1-grid", "MIT100-V5", "BodyParts-4", "Trial-register-2",
+                    "RIDER-MR-grid", "QIBA-1C-grid", "QIBA-1C-mask"}
+        actual = {r["item"]["id"] for r in all_items["records"]}
+        self.assertTrue(expected <= actual)
+        self.assertEqual(len(actual - expected), 65)
+        for edition in ("MCF7-TM-48h","3RFM-coordinates","life-activity-37","life-compounds","life-assays","life-ecg","3RFM","AIN","TYL","IBP","ASC"):
+            self.assertEqual(self.query("datasets",edition)["records"][0]["integrity"],"VERIFIED")
         self.assertTrue(all(r["integrity"]=="VERIFIED" for r in all_items["records"]))
         self.assertEqual(self.query("datasets","CMS-300")["records"][0]["provenance"]["license"],"CC0-1.0")
         self.assertNotEqual(self.run_cli("datasets","missing").returncode,0)

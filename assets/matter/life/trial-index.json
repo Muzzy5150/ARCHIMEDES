@@ -1,0 +1,87 @@
+[
+  {
+    "id": "NCT01206062",
+    "source": "https://clinicaltrials.gov/api/v2/studies/NCT01206062",
+    "source_sha256": "12807d00e1bfd355814eef71d92f8b9e5c5ad81cfa32de331f0e321f5db5eb83",
+    "study": "Systolic Blood Pressure Intervention Trial",
+    "status": "COMPLETED",
+    "updated": {
+      "date": "2021-01-08",
+      "type": "ACTUAL"
+    },
+    "design": {
+      "allocation": "RANDOMIZED",
+      "interventionModel": "PARALLEL",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+        "masking": "SINGLE",
+        "whoMasked": [
+          "OUTCOMES_ASSESSOR"
+        ]
+      }
+    },
+    "phase": [
+      "NA"
+    ],
+    "enrollment": {
+      "count": 9361,
+      "type": "ACTUAL"
+    },
+    "interventions": [
+      "Intensive control of SBP",
+      "Standard control of SBP"
+    ],
+    "results_posted": true,
+    "posted_primary_result": {
+      "endpoint": "Number of Participants With First Occurrence of a Myocardial Infarction (MI), Acute Coronary Syndrome (ACS), Stroke, Heart Failure (HF), or CVD Death",
+      "time_frame": "6 years",
+      "unit": "Participants",
+      "groups": [
+        {
+          "arm": "Intensive Control of SBP",
+          "affected": 243,
+          "analyzed": 4678
+        },
+        {
+          "arm": "Standard Control of SBP",
+          "affected": 319,
+          "analyzed": 4683
+        }
+      ]
+    },
+    "primary_outcomes": [
+      "Number of Participants With First Occurrence of a Myocardial Infarction (MI), Acute Coronary Syndrome (ACS), Stroke, Heart Failure (HF), or CVD Death"
+    ]
+  },
+  {
+    "id": "NCT00000542",
+    "source": "https://clinicaltrials.gov/api/v2/studies/NCT00000542",
+    "source_sha256": "d640e1324dd425763a3493f1711555e933d7405d1ba655f6b4124fca39a7dd5c",
+    "study": "Antihypertensive and Lipid-Lowering Treatment to Prevent Heart Attack Trial (ALLHAT)",
+    "status": "COMPLETED",
+    "updated": {
+      "date": "2016-07-29",
+      "type": "ESTIMATED"
+    },
+    "design": {
+      "allocation": "RANDOMIZED",
+      "primaryPurpose": "PREVENTION"
+    },
+    "phase": [
+      "PHASE3"
+    ],
+    "enrollment": null,
+    "interventions": [
+      "Inhibitors, ACE",
+      "amlodipine",
+      "lisinopril",
+      "doxazosin",
+      "chlorthalidone",
+      "pravastatin",
+      "diet, fat-restricted"
+    ],
+    "results_posted": false,
+    "posted_primary_result": null,
+    "primary_outcomes": []
+  }
+]

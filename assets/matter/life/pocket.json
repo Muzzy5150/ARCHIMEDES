@@ -1,0 +1,332 @@
+{
+  "atoms": [
+    {
+      "label": "N1 CFF A 330",
+      "symbol": "N",
+      "position": [
+        9.174,
+        -33.156,
+        -31.881
+      ],
+      "charge": null
+    },
+    {
+      "label": "C2 CFF A 330",
+      "symbol": "C",
+      "position": [
+        9.511,
+        -33.973,
+        -32.948
+      ],
+      "charge": null
+    },
+    {
+      "label": "C10 CFF A 330",
+      "symbol": "C",
+      "position": [
+        10.18,
+        -32.79,
+        -30.862
+      ],
+      "charge": null
+    },
+    {
+      "label": "C6 CFF A 330",
+      "symbol": "C",
+      "position": [
+        7.88,
+        -32.698,
+        -31.748
+      ],
+      "charge": null
+    },
+    {
+      "label": "N3 CFF A 330",
+      "symbol": "N",
+      "position": [
+        8.56,
+        -34.329,
+        -33.882
+      ],
+      "charge": null
+    },
+    {
+      "label": "O11 CFF A 330",
+      "symbol": "O",
+      "position": [
+        10.781,
+        -34.432,
+        -33.079
+      ],
+      "charge": null
+    },
+    {
+      "label": "C12 CFF A 330",
+      "symbol": "C",
+      "position": [
+        8.923,
+        -35.204,
+        -35.004
+      ],
+      "charge": null
+    },
+    {
+      "label": "C4 CFF A 330",
+      "symbol": "C",
+      "position": [
+        7.287,
+        -33.864,
+        -33.735
+      ],
+      "charge": null
+    },
+    {
+      "label": "C5 CFF A 330",
+      "symbol": "C",
+      "position": [
+        6.925,
+        -33.068,
+        -32.699
+      ],
+      "charge": null
+    },
+    {
+      "label": "N9 CFF A 330",
+      "symbol": "N",
+      "position": [
+        6.24,
+        -34.112,
+        -34.55
+      ],
+      "charge": null
+    },
+    {
+      "label": "O13 CFF A 330",
+      "symbol": "O",
+      "position": [
+        7.552,
+        -31.908,
+        -30.705
+      ],
+      "charge": null
+    },
+    {
+      "label": "N7 CFF A 330",
+      "symbol": "N",
+      "position": [
+        5.617,
+        -32.775,
+        -32.828
+      ],
+      "charge": null
+    },
+    {
+      "label": "C8 CFF A 330",
+      "symbol": "C",
+      "position": [
+        5.235,
+        -33.422,
+        -33.954
+      ],
+      "charge": null
+    },
+    {
+      "label": "C14 CFF A 330",
+      "symbol": "C",
+      "position": [
+        4.727,
+        -31.975,
+        -31.994
+      ],
+      "charge": null
+    },
+    {
+      "label": "CG1 VAL A 84",
+      "symbol": "C",
+      "position": [
+        12.597,
+        -37.374,
+        -31.146
+      ],
+      "charge": null
+    },
+    {
+      "label": "CD2 PHE A 168",
+      "symbol": "C",
+      "position": [
+        5.556,
+        -35.571,
+        -30.953
+      ],
+      "charge": null
+    },
+    {
+      "label": "CE2 PHE A 168",
+      "symbol": "C",
+      "position": [
+        6.476,
+        -35.082,
+        -30.051
+      ],
+      "charge": null
+    },
+    {
+      "label": "CZ PHE A 168",
+      "symbol": "C",
+      "position": [
+        7.554,
+        -35.869,
+        -29.673
+      ],
+      "charge": null
+    },
+    {
+      "label": "CE MET A 177",
+      "symbol": "C",
+      "position": [
+        8.147,
+        -33.148,
+        -27.346
+      ],
+      "charge": null
+    },
+    {
+      "label": "CD1 LEU A 249",
+      "symbol": "C",
+      "position": [
+        9.04,
+        -28.68,
+        -32.504
+      ],
+      "charge": null
+    },
+    {
+      "label": "CD2 LEU A 249",
+      "symbol": "C",
+      "position": [
+        11.203,
+        -29.866,
+        -32.206
+      ],
+      "charge": null
+    },
+    {
+      "label": "ND2 ASN A 253",
+      "symbol": "N",
+      "position": [
+        6.558,
+        -30.093,
+        -28.09
+      ],
+      "charge": null
+    },
+    {
+      "label": "SD MET A 270",
+      "symbol": "S",
+      "position": [
+        4.892,
+        -29.129,
+        -34.167
+      ],
+      "charge": null
+    },
+    {
+      "label": "CG2 ILE A 274",
+      "symbol": "C",
+      "position": [
+        10.723,
+        -32.44,
+        -36.8
+      ],
+      "charge": null
+    },
+    {
+      "label": "CD1 ILE A 274",
+      "symbol": "C",
+      "position": [
+        7.752,
+        -31.909,
+        -36.499
+      ],
+      "charge": null
+    }
+  ],
+  "bonds": [
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      2,
+      1
+    ],
+    [
+      0,
+      3,
+      1
+    ],
+    [
+      1,
+      4,
+      1
+    ],
+    [
+      1,
+      5,
+      1
+    ],
+    [
+      3,
+      8,
+      1
+    ],
+    [
+      3,
+      10,
+      1
+    ],
+    [
+      4,
+      6,
+      1
+    ],
+    [
+      4,
+      7,
+      1
+    ],
+    [
+      7,
+      8,
+      1
+    ],
+    [
+      7,
+      9,
+      1
+    ],
+    [
+      8,
+      11,
+      1
+    ],
+    [
+      9,
+      12,
+      1
+    ],
+    [
+      11,
+      12,
+      1
+    ],
+    [
+      11,
+      13,
+      1
+    ]
+  ],
+  "backbone": false
+}

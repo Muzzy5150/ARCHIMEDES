@@ -592,5 +592,203 @@
     "credit": "H. R. Drew et al., PDB 1BNA, DOI 10.2210/pdb1BNA/pdb",
     "source": "https://files.rcsb.org/download/1BNA.pdb",
     "distribution_note": "Retain source attribution and original terms."
+  },
+  {
+    "id": "AIN",
+    "file": "assets/matter/ccd/AIN.sdf",
+    "bytes": 1506,
+    "sha256": "ee52997413966ecfb530b783a643b4b88e1d2b2312cb2a8358a39fd31ff0686b",
+    "rights": "APPROVED WITH ATTRIBUTION",
+    "license": "CC0-1.0",
+    "credit": "wwPDB Chemical Component Dictionary",
+    "source": "https://files.rcsb.org/ligands/download/AIN_ideal.sdf",
+    "distribution_note": "Unmodified ideal coordinate model Retain source-specific terms and attribution."
+  },
+  {
+    "id": "TYL",
+    "file": "assets/matter/ccd/TYL.sdf",
+    "bytes": 1438,
+    "sha256": "d4b4fecd943dc141245bfaa2bf00d664fa5af5d377abd6b880359deaf0d75d57",
+    "rights": "APPROVED WITH ATTRIBUTION",
+    "license": "CC0-1.0",
+    "credit": "wwPDB Chemical Component Dictionary",
+    "source": "https://files.rcsb.org/ligands/download/TYL_ideal.sdf",
+    "distribution_note": "Unmodified ideal coordinate model Retain source-specific terms and attribution."
+  },
+  {
+    "id": "IBP",
+    "file": "assets/matter/ccd/IBP.sdf",
+    "bytes": 2322,
+    "sha256": "24751d65c19780370dbb2186e9b7a1cf43b3f2e45684dd50f1870fe907d63ff6",
+    "rights": "APPROVED WITH ATTRIBUTION",
+    "license": "CC0-1.0",
+    "credit": "wwPDB Chemical Component Dictionary",
+    "source": "https://files.rcsb.org/ligands/download/IBP_ideal.sdf",
+    "distribution_note": "Unmodified ideal coordinate model Retain source-specific terms and attribution."
+  },
+  {
+    "id": "ASC",
+    "file": "assets/matter/ccd/ASC.sdf",
+    "bytes": 1438,
+    "sha256": "6ca6b7de0f4a8f48f4691afd85b2a742f4e630c93ca664b887f7b4fba3ecb7ae",
+    "rights": "APPROVED WITH ATTRIBUTION",
+    "license": "CC0-1.0",
+    "credit": "wwPDB Chemical Component Dictionary",
+    "source": "https://files.rcsb.org/ligands/download/ASC_ideal.sdf",
+    "distribution_note": "Unmodified ideal coordinate model Retain source-specific terms and attribution."
+  },
+  {
+    "id": "life-compounds",
+    "file": "assets/matter/life/compounds.json",
+    "bytes": 10797,
+    "sha256": "799724deebbd38faeea77667238ee8ea56816ee3f0d683804961acac4baa7866",
+    "rights": "APPROVED WITH ATTRIBUTION",
+    "license": "CC0-1.0 (CCD); MIT (project calculations)",
+    "credit": "wwPDB CCD, RDKit, PubChem identifier cross-references",
+    "source": "https://www.rcsb.org/pages/usage-policy",
+    "distribution_note": "Sanitized CCD structures; identifiers matched by full InChIKey. Morgan radius 2, 2048 bits, no chirality. Retain source-specific terms and attribution."
+  },
+  {
+    "id": "life-assays",
+    "file": "assets/matter/life/assays.json",
+    "bytes": 2494,
+    "sha256": "578117d1e7389308137fce59ad4cacc4984d3d373c74a07d0e007c825cddc9c6",
+    "rights": "APPROVED WITH ATTRIBUTION",
+    "license": "CC-BY-SA-3.0",
+    "credit": "ChEMBL team, EMBL-EBI and original publications listed per row",
+    "source": "https://www.ebi.ac.uk/chembl/api/data/activity.json?molecule_chembl_id=CHEMBL113&target_chembl_id=CHEMBL251&standard_type=Ki&limit=5&order_by=activity_id",
+    "distribution_note": "First five matching activity IDs by ascending ID; flagged duplicates omitted. Field selection; derivative table retains CC BY-SA 3.0. Retain source-specific terms and attribution."
+  },
+  {
+    "id": "life-ecg",
+    "file": "assets/matter/life/ecg.json",
+    "bytes": 26786,
+    "sha256": "55aa6374e320fd370fb4542e0eee08945fc3a3d1475f8d2248ccc32dbb559d8d",
+    "rights": "APPROVED WITH ATTRIBUTION",
+    "license": "ODC-By-1.0",
+    "credit": "Moody GB, Mark RG; MIT-BIH Arrhythmia Database, doi:10.13026/C2F305",
+    "source": "https://physionet.org/content/mitdb/1.0.0/",
+    "distribution_note": "First 2880 MLII samples; source beat indices and codes preserved. Demographic metadata omitted. Retain source-specific terms and attribution."
+  },
+  {
+    "id": "3RFM",
+    "file": "assets/matter/life/pocket.json",
+    "bytes": 4730,
+    "sha256": "f8a2c0e60dfcf90f58cfb7bd9efe4a0234e5fe68f16bc1e599933f96aeacd1c5",
+    "rights": "APPROVED WITH ATTRIBUTION",
+    "license": "CC0-1.0",
+    "credit": "Doré et al., Structure (2011), doi:10.1016/j.str.2011.06.014",
+    "source": "https://www.rcsb.org/structure/3RFM",
+    "distribution_note": "Chain A CFF 330 and receptor atoms within 4 Å. Deposited CONECT links only; displayed links do not encode chemical order. Retain source-specific terms and attribution."
+  },
+  {
+    "id": "MCF7-TM-48h",
+    "file": "assets/matter/life/mcf7.json",
+    "bytes": 24453,
+    "sha256": "b1a9b03279d2a71749d058301692b49893b0cded21630fa1d2ddab61a6be8a92",
+    "rights": "APPROVED WITH ATTRIBUTION",
+    "license": "CC-BY-4.0",
+    "credit": "Diaz et al. (2020), doi:10.7554/eLife.52707, Supplementary Files 1 and 6.",
+    "source": "https://cdn.elifesciences.org/articles/52707/elife-52707-supp1-v2.xlsx",
+    "distribution_note": "48 Hours A3:M102 and monotherapies K3:N22 unchanged numeric values. Separate published sham controls retained verbatim; never used as same-plate vehicle wells. Preserve source terms."
+  },
+  {
+    "id": "3RFM-coordinates",
+    "file": "assets/matter/life/3rfm-sites.pdb",
+    "bytes": 180603,
+    "sha256": "61f9be935bd7e3addde81b2501301b98e4c70521c0cf886b037199ff53974f14",
+    "rights": "APPROVED WITH ATTRIBUTION",
+    "license": "CC0-1.0",
+    "credit": "Doré et al. (2011), doi:10.1016/j.str.2011.06.014",
+    "source": "https://files.rcsb.org/download/3RFM.pdb",
+    "distribution_note": "Coordinate, connectivity and missing-site records retained; trailing spaces removed. No geometry generated. Preserve source terms."
+  },
+  {
+    "id": "life-activity-37",
+    "file": "assets/matter/life/activity-37.json",
+    "bytes": 11392,
+    "sha256": "3e2127087c491b29675671de8c091872e0cb0c18aa9fefbd5bbf137bfdd11445",
+    "rights": "APPROVED WITH ATTRIBUTION",
+    "license": "CC-BY-SA-3.0",
+    "credit": "ChEMBL team, EMBL-EBI and per-row publication and assay identifiers.",
+    "source": "https://www.ebi.ac.uk/chembl/api/data/activity",
+    "distribution_note": "Separate activity records. Excluded flagged duplicates, validity flags and two nonspecific target labels. Derivative table under CC BY-SA 3.0. Preserve source terms."
+  },
+  {
+    "id": "CCR-S1-grid",
+    "file": "assets/matter/life/ccr-ct.json",
+    "bytes": 681534,
+    "sha256": "8a760e49b8238059bb74ed6424db8c37f580af6be2bdae424482cec8f7746ff3",
+    "rights": "APPROVED WITH ATTRIBUTION",
+    "license": "CC BY 3.0",
+    "credit": "Mackin, D., Ray, X., Zhang, L., Fried, D., Yang, J., Taylor, B., Rodriguez-Rivera, E., Dodge, C., Jones, A., and Court, L. (2017). Data From Credence Cartridge Radiomics Phantom CT Scans. The Cancer Imaging Archive. doi:10.7937/K9/TCIA.2017.zuzrml5b",
+    "source": "https://doi.org/10.7937/K9/TCIA.2017.zuzrml5b",
+    "distribution_note": "Sorted 124 original axial slices by image position. Retained every second slice and every eighth row and column. Applied original rescale slope/intercept; point sampling without interpolation. Original selected-instance SHA-256 values in grid file. Retain the cited terms and attribution."
+  },
+  {
+    "id": "MIT100-V5",
+    "file": "assets/matter/life/ecg-v5.json",
+    "bytes": 12211,
+    "sha256": "762494b0574f67f7448dd2feb6ffd84da765096e5f8ff4745586ab9a3c0c79b7",
+    "rights": "APPROVED WITH ATTRIBUTION",
+    "license": "ODC-By-1.0",
+    "credit": "Moody GB, Mark RG; MIT-BIH Arrhythmia Database, doi:10.13026/C2F305",
+    "source": "https://physionet.org/content/mitdb/1.0.0/",
+    "distribution_note": "WFDB 212 second-channel decoding, samples 0 through 2879. Same published beat reference as MLII. Retain the cited terms and attribution."
+  },
+  {
+    "id": "BodyParts-4",
+    "file": "assets/matter/life/bodyparts.json",
+    "bytes": 639493,
+    "sha256": "c6232d1ee45a3e2aefc97152fe70bc12e7b469b863250f0a92789dbc591130d6",
+    "rights": "APPROVED WITH ATTRIBUTION",
+    "license": "CC BY 4.0",
+    "credit": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International.",
+    "source": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+    "distribution_note": "Original OBJ vertex positions and triangular position indices retained. Normals omitted; display normals recalculated. Original member names and SHA-256 in each mesh record. Retain the cited terms and attribution."
+  },
+  {
+    "id": "Trial-register-2",
+    "file": "assets/matter/life/trial-index.json",
+    "bytes": 2400,
+    "sha256": "498547e5d6be1c37cdda9513f37738dce93715b8903df3fdc7f2fcd599ec59b0",
+    "rights": "APPROVED WITH ATTRIBUTION",
+    "license": "Factual registry fields; attribution to ClinicalTrials.gov",
+    "credit": "ClinicalTrials.gov, study sponsors, NCT01206062 and NCT00000542. Retrieved 2026-12-08.",
+    "source": "https://clinicaltrials.gov/data-api/about-api",
+    "distribution_note": "Selected registry facts only, no contacts, detailed narratives, or participant-level information. Retain the cited terms and attribution."
+  },
+  {
+    "id": "RIDER-MR-grid",
+    "file": "assets/matter/life/rider-mr.json",
+    "bytes": 426973,
+    "sha256": "f11f2199eab8bf8692e080dc852ef7243984a0acaf1b77ddf5c05219866a6194",
+    "rights": "APPROVED WITH ATTRIBUTION",
+    "license": "CC BY 3.0",
+    "credit": "Jackson, Edward F. (2015). RIDER PHANTOM MRI [Data set]. The Cancer Imaging Archive.",
+    "source": "https://doi.org/10.7937/k9/tcia.2015.mi4qddhu",
+    "distribution_note": "12 slices; every fourth row and column. TE 1.35 ms, TR 5.31 ms, flip 5 degrees, GR. Cardinal direction cosines rounded within 1e-8. Original selected-instance digests in file. Retain the cited terms and attribution."
+  },
+  {
+    "id": "QIBA-1C-grid",
+    "file": "assets/matter/life/qiba-grid.json",
+    "bytes": 23285,
+    "sha256": "bfc5befb1966c9d355798072bf89f05f318f0d38cf3a3e4be7a2f69d18d9161c",
+    "rights": "APPROVED WITH ATTRIBUTION",
+    "license": "CC BY 3.0",
+    "credit": "Fenimore, C., McNitt-Gray, M. F., Clunie, D., Gavrielides, M. A., Petrick, N., Samei, E., Chen, B., Saiprasad, G., Jen-Sho Chen, J., Boedeker, K., Chen-Mayer, H., Barudin, J., Beute, B., Byrne, K., Edeburn, G., Kaplan, S., Sherman, J., & Slazak, K. (2016). Data from QIBA CT-1C (Version 1). The Cancer Imaging Archive. DOI 10.7937/k9/tcia.2016.yxgr4blu.",
+    "source": "https://doi.org/10.7937/K9/TCIA.2016.YXGR4BLU",
+    "distribution_note": "Integer-index crop in cardinal LPS. No interpolation. Source SEG exclusive values 0/255 stored as 0/1. Reader volume extracted from associated SR. Retain the cited terms and attribution."
+  },
+  {
+    "id": "QIBA-1C-mask",
+    "file": "assets/matter/life/qiba-mask.json",
+    "bytes": 11520,
+    "sha256": "b04ab3ec57dc4da4aac2e2bf5cf50cf4c7586222ce5109e37cd54814a3457974",
+    "rights": "APPROVED WITH ATTRIBUTION",
+    "license": "CC BY 3.0",
+    "credit": "Fenimore, C., McNitt-Gray, M. F., Clunie, D., Gavrielides, M. A., Petrick, N., Samei, E., Chen, B., Saiprasad, G., Jen-Sho Chen, J., Boedeker, K., Chen-Mayer, H., Barudin, J., Beute, B., Byrne, K., Edeburn, G., Kaplan, S., Sherman, J., & Slazak, K. (2016). Data from QIBA CT-1C (Version 1). The Cancer Imaging Archive. DOI 10.7937/k9/tcia.2016.yxgr4blu.",
+    "source": "https://doi.org/10.7937/K9/TCIA.2016.YXGR4BLU",
+    "distribution_note": "Integer-index crop in cardinal LPS. No interpolation. Source SEG exclusive values 0/255 stored as 0/1. Reader volume extracted from associated SR. Retain the cited terms and attribution."
   }
 ]
