@@ -1,0 +1,62 @@
+{
+  "source_commit": "85143f91533c08876ebe5ad1be461e9039541fce",
+  "file": "life-sciences-preview.jpg",
+  "dimensions": [
+    1280,
+    640
+  ],
+  "sha256": "14e71ed13b0fb50dd163e7909331c5ab3464d67ebd39e402ad1b793cb1582661",
+  "sources": [
+    {
+      "file": "docs/showcase/life-sciences/20-receptor.png",
+      "sha256": "111c208a2d8b9e18107a3768183b87d3ecbba2d19fd44c135461e7edf23d929c",
+      "crop": [
+        30,
+        140,
+        920,
+        680
+      ]
+    },
+    {
+      "file": "docs/showcase/life-sciences/40-registered-segment.png",
+      "sha256": "2308536cb560daeeb80987b95c232e395e88057fa846d021dc6209edb63dbe0b",
+      "crop": [
+        30,
+        140,
+        750,
+        480
+      ]
+    },
+    {
+      "file": "docs/showcase/life-sciences/44-water-trajectory.png",
+      "sha256": "c24edb1b15e98d6ccd727769892b1a95692b20851af4acf12d36157aa3c0e136",
+      "crop": [
+        30,
+        136,
+        735,
+        471
+      ]
+    },
+    {
+      "file": "docs/showcase/screenshots/transmission.png",
+      "sha256": "342326133434a0c536562e22510c466af7248695377739a8ea605c4941c116c2",
+      "crop": [
+        240,
+        290,
+        1540,
+        1000
+      ]
+    },
+    {
+      "file": "docs/showcase/screenshots/saturn.png",
+      "sha256": "6392efd303f257a8725245b568078233ede9ae07d1f49e7def8bb35093e1cb8b",
+      "crop": [
+        240,
+        290,
+        1540,
+        1000
+      ]
+    }
+  ],
+  "attribution": "See docs/showcase/manifest.json for the 1.1.0 sources and docs/showcase/life-sciences/manifest.json for RC.2. Saturn data credits: NASA/JPL Solar System Dynamics, JPL Horizons and NAIF. Editorial composition by the ARCHIMEDES project."
+}
